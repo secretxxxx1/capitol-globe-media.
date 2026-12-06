@@ -1,0 +1,214 @@
+{
+ "meta": {
+  "channel": "Capitol Globe News",
+  "brand": "#C8102E",
+  "template": "world",
+  "category": "WORLD",
+  "title": "Eisenkot forms government to oust Netanyahu",
+  "lower": "Rival says he has a government to replace Netanyahu",
+  "published_at": "2026-12-06T14:28-05:00",
+  "date": "Dec 6, 2026",
+  "time": "5:00 PM ET",
+  "ticker": [
+   "Eisenkot tells President Herzog he has formed Israel's 38th government",
+   "Knesset must approve the new government in a confidence vote",
+   "Likud urges lawmakers to vote no",
+   "Netanyahu stays on as caretaker prime minister until the vote",
+   "Talks with United Torah Judaism stalled over the military draft"
+  ],
+  "short": true,
+  "target_seconds": 110,
+  "hook_type": "stakes",
+  "thumb": {
+   "text": "NETANYAHU COULD BE OUT",
+   "highlight": "OUT",
+   "photo": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/people/netanyahu_serio_1.jpg",
+   "focus_point": [
+    0.5,
+    0.3
+   ],
+   "tag": "WORLD"
+  },
+  "caption_keywords": [
+   "Eisenkot",
+   "Netanyahu",
+   "Knesset"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/people/netanyahu_serio_1.jpg",
+   "focus_point": [
+    0.5,
+    0.3
+   ],
+   "layout": "full",
+   "kicker": "Israel",
+   "headline": "Netanyahu could be out",
+   "caption": "Benjamin Netanyahu (file photo)",
+   "credit": "Avi Ohayon / GPO, CC BY-SA 3.0",
+   "say": "Benjamin Netanyahu could soon be out as Israel's prime minister. His rival just told the president he has a government."
+  },
+  {
+   "type": "headline",
+   "kicker": "Just in",
+   "headline": "Eisenkot: \"I did it\"",
+   "dek": "Ex-army chief tells President Herzog he formed a government",
+   "icon": "campaign",
+   "say": "Gadi Eisenkot, Israel's former military chief, informed President Isaac Herzog on Sunday, less than three hours before his deadline."
+  },
+  {
+   "type": "quote",
+   "text": "I did it.",
+   "speaker": "Gadi Eisenkot",
+   "role": "Post on X, Dec. 6",
+   "source": "Times of Israel via ANI",
+   "say": "His message on X was three words: I did it. But it is not done yet. One vote still decides everything."
+  },
+  {
+   "type": "map",
+   "title": "Israel",
+   "highlight": [
+    {
+     "name": "Israel",
+     "color": "blue",
+     "label": "ISRAEL"
+    }
+   ],
+   "focus": [
+    32,
+    28.5,
+    38,
+    34.5
+   ],
+   "markers": [
+    {
+     "name": "Jerusalem",
+     "cue": "Gaza"
+    }
+   ],
+   "say": "This matters far beyond Israel. A new leader could change how Israel handles Gaza, Iran, and its alliance with Washington."
+  },
+  {
+   "type": "stat",
+   "value": 47,
+   "label": "Seats in Eisenkot's bloc",
+   "sub": "out of 120 in the Knesset",
+   "icon": "groups",
+   "source": "Reuters, ANI",
+   "say": "Here is the catch. Eisenkot's bloc holds about forty-seven of the Knesset's one hundred twenty seats. That makes it a minority government."
+  },
+  {
+   "type": "icon",
+   "icon": "handshake",
+   "text": "Outside backing",
+   "sub": "Arab-led parties hold 19 seats",
+   "say": "It is expected to lean on outside support from the Arab-led parties, which together hold nineteen seats in the Knesset."
+  },
+  {
+   "type": "headline",
+   "kicker": "Talks stalled",
+   "headline": "Ultra-Orthodox deal falls short",
+   "dek": "Party threatens to vote no without a draft deal",
+   "icon": "cancel",
+   "say": "A deal with the ultra-Orthodox party United Torah Judaism fell short over the military draft. Reports say it threatened to vote no."
+  },
+  {
+   "type": "icon",
+   "icon": "how_to_vote",
+   "text": "Confidence vote next",
+   "sub": "Needs more yes votes than no votes",
+   "say": "To take power, the government must win a confidence vote in the Knesset. It needs more yes votes than no votes."
+  },
+  {
+   "type": "quote",
+   "text": "Do not resign, do not abstain, do not flee the battlefield, vote no.",
+   "speaker": "Likud party",
+   "role": "Statement on X, Dec. 6",
+   "source": "ANI",
+   "say": "Netanyahu's Likud is fighting back. In a post on X, it called this a dangerous government and told lawmakers: do not abstain, vote no."
+  },
+  {
+   "type": "headline",
+   "kicker": "Netanyahu",
+   "headline": "Israel's longest-serving PM",
+   "dek": "Current government sworn in Dec. 2022",
+   "icon": "account_balance",
+   "say": "Netanyahu is Israel's longest-serving prime minister. His current government took office in December twenty twenty-two."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/people/trump_serio_1.jpg",
+   "focus_point": [
+    0.5,
+    0.3
+   ],
+   "layout": "framed",
+   "kicker": "Washington",
+   "headline": "Eisenkot backs Trump's Gaza plan",
+   "dek": "White House has not commented yet",
+   "caption": "President Donald Trump (file photo)",
+   "say": "And Washington is watching. USA Today reports Eisenkot has vowed to cooperate with President Trump's post-war Gaza plan."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/bandeira_ira_1.jpg",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "layout": "framed",
+   "kicker": "Iran",
+   "headline": "No rush to restart strikes",
+   "dek": "Eisenkot's view, per USA Today",
+   "caption": "Iran's flag (file photo)",
+   "say": "He also sees no immediate need to restart strikes on Iran, something Netanyahu has lobbied for."
+  },
+  {
+   "type": "headline",
+   "kicker": "Eisenkot",
+   "headline": "\"My hand will remain extended\"",
+   "dek": "Open to all parties, even Likud",
+   "icon": "record_voice_over",
+   "say": "Eisenkot says his hand remains extended to every party, even Netanyahu's Likud."
+  },
+  {
+   "type": "icon",
+   "icon": "how_to_vote",
+   "text": "Or back to the voters",
+   "sub": "If the coalition can't grow",
+   "say": "And if he cannot expand the coalition, he says he will not hesitate to go back to the voters."
+  },
+  {
+   "type": "timeline",
+   "title": "What happens next",
+   "events": [
+    {
+     "date": "Oct 27",
+     "text": "Election: Netanyahu bloc loses majority",
+     "cue": "October"
+    },
+    {
+     "date": "Dec 6",
+     "text": "Eisenkot tells Herzog he has a government",
+     "cue": "Sunday"
+    },
+    {
+     "date": "Next",
+     "text": "Knesset confidence vote",
+     "cue": "vote"
+    }
+   ],
+   "say": "Netanyahu's bloc lost its majority in the October election. Since Sunday, everything comes down to the vote."
+  },
+  {
+   "type": "headline",
+   "kicker": "Until the vote",
+   "headline": "Netanyahu stays caretaker PM",
+   "dek": "If the vote passes, his era ends",
+   "icon": "schedule",
+   "say": "Until then, Netanyahu stays on as caretaker prime minister. If the vote passes, his era ends. Follow for the result."
+  }
+ ]
+}
