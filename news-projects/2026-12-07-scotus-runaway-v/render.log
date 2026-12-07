@@ -1,0 +1,19 @@
+rendering 107.9s of 9x16 at 1080x1920 with 2 worker(s)...
+  [seg00.mp4] 300/1619 frames, 17.0 fps
+  [seg01.mp4] 300/1619 frames, 13.5 fps
+  [seg00.mp4] 600/1619 frames, 17.3 fps
+  [seg01.mp4] 600/1619 frames, 14.1 fps
+  [seg00.mp4] 900/1619 frames, 16.7 fps
+  [seg01.mp4] 900/1619 frames, 14.5 fps
+  [seg00.mp4] 1200/1619 frames, 16.3 fps
+  [seg01.mp4] 1200/1619 frames, 15.1 fps
+  [seg00.mp4] 1500/1619 frames, 16.1 fps
+  [seg01.mp4] 1500/1619 frames, 15.3 fps
+done in 107s -> /home/claude/capitol-globe-media./news-projects/2026-12-07-scotus-runaway-v/out/video_9x16.mp4
+{
+ "out": "/home/claude/capitol-globe-media./news-projects/2026-12-07-scotus-runaway-v/out/video_9x16.mp4",
+ "timing": "asr",
+ "match": 0.974,
+ "seconds": 107.9,
+ "srt": "/home/claude/capitol-globe-media./news-projects/2026-12-07-scotus-runaway-v/out/captions_en.srt"
+}

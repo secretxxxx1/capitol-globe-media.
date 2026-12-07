@@ -1,0 +1,22 @@
+voice: Eu (voz clonada do dono do canal) (9x16) | paragraphs: 17 | to generate: 17
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Fetching 13 files: 100%|██████████| 13/13 [00:00<00:00, 2442.81it/s]
+Loading weights:   0%|          | 0/313 [00:00<?, ?it/s]Loading weights: 100%|██████████| 313/313 [00:00<00:00, 10513.47it/s]
+Loading weights:   0%|          | 0/527 [00:00<?, ?it/s]Loading weights:  88%|████████▊ | 463/527 [00:00<00:00, 4628.13it/s]Loading weights: 100%|██████████| 527/527 [00:00<00:00, 4575.78it/s]
+  paragraph 1/17 ok (69s elapsed)
+  paragraph 2/17 ok (123s elapsed)
+  paragraph 3/17 ok (185s elapsed)
+  paragraph 4/17 ok (253s elapsed)
+  paragraph 5/17 ok (321s elapsed)
+  paragraph 6/17 ok (375s elapsed)
+  paragraph 7/17 ok (436s elapsed)
+  paragraph 8/17 ok (499s elapsed)
+  paragraph 9/17 ok (550s elapsed)
+  paragraph 10/17 ok (614s elapsed)
+  paragraph 11/17 ok (662s elapsed)
+  paragraph 12/17 ok (719s elapsed)
+  paragraph 13/17 ok (765s elapsed)
+  paragraph 14/17 ok (824s elapsed)
+  paragraph 15/17 ok (881s elapsed)
+  paragraph 16/17 ok (924s elapsed)
+  paragraph 17/17 ok (982s elapsed)
+{"file": "/home/claude/capitol-globe-media./news-projects/2026-12-07-scotus-runaway-v/voice.mp3", "voice": "Eu (voz clonada do dono do canal)", "format": "9x16", "seconds": 106.4}

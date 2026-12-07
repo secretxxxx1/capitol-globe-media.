@@ -1,0 +1,248 @@
+{
+ "meta": {
+  "channel": "Capitol Globe News",
+  "brand": "#C8102E",
+  "template": "politics",
+  "category": "Supreme Court",
+  "title": "Supreme Court hears parents vs. Washington",
+  "lower": "Supreme Court hears parents' challenge to Washington runaway law",
+  "published_at": "2026-12-07T10:00-05:00",
+  "date": "Dec 7, 2026",
+  "short": true,
+  "target_seconds": 110,
+  "hook_type": "stakes",
+  "ticker": [
+   "Supreme Court hears parents' challenge to Washington runaway-youth law",
+   "Trump administration backs the parents in Supreme Court brief",
+   "Lower courts tossed the case for lack of standing",
+   "Ruling expected by the end of June"
+  ],
+  "thumb": {
+   "text": "PARENTS VS. WASHINGTON",
+   "highlight": "PARENTS",
+   "tag": "SUPREME COURT",
+   "photo": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/suprema_corte_1.jpg",
+   "focus_point": [
+    0.7,
+    0.4
+   ]
+  },
+  "caption_keywords": [
+   "parents",
+   "standing"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "Supreme Court",
+   "headline": "Parents vs. Washington state",
+   "dek": "Runaway teens and gender-affirming care",
+   "icon": "gavel",
+   "say": "Five sets of parents took Washington state to the Supreme Court today, over runaway teens and gender-affirming care."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/suprema_corte_1.jpg",
+   "focus_point": [
+    0.7,
+    0.4
+   ],
+   "layout": "full",
+   "caption": "U.S. Supreme Court (file photo)",
+   "say": "The justices heard the case Monday. And the Trump administration is on the parents' side.",
+   "request": "bank photo"
+  },
+  {
+   "type": "us_map",
+   "title": "Washington state",
+   "highlight": [
+    {
+     "name": "Washington",
+     "color": "blue",
+     "label": "WASHINGTON"
+    }
+   ],
+   "focus": [
+    "Washington",
+    "Oregon",
+    "Idaho"
+   ],
+   "say": "Here's the law. In Washington, youth shelters generally have to tell parents within seventy-two hours when a runaway shows up."
+  },
+  {
+   "type": "document",
+   "kicker": "Washington law, 2023",
+   "headline": "A new exception",
+   "doc_title": "Washington runaway-youth law (2023 changes)",
+   "doc_source": "Washington State Legislature",
+   "lines": [
+    "Shelters may cite 'compelling reasons'",
+    "not to contact a runaway's parents.",
+    "Added in 2023: a minor seeking or receiving",
+    "protected health care services,",
+    "including gender-affirming treatment.",
+    "Shelter must notify the state agency instead."
+   ],
+   "highlight": [
+    2,
+    3,
+    4
+   ],
+   "say": "But a 2023 law added an exception. If the teen is seeking gender-affirming care, the shelter must contact a state agency instead of the parents."
+  },
+  {
+   "type": "icon",
+   "icon": "family_restroom",
+   "text": "State must try to reach the parents",
+   "sub": "Washington Department of Children, Youth, and Families",
+   "say": "That agency, the Department of Children, Youth and Families, must make a good-faith effort to contact the parents and work toward reuniting the family."
+  },
+  {
+   "type": "versus",
+   "title": "Two sides",
+   "left": {
+    "title": "The parents",
+    "color": "red",
+    "points": [
+     "Law cuts them out",
+     "Five sets of parents",
+     "Backed by Trump team, 22 states"
+    ]
+   },
+   "right": {
+    "title": "Washington",
+    "color": "blue",
+    "points": [
+     "No shelter has used it",
+     "Parents not harmed",
+     "Backed by 17 states + D.C."
+    ]
+   },
+   "say": "The parents say this law cuts them out of the most serious decisions about their own kids."
+  },
+  {
+   "type": "stat",
+   "value": 3,
+   "suffix": "+ years",
+   "label": "No shelter has used it",
+   "sub": "Washington's account",
+   "icon": "shield",
+   "say": "Washington disagrees. It says that in more than three years, no shelter has contacted the state about a runaway seeking that care."
+  },
+  {
+   "type": "timeline",
+   "title": "How it got here",
+   "events": [
+    {
+     "date": "2023",
+     "text": "Washington changes the law",
+     "cue": "law"
+    },
+    {
+     "date": "Lower court",
+     "text": "Case tossed: no standing",
+     "cue": "judge"
+    },
+    {
+     "date": "9th Circuit",
+     "text": "Dismissal upheld",
+     "cue": "Ninth"
+    }
+   ],
+   "say": "A federal judge threw the case out, and the Ninth Circuit agreed. The parents, they ruled, could not show the law actually harmed them."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/suprema_corte_2.jpg",
+   "layout": "framed",
+   "focus_point": [
+    0.5,
+    0.45
+   ],
+   "kicker": "Monday, Dec. 7",
+   "headline": "Their day in the highest court",
+   "dek": "Argument heard Monday morning",
+   "caption": "U.S. Supreme Court (file photo)",
+   "request": "bank photo",
+   "say": "Today, the parents finally got their day in the highest court in the country."
+  },
+  {
+   "type": "headline",
+   "kicker": "The real question",
+   "headline": "Can these parents even sue?",
+   "dek": "Not whether the law is constitutional",
+   "icon": "help",
+   "say": "And here's the twist. The justices are not deciding whether the law is constitutional. They're deciding whether these parents can even sue."
+  },
+  {
+   "type": "collage",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/casa_branca_2.jpg",
+   "tint": "blue",
+   "layout": "right",
+   "people": [
+    {
+     "file": "bank:trump_serio_1"
+    }
+   ],
+   "kicker": "Trump administration",
+   "headline": "Backs the parents",
+   "dek": "Solicitor General D. John Sauer's brief",
+   "credit": "Illustration \u00b7 file photos",
+   "say": "Trump's Solicitor General, John Sauer, says yes, they can."
+  },
+  {
+   "type": "quote",
+   "text": "As soon as a State restricts parents' control over the medical care their child may access, objecting parents have standing to contest that change.",
+   "speaker": "U.S. Solicitor General",
+   "role": "Brief supporting the parents",
+   "source": "Supreme Court docket 25-840",
+   "say": "His brief argues parents can sue as soon as a state limits their control over a child's medical care."
+  },
+  {
+   "type": "stat",
+   "value": 6,
+   "suffix": "-3",
+   "label": "Conservative majority",
+   "sub": "U.S. Supreme Court",
+   "icon": "gavel",
+   "say": "The court has a six to three conservative majority."
+  },
+  {
+   "type": "headline",
+   "kicker": "If the parents win",
+   "headline": "Case goes back down",
+   "dek": "Their challenge can go forward",
+   "icon": "gavel",
+   "say": "If the parents win, the case goes back to the lower courts, and their challenge to the law itself can go forward."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/capitolio_1.jpg",
+   "layout": "full",
+   "focus_point": [
+    0.5,
+    0.4
+   ],
+   "caption": "Washington, D.C. (file photo)",
+   "say": "If they lose, the dismissal stands and this lawsuit ends, with no ruling on whether the law is constitutional.",
+   "request": "bank photo"
+  },
+  {
+   "type": "countdown",
+   "kicker": "What's next",
+   "label": "Ruling expected",
+   "sub": "By the end of June",
+   "days": 205,
+   "say": "A ruling is expected by the end of June."
+  },
+  {
+   "type": "headline",
+   "kicker": "Your turn",
+   "headline": "Should parents be able to sue?",
+   "dek": "Tell us in the comments",
+   "icon": "forum",
+   "say": "So, should parents be able to sue over a law like this? Tell us in the comments, and follow Capitol Globe News."
+  }
+ ]
+}
