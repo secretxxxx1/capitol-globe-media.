@@ -1,0 +1,6 @@
+news-projects/**/*.mp4
+news-projects/**/*.mp3
+news-projects/**/*.wav
+news-projects/**/*.png
+news-projects/**/*.jpg
+news-projects/**/clone_voice/

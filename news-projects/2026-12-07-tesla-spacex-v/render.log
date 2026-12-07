@@ -1,0 +1,19 @@
+rendering 105.7s of 9x16 at 1080x1920 with 2 worker(s)...
+  [seg00.mp4] 300/1585 frames, 43.1 fps
+  [seg01.mp4] 300/1585 frames, 28.0 fps
+  [seg00.mp4] 600/1585 frames, 44.3 fps
+  [seg00.mp4] 900/1585 frames, 45.0 fps
+  [seg01.mp4] 600/1585 frames, 28.4 fps
+  [seg00.mp4] 1200/1585 frames, 44.0 fps
+  [seg01.mp4] 900/1585 frames, 30.6 fps
+  [seg00.mp4] 1500/1585 frames, 43.6 fps
+  [seg01.mp4] 1200/1585 frames, 32.4 fps
+  [seg01.mp4] 1500/1585 frames, 36.9 fps
+done in 45s -> /home/claude/capitol-globe-media./news-projects/2026-12-07-tesla-spacex-v/out/video_9x16.mp4
+{
+ "out": "/home/claude/capitol-globe-media./news-projects/2026-12-07-tesla-spacex-v/out/video_9x16.mp4",
+ "timing": "asr",
+ "match": 0.924,
+ "seconds": 105.7,
+ "srt": "/home/claude/capitol-globe-media./news-projects/2026-12-07-tesla-spacex-v/out/captions_en.srt"
+}

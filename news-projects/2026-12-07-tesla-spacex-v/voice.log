@@ -1,0 +1,22 @@
+voice: Eu (voz clonada do dono do canal) (9x16) | paragraphs: 16 | to generate: 16
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 13 files:  15%|█▌        | 2/13 [00:00<00:01, 10.37it/s]Fetching 13 files:  31%|███       | 4/13 [00:00<00:00,  9.67it/s]Fetching 13 files:  85%|████████▍ | 11/13 [00:02<00:00,  3.47it/s]Fetching 13 files:  92%|█████████▏| 12/13 [00:08<00:00,  1.03it/s]Fetching 13 files: 100%|██████████| 13/13 [00:08<00:00,  1.15it/s]Fetching 13 files: 100%|██████████| 13/13 [00:08<00:00,  1.50it/s]
+Loading weights:   0%|          | 0/313 [00:00<?, ?it/s]Loading weights: 100%|██████████| 313/313 [00:00<00:00, 7788.61it/s]
+Loading weights:   0%|          | 0/527 [00:00<?, ?it/s]Loading weights: 100%|██████████| 527/527 [00:00<00:00, 13806.19it/s]
+  paragraph 1/16 ok (87s elapsed)
+  paragraph 2/16 ok (163s elapsed)
+  paragraph 3/16 ok (253s elapsed)
+  paragraph 4/16 ok (344s elapsed)
+  paragraph 5/16 ok (427s elapsed)
+  paragraph 6/16 ok (499s elapsed)
+  paragraph 7/16 ok (598s elapsed)
+  paragraph 8/16 ok (673s elapsed)
+  paragraph 9/16 ok (761s elapsed)
+  paragraph 10/16 ok (835s elapsed)
+  paragraph 11/16 ok (908s elapsed)
+  paragraph 12/16 ok (1005s elapsed)
+  paragraph 13/16 ok (1077s elapsed)
+  paragraph 14/16 ok (1150s elapsed)
+  paragraph 15/16 ok (1230s elapsed)
+  paragraph 16/16 ok (1308s elapsed)
+{"file": "/home/claude/capitol-globe-media./news-projects/2026-12-07-tesla-spacex-v/voice.mp3", "voice": "Eu (voz clonada do dono do canal)", "format": "9x16", "seconds": 104.3}

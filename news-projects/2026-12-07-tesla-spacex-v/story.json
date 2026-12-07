@@ -1,0 +1,251 @@
+{
+ "meta": {
+  "channel": "Capitol Globe News",
+  "brand": "#C8102E",
+  "template": "economy",
+  "title": "Tesla and SpaceX end merger talks",
+  "lower": "Tesla, SpaceX call off merger talks",
+  "category": "MARKETS",
+  "published_at": "2026-12-07T06:52-05:00",
+  "date": "Dec 7, 2026",
+  "short": true,
+  "target_seconds": 110,
+  "hook_type": "stakes",
+  "ticker": [
+   "Tesla, SpaceX end merger talks over valuation",
+   "Tesla shares slide in premarket trading",
+   "Tesla special committee dissolved, filing says",
+   "Fed rate decision due Wednesday",
+   "Nasdaq, NYSE Arca now trade stocks 23 hours a day"
+  ],
+  "thumb": {
+   "text": "MUSK MERGER DEAD",
+   "highlight": "DEAD",
+   "tag": "MARKETS",
+   "photo": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/bolsa_nova_york_1.jpg",
+   "focus_point": [
+    0.5,
+    0.4
+   ]
+  },
+  "caption_keywords": [
+   "Tesla",
+   "SpaceX",
+   "merger"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "Markets",
+   "headline": "Tesla-SpaceX merger is off",
+   "dek": "Talks end over valuation",
+   "icon": "cancel",
+   "say": "What would have been the biggest corporate deal ever is dead before it was even born."
+  },
+  {
+   "type": "headline",
+   "kicker": "Just in",
+   "headline": "Musk's two giants walk away",
+   "dek": "Tesla stock tumbles",
+   "icon": "trending_down",
+   "color": "red",
+   "say": "Tesla and SpaceX just called off their merger talks, and Tesla stock is tumbling."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/bolsa_nova_york_1.jpg",
+   "focus_point": [
+    0.5,
+    0.4
+   ],
+   "layout": "full",
+   "caption": "Wall Street (file photo)",
+   "request": "bank photo",
+   "say": "In a filing Monday morning, Tesla said special committees at the two Elon Musk companies could not agree on terms, including valuation."
+  },
+  {
+   "type": "stat",
+   "value": 10,
+   "prefix": "-",
+   "suffix": "%",
+   "label": "Tesla shares before the bell",
+   "sub": "About 10%, Monday premarket",
+   "icon": "trending_down",
+   "color": "red",
+   "source": "Reuters",
+   "say": "Tesla shares sank about ten percent in premarket trading. That's a paper loss of well over one hundred billion dollars. SpaceX stock, public since June, moved higher."
+  },
+  {
+   "type": "bars",
+   "title": "Market value at last close",
+   "items": [
+    {
+     "label": "Tesla",
+     "value": 1.62
+    },
+    {
+     "label": "SpaceX",
+     "value": 1.79,
+     "highlight": true
+    }
+   ],
+   "prefix": "$",
+   "suffix": "T",
+   "decimals": 2,
+   "source": "Reuters",
+   "say": "Why does it matter? Tesla was valued at one point six two trillion dollars. SpaceX, at one point seven nine trillion."
+  },
+  {
+   "type": "icon",
+   "icon": "handshake",
+   "text": "Largest deal in history",
+   "sub": "If it had happened",
+   "color": "gold",
+   "say": "Combining them would have been the largest corporate deal ever recorded."
+  },
+  {
+   "type": "timeline",
+   "title": "How the deal fell apart",
+   "events": [
+    {
+     "date": "Oct.",
+     "text": "Both boards form special committees",
+     "cue": "October"
+    },
+    {
+     "date": "Dec. 3",
+     "text": "CNBC: sides aim for terms before Christmas",
+     "cue": "Christmas"
+    },
+    {
+     "date": "Dec. 7",
+     "text": "Talks terminated",
+     "cue": "today"
+    }
+   ],
+   "say": "Talks became official in October, when both boards set up special committees. Last week, CNBC reported the two sides hoped to agree before Christmas. Instead, the talks ended today."
+  },
+  {
+   "type": "icon",
+   "icon": "block",
+   "text": "Musk stayed out",
+   "sub": "He called himself a conflicted party",
+   "color": "orange",
+   "say": "Musk himself said he was a conflicted party and stayed out of the negotiations."
+  },
+  {
+   "type": "document",
+   "kicker": "SEC filing",
+   "headline": "Tesla: talks terminated",
+   "dek": "Filed Dec. 7, 2026",
+   "doc_title": "Tesla, Inc. - Current Report",
+   "doc_source": "SEC EDGAR",
+   "lines": [
+    "...have been unable to reach agreement",
+    "on the terms, including ... valuation.",
+    "...the companies have terminated discussions",
+    "regarding a potential business combination.",
+    "...the Tesla Special Committee has been dissolved."
+   ],
+   "highlight": [
+    2,
+    3,
+    4
+   ],
+   "say": "The filing says the companies have terminated discussions, Tesla's special committee has been dissolved, and its advisers have been let go."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/pentagono_aereo_1.jpg",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "layout": "framed",
+   "kicker": "Regulators",
+   "headline": "A deal with big hurdles",
+   "dek": "SpaceX is a major Pentagon contractor",
+   "caption": "The Pentagon (file photo)",
+   "request": "bank photo",
+   "say": "Any deal needed approval from both sets of shareholders, plus tough regulatory review."
+  },
+  {
+   "type": "map",
+   "title": "Global footprint",
+   "highlight": [
+    "United States of America",
+    {
+     "name": "China",
+     "color": "red"
+    }
+   ],
+   "focus": "world",
+   "markers": [
+    {
+     "name": "Shanghai",
+     "lat": 31.23,
+     "lon": 121.47,
+     "label": "Tesla Shanghai",
+     "cue": "Shanghai"
+    },
+    {
+     "name": "Pentagon",
+     "lat": 38.87,
+     "lon": -77.06,
+     "label": "Pentagon",
+     "cue": "Pentagon"
+    }
+   ],
+   "say": "Tesla runs a giant factory in Shanghai, and SpaceX is a major Pentagon contractor."
+  },
+  {
+   "type": "quote",
+   "text": "To me it demonstrates that the independent board members are exercising proper governance.",
+   "speaker": "Shawn Campbell",
+   "role": "Camelthorn Investments",
+   "source": "Reuters",
+   "say": "Not every investor is upset. Shawn Campbell of Camelthorn Investments, which owns both stocks, told Reuters it shows the independent board members are exercising proper governance."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/notas_dolar_1.jpg",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "layout": "full",
+   "caption": "US dollar bills (file photo)",
+   "request": "bank photo",
+   "say": "Musk owns nearly a fifth of Tesla and holds voting control of SpaceX."
+  },
+  {
+   "type": "stat",
+   "value": 890,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "Elon Musk's net worth",
+   "sub": "Forbes estimate",
+   "icon": "paid",
+   "color": "gold",
+   "source": "Forbes via Reuters",
+   "say": "Forbes puts his fortune at about eight hundred ninety billion dollars."
+  },
+  {
+   "type": "headline",
+   "kicker": "What's next",
+   "headline": "Musk empire stays split",
+   "dek": "All eyes on Tesla at the 9:30 open",
+   "icon": "show_chart",
+   "say": "For now, the Musk empire stays split in two. The next test is the opening bell, when Tesla trades in the regular session."
+  },
+  {
+   "type": "headline",
+   "kicker": "Your take",
+   "headline": "Will Musk try again?",
+   "dek": "Tell us in the comments",
+   "icon": "campaign",
+   "say": "Will Musk try again? Tell us in the comments, and follow Capitol Globe News for more."
+  }
+ ]
+}
