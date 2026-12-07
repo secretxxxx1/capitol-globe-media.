@@ -1,0 +1,12 @@
+# Facts — Zelensky UK warning + overnight Russian drone attack (Dec 7, 2026)
+- Zelensky quotes (Telegraph interview): "Russia hates us. Hates me." / "Second, they hate you... You're an enemy." / "A lot of hybrid attacks will be on your country and on other countries." / "So for them it's very important to destroy financial markets and this is one of the huge financial centres." — Reuters (Yahoo, 09:00 UTC Dec 7) https://www.yahoo.com/news/world/articles/london-zelenskiy-says-russia-wants-090007578.html ; Euronews https://www.euronews.com/2026/12/07/russia-hates-the-uk-and-will-target-its-financial-sector-zelenskyy-warns ; AP via KSAT https://www.ksat.com/news/world/2026/12/07/russia-plans-to-increase-hybrid-attacks-against-europe-zelenskyy-says-on-uk-visit/ ; ITV https://www.itv.com/news/2026-12-06/russia-hates-the-uk-and-is-planning-hybrid-attacks-says-zelensky
+- Arrived Sunday at RAF Brize Norton; parliamentary summit on Crimea Monday; meets PM Andy Burnham Monday (AP, Euronews, ITV).
+- MI6 chief Blaise Metreweli, Saturday speech: sabotage, assassination attempts, espionage and cyberattack (AP, ITV).
+- Russia denies conducting hybrid attacks across Europe (Reuters).
+- Ukraine Air Force: 114 Shahed-type drones from 18:00 Dec 6, 88 shot down or suppressed (Ukrinform 08:30 Kyiv https://www.ukrinform.net/rubric-ato/4192430-air-defenses-down-88-drones-used-by-russian-to-attack-ukraine-overnight.html ; UNN https://unn.ua/en/news/russia-attacked-ukraine-with-more-than-a-hundred-drones-how-many-were-destroyed-by-air-defenses ; LB.ua)
+- Kryvyi Rih: drone hit five-story residential building, 1 killed, 6 injured (AP; Kyiv Post https://www.kyivpost.com/post/92222 ; LB.ua https://en.lb.ua/news/2026/12/07/53262_overnight_russian_strikes_hit.html)
+- Izium: glide bomb killed two (AP; Ukrinform https://www.ukrinform.net/rubric-ato/4192519-russian-airstrike-on-izium-kills-two.html ; Kyiv Independent)
+- Naftogaz: one worker killed, three injured at a gas production facility in Kharkiv region (LB.ua https://en.lb.ua/news/2026/12/07/53260_russia_strikes_naftogaz_gas.html ; Censor.net https://censor.net/en/news/4037398/)
+- Russian MoD: 210 Ukrainian drones downed overnight (TASS https://tass.com/emergencies/2230587 ; AP)
+- Drone Deal: "We are preparing to sign it by the end of this year." (Euronews)
+- G20 in the US next week: Zelensky willing to attend to meet Putin; Trump has not invited him; Putin invited, not expected to attend (Euronews, ITV)

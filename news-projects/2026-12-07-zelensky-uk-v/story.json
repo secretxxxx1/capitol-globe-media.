@@ -1,0 +1,311 @@
+{
+ "meta": {
+  "channel": "Capitol Globe News",
+  "brand": "#C8102E",
+  "template": "world",
+  "category": "World",
+  "title": "Zelensky: Russia wants to hit UK financial markets",
+  "lower": "Zelensky warns Britain of Russian hybrid attacks",
+  "published_at": "2026-12-07T03:25-05:00",
+  "date": "Dec 7, 2026",
+  "time": "6:45 AM ET",
+  "short": true,
+  "target_seconds": 110,
+  "hook_type": "quote",
+  "ticker": [
+   "Zelensky in London for parliamentary summit on Crimea",
+   "Ukraine air force: 114 Russian drones overnight, 88 downed or suppressed",
+   "Kryvyi Rih: drone hits apartment building, 1 killed, 6 injured",
+   "Russia says it downed 210 Ukrainian drones overnight",
+   "Zelensky due to meet UK Prime Minister Andy Burnham"
+  ],
+  "thumb": {
+   "text": "\"THEY HATE YOU\"",
+   "highlight": "HATE YOU",
+   "photo": "/home/claude/nv/assets/photo-bank/people/zelensky_serio_1.jpg",
+   "focus_point": [
+    0.55,
+    0.3
+   ],
+   "tag": "WORLD"
+  },
+  "caption_keywords": [
+   "hybrid",
+   "financial",
+   "drones"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "photo",
+   "file": "/home/claude/nv/assets/photo-bank/people/zelensky_serio_1.jpg",
+   "focus_point": [
+    0.55,
+    0.3
+   ],
+   "layout": "framed",
+   "kicker": "Zelensky to Britain",
+   "headline": "\"They hate you\"",
+   "dek": "Ukraine's leader warns Russia will target UK markets",
+   "caption": "Volodymyr Zelensky (file photo)",
+   "credit": "Photo: President.gov.ua, CC BY 4.0",
+   "say": "\"Russia hates us... they hate you. You're an enemy.\" That's Volodymyr Zelensky's warning to Britain, as he visits London."
+  },
+  {
+   "type": "map",
+   "title": "Zelensky's warning",
+   "highlight": [
+    {
+     "name": "United Kingdom",
+     "color": "blue",
+     "label": "UK"
+    },
+    {
+     "name": "Russia",
+     "color": "red",
+     "label": "RUSSIA"
+    }
+   ],
+   "focus": [
+    -12,
+    40,
+    60,
+    66
+   ],
+   "markers": [
+    {
+     "name": "London",
+     "lat": 51.507,
+     "lon": -0.128,
+     "label": "London",
+     "cue": "London"
+    }
+   ],
+   "say": "He says Russia wants to hit London's financial markets. And that warning reaches far beyond Britain."
+  },
+  {
+   "type": "quote",
+   "text": "A lot of hybrid attacks will be on your country and on other countries.",
+   "speaker": "Volodymyr Zelensky",
+   "role": "Interview with The Telegraph",
+   "source": "Reuters, Euronews",
+   "say": "In an interview with The Telegraph, Zelensky said, quote: \"A lot of hybrid attacks will be on your country and on other countries.\""
+  },
+  {
+   "type": "quote",
+   "text": "For them it's very important to destroy financial markets, and this is one of the huge financial centres.",
+   "speaker": "Volodymyr Zelensky",
+   "role": "On Russia and London",
+   "source": "Reuters, AP",
+   "say": "And he added that for Russia, \"it's very important to destroy financial markets, and this is one of the huge financial centres.\""
+  },
+  {
+   "type": "icon",
+   "icon": "security",
+   "text": "Hybrid attacks",
+   "sub": "Damage without missiles",
+   "color": "red",
+   "say": "Hybrid attacks are hard to see coming. No missiles, no declared war."
+  },
+  {
+   "type": "bullets",
+   "title": "What MI6's chief warned on Saturday",
+   "items": [
+    {
+     "text": "Sabotage",
+     "cue": "sabotage"
+    },
+    {
+     "text": "Assassination attempts",
+     "cue": "assassination"
+    },
+    {
+     "text": "Espionage",
+     "cue": "espionage"
+    },
+    {
+     "text": "Cyberattacks",
+     "cue": "cyber"
+    }
+   ],
+   "say": "On Saturday, Britain's MI6 chief Blaise Metreweli said Russia is using sabotage, assassination attempts, espionage and cyberattacks to deter Ukraine's backers."
+  },
+  {
+   "type": "photo",
+   "file": "/home/claude/nv/assets/photo-bank/people/putin_serio_1.jpg",
+   "focus_point": [
+    0.65,
+    0.3
+   ],
+   "layout": "framed",
+   "kicker": "Kremlin",
+   "headline": "Russia denies hybrid attacks",
+   "dek": "Moscow rejects claims of a campaign across Europe",
+   "caption": "Vladimir Putin (file photo)",
+   "credit": "Photo: kremlin.ru, CC BY 4.0",
+   "say": "Russia denies carrying out hybrid attacks across Europe. But look at what happened overnight."
+  },
+  {
+   "type": "stat",
+   "value": 114,
+   "label": "Russian attack drones overnight",
+   "sub": "88 shot down or suppressed",
+   "icon": "crisis_alert",
+   "color": "red",
+   "source": "Ukraine's Air Force",
+   "say": "Ukraine's air force says Russia launched one hundred fourteen attack drones. Eighty-eight were shot down or suppressed."
+  },
+  {
+   "type": "map",
+   "title": "Overnight strikes in Ukraine",
+   "highlight": [
+    {
+     "name": "Ukraine",
+     "color": "gold",
+     "label": false
+    }
+   ],
+   "focus": [
+    29,
+    45.5,
+    40.5,
+    52.5
+   ],
+   "markers": [
+    {
+     "name": "Kryvyi Rih",
+     "lat": 47.91,
+     "lon": 33.39,
+     "label": "Kryvyi Rih",
+     "cue": "Kryvyi"
+    }
+   ],
+   "say": "In Kryvyi Rih, a drone slammed into a five-story apartment building, killing one person and injuring six."
+  },
+  {
+   "type": "map",
+   "title": "Kharkiv region",
+   "highlight": [
+    {
+     "name": "Ukraine",
+     "color": "gold",
+     "label": false
+    }
+   ],
+   "focus": [
+    33.5,
+    47.5,
+    39.5,
+    51.5
+   ],
+   "markers": [
+    {
+     "name": "Izium",
+     "lat": 49.21,
+     "lon": 37.26,
+     "label": "Izium",
+     "cue": "Izium"
+    },
+    {
+     "name": "Kharkiv",
+     "lat": 49.99,
+     "lon": 36.23,
+     "label": "Kharkiv"
+    }
+   ],
+   "say": "In Izium, officials say a Russian glide bomb killed two people."
+  },
+  {
+   "type": "headline",
+   "kicker": "Energy targeted",
+   "headline": "Gas worker killed in Kharkiv region",
+   "dek": "Naftogaz says three colleagues were injured",
+   "icon": "local_fire_department",
+   "say": "And Ukraine's gas company Naftogaz says one of its workers was killed when a facility in the Kharkiv region was hit."
+  },
+  {
+   "type": "stat",
+   "value": 210,
+   "label": "Ukrainian drones Russia says it downed",
+   "sub": "Russian Defense Ministry claim, overnight",
+   "icon": "shield",
+   "color": "blue",
+   "source": "Russian Defense Ministry via TASS, AP",
+   "say": "Russia, for its part, claims it downed two hundred ten Ukrainian drones overnight."
+  },
+  {
+   "type": "timeline",
+   "title": "Zelensky's UK visit",
+   "events": [
+    {
+     "date": "Sunday",
+     "text": "Lands at RAF Brize Norton",
+     "cue": "landed"
+    },
+    {
+     "date": "Monday",
+     "text": "Summit on Crimea in London",
+     "cue": "summit"
+    },
+    {
+     "date": "Monday",
+     "text": "Due to meet PM Andy Burnham",
+     "cue": "Burnham"
+    }
+   ],
+   "say": "Zelensky landed in Britain on Sunday. Today he joins a parliamentary summit on Crimea and is due to meet Prime Minister Andy Burnham."
+  },
+  {
+   "type": "headline",
+   "kicker": "UK-Ukraine",
+   "headline": "Drone deal by year-end",
+   "dek": "Zelensky says signing is planned by year-end",
+   "icon": "handshake",
+   "say": "He says Ukraine is preparing to sign a drone deal with Britain by the end of this year."
+  },
+  {
+   "type": "headline",
+   "kicker": "G20 next week",
+   "headline": "Zelensky ready to face Putin",
+   "dek": "Trump has not invited him; Putin is not expected to attend",
+   "icon": "handshake",
+   "say": "But he wants a bigger meeting. Zelensky says he's willing to attend next week's G20 in the United States to meet Putin."
+  },
+  {
+   "type": "versus",
+   "title": "The G20 invite question",
+   "left": {
+    "title": "Zelensky",
+    "color": "blue",
+    "points": [
+     "Willing to go",
+     "Not invited by Trump"
+    ]
+   },
+   "right": {
+    "title": "Putin",
+    "color": "red",
+    "points": [
+     "Invited",
+     "Not expected to attend"
+    ]
+   },
+   "say": "President Trump has not invited him. Putin was invited, but is not expected to go."
+  },
+  {
+   "type": "photo",
+   "file": "/home/claude/nv/assets/photo-bank/places/kremlin_moscou_1.jpg",
+   "focus_point": [
+    0.6,
+    0.45
+   ],
+   "layout": "framed",
+   "kicker": "What's next",
+   "headline": "Will Putin show up?",
+   "dek": "The G20 is next week",
+   "caption": "Moscow Kremlin (file photo)",
+   "credit": "Photo: okruz, CC BY-SA 4.0",
+   "say": "So will Putin show up, and will Zelensky get a seat at the table? Follow Capitol Globe News for the answer."
+  }
+ ]
+}
