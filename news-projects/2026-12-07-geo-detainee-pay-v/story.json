@@ -1,0 +1,267 @@
+{
+ "meta": {
+  "channel": "Capitol Globe News",
+  "brand": "#C8102E",
+  "template": "politics",
+  "category": "Immigration",
+  "title": "Supreme Court rejects GEO Group appeals",
+  "lower": "Supreme Court turns away GEO Group in $1-a-day detainee case",
+  "published_at": "2026-12-07T09:30-05:00",
+  "date": "Dec 7, 2026",
+  "time": "2:30 PM ET",
+  "short": true,
+  "target_seconds": 110,
+  "hook_type": "number",
+  "ticker": [
+   "Supreme Court denies GEO Group appeals over Washington detainee pay and detention law",
+   "Supreme Court hears third-country deportation case Wednesday",
+   "Judge orders ICE to return woman deported to Ghana",
+   "Federal judge strikes down refugee detention policy in Boston",
+   "ICE shooting in San Antonio under federal and local investigation"
+  ],
+  "thumb": {
+   "text": "PAID $1 A DAY",
+   "highlight": "$1",
+   "tag": "IMMIGRATION",
+   "photo": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/suprema_corte_1.jpg",
+   "focus_point": [
+    0.7,
+    0.4
+   ]
+  },
+  "caption_keywords": [
+   "GEO",
+   "Supreme Court",
+   "minimum wage"
+  ],
+  "mood": "tense"
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "Supreme Court",
+   "headline": "Paid $1 a day. Appeal denied.",
+   "dek": "GEO Group loses its bid at the Supreme Court",
+   "icon": "gavel",
+   "say": "The Supreme Court just turned away a private prison giant that paid ICE detainees a dollar a day."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/suprema_corte_1.jpg",
+   "focus_point": [
+    0.7,
+    0.4
+   ],
+   "layout": "full",
+   "caption": "U.S. Supreme Court (file photo)",
+   "say": "Now a judgment of more than twenty-three million dollars stands. And the Trump administration had urged the justices to take the case.",
+   "request": "photo bank file photo"
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/centro_detencao_1.jpg",
+   "focus_point": [
+    0.55,
+    0.5
+   ],
+   "layout": "framed",
+   "kicker": "GEO Group",
+   "headline": "GEO runs ICE centers",
+   "dek": "Including Tacoma's, since 2005",
+   "caption": "Detention center in Karnes County, Texas (file photo)",
+   "say": "The company is GEO Group. It has run the Northwest ICE Processing Center in Tacoma, Washington, since 2005.",
+   "request": "photo bank file photo"
+  },
+  {
+   "type": "stat",
+   "value": 1,
+   "prefix": "$",
+   "label": "Typical pay per day",
+   "sub": "Cooking, cleaning, laundry",
+   "icon": "payments",
+   "source": "Court records via Reuters",
+   "say": "Detainees there cooked, cleaned and did laundry. The usual pay? One dollar a day."
+  },
+  {
+   "type": "headline",
+   "kicker": "ICE rules",
+   "headline": "$1 a day is the federal floor",
+   "dek": "ICE reimburses contractors that dollar",
+   "icon": "policy",
+   "say": "Federal detention standards require at least a dollar a day, and ICE pays contractors back that dollar."
+  },
+  {
+   "type": "stat",
+   "value": 13.69,
+   "decimals": 2,
+   "prefix": "$",
+   "label": "Washington minimum wage per hour",
+   "sub": "In 2021, the year of the verdict",
+   "icon": "price_change",
+   "source": "Reuters",
+   "say": "In 2021, Washington's minimum wage was thirteen dollars and sixty-nine cents an hour."
+  },
+  {
+   "type": "us_map",
+   "title": "Tacoma, Washington",
+   "highlight": [
+    {
+     "name": "Washington",
+     "color": "blue",
+     "label": "WASHINGTON"
+    }
+   ],
+   "focus": [
+    "Washington",
+    "Oregon"
+   ],
+   "markers": [
+    {
+     "name": "Tacoma",
+     "lat": 47.25,
+     "lon": -122.44,
+     "label": "Tacoma",
+     "cue": "Tacoma"
+    }
+   ],
+   "say": "Washington state and a group of detainees sued GEO in 2017."
+  },
+  {
+   "type": "headline",
+   "kicker": "2021 · Tacoma",
+   "headline": "Jury sides with detainees",
+   "dek": "GEO must pay state minimum wage",
+   "icon": "gavel",
+   "say": "In 2021, a federal jury in Tacoma sided with them."
+  },
+  {
+   "type": "bars",
+   "title": "What GEO owes",
+   "prefix": "$",
+   "suffix": "M",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "Back pay to detainees",
+     "value": 17.3,
+     "highlight": true
+    },
+    {
+     "label": "Unjust enrichment to state",
+     "value": 5.9
+    }
+   ],
+   "source": "Reuters, SCOTUSblog",
+   "say": "A jury awarded about seventeen point three million dollars in back pay. A judge added about five point nine million to the state for unjust enrichment."
+  },
+  {
+   "type": "timeline",
+   "title": "The road to the Supreme Court",
+   "events": [
+    {
+     "date": "2017",
+     "text": "State and detainees sue"
+    },
+    {
+     "date": "2021",
+     "text": "Verdict; work program suspended",
+     "cue": "suspended"
+    },
+    {
+     "date": "Appeal",
+     "text": "WA top court: detainees are employees",
+     "cue": "employees"
+    },
+    {
+     "date": "Appeal",
+     "text": "Ninth Circuit upholds judgment",
+     "cue": "Ninth"
+    }
+   ],
+   "say": "GEO suspended the work program after the verdict. Washington's Supreme Court later ruled detainees at a private center count as employees, and the Ninth Circuit upheld the judgment."
+  },
+  {
+   "type": "collage",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/suprema_corte_2.jpg",
+   "tint": "blue",
+   "layout": "right",
+   "people": [
+    {
+     "file": "bank:trump_serio_1"
+    }
+   ],
+   "kicker": "GEO's argument",
+   "headline": "Trump team backed GEO",
+   "dek": "Solicitor General urged the court to hear it",
+   "credit": "Illustration · file photos",
+   "say": "GEO argued a state can't impose its minimum wage on a federal contractor running federal detention."
+  },
+  {
+   "type": "headline",
+   "kicker": "Trump administration",
+   "headline": "Solicitor General backed GEO",
+   "dek": "Urged the court to take the wage case",
+   "icon": "account_balance",
+   "say": "The Trump administration's top lawyer, Solicitor General D. John Sauer, sided with GEO in the wage case and urged the court to take it."
+  },
+  {
+   "type": "document",
+   "doc_title": "Supreme Court Order List",
+   "doc_source": "Monday, December 7, 2026",
+   "lines": [
+    "CERTIORARI DENIED",
+    "25-828  THE GEO GROUP, INC. V. NWAUZOR, ET AL.",
+    "26-71  THE GEO GROUP, INC. V. FERGUSON, GOV. OF WA",
+    "No dissent noted"
+   ],
+   "highlight": [
+    1,
+    2
+   ],
+   "kicker": "Supreme Court",
+   "headline": "Both appeals denied",
+   "say": "This morning, the justices said no. Both GEO appeals landed on the denied list, with no explanation and no noted dissent."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/agentes_ice_prisao_1.jpg",
+   "focus_point": [
+    0.5,
+    0.45
+   ],
+   "layout": "framed",
+   "kicker": "Second case",
+   "headline": "Washington's rules stay",
+   "dek": "2023 law: health, safety, state inspections",
+   "caption": "ICE officers (file photo)",
+   "say": "The court also turned away GEO's challenge to a 2023 Washington law that sets health and safety rules there, including unannounced state inspections.",
+   "request": "photo bank file photo"
+  },
+  {
+   "type": "bullets",
+   "title": "What it means",
+   "items": [
+    {
+     "text": "Not a ruling on the merits",
+     "cue": "merits"
+    },
+    {
+     "text": "No national precedent",
+     "cue": "precedent"
+    },
+    {
+     "text": "Washington judgment stands",
+     "cue": "stands"
+    }
+   ],
+   "say": "A denial is not a ruling on the merits, and it sets no national precedent. But in Washington, the judgment stands."
+  },
+  {
+   "type": "icon",
+   "icon": "gavel",
+   "text": "Will other states follow?",
+   "sub": "Private ICE detention under the spotlight",
+   "say": "The big question now: will other states try the same thing with private ICE detention centers? Follow for what comes next."
+  }
+ ]
+}
