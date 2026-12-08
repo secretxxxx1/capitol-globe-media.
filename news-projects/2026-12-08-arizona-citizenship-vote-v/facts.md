@@ -1,0 +1,15 @@
+# Facts — RNC v. Mi Familia Vota (No. 25-1017), argued Tue Dec 8, 2026, 10 a.m. ET
+- Supreme Court heard argument Dec 8, 2026 on two 2022 Arizona laws (HB 2492, HB 2243). [CBS 12/7; Fox 12/8; WCTI/WPDE 12/8; AP via AOL 12/8]
+- HB 2492: applicants using Arizona's state form must show documentary proof of citizenship (birth certificate, passport); without it, state-form application rejected. [Political.org; Votebeat; CBS; RedState]
+- HB 2243: monthly checks of rolls (SAVE) for voters officials have reason to believe are noncitizens; cancellation even inside 90 days before an election. [Votebeat; CBS; Particle]
+- NVRA (1993) bars systematic removals within 90 days of a federal election. [CBS; Votebeat]
+- District court (2023) and divided 9th Circuit (Feb 25, 2025) blocked the provisions. [CBS; WCTI; Political.org]
+- RNC is petitioner; Trump DOJ backs RNC; Hashim Mooppan (DOJ) argued for administration. [AP/AOL; Constitution Center; SCOTUSblog; Political.org]
+- Kagan: RNC reading is "basically asking us to read ineligible voters the opposite way that 99 of 100 people would say that phrase means." [AP/AOL]
+- Barrett: "Why is it important to Arizona to be able to do this kind of systematic non-citizenship purge within 90 days" [AP/AOL]; AP calls her a justice whose vote could be key.
+- Sotomayor: documents "can take months, sometimes years" for naturalized citizens; "This is a process that's not as easy as most people imagine." [AP/AOL]
+- 2024: ~218,000 longtime Arizona voters had been marked as having proven citizenship without it, due to an MVD coding error. [Votebeat 2024 via RedState; to verify]
+- RNC chair Joe Gruters: "The RNC is moving full steam ahead to protect the vote for 2028: This is where it starts" [Fox 12/8]
+- Mi Familia Vota president Héctor Sánchez Barba: "This case is about whether an eligible American citizen who follows the rules can be registered to vote." [Votebeat]
+- Decision expected by end of June 2027. [Washington Examiner; Votebeat; AP]
+- 2013 Arizona v. Inter Tribal Council: 7-2, Arizona can't add DPOC to the federal form. [RedState; Political.org; CBS]

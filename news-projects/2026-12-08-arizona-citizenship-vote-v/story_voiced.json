@@ -1,0 +1,227 @@
+{
+ "meta": {
+  "channel": "Capitol Globe News",
+  "brand": "#C8102E",
+  "template": "politics",
+  "category": "Supreme Court",
+  "title": "Supreme Court weighs proof of citizenship to vote",
+  "lower": "Supreme Court hears Arizona proof-of-citizenship voting fight",
+  "published_at": "2026-12-08T10:00-05:00",
+  "date": "Dec 8, 2026",
+  "time": "12:30 PM ET",
+  "short": true,
+  "target_seconds": 95,
+  "hook_type": "stakes",
+  "ticker": [
+   "Supreme Court hears Arizona proof-of-citizenship voting case",
+   "Trump Justice Department backs RNC in Arizona voter-roll fight",
+   "Funding deadline Friday: shutdown possible Saturday 12:01 a.m.",
+   "Fed begins two-day meeting; decision Wednesday",
+   "ICE lodges detainer on suspect in Minnesota police chief killing"
+  ],
+  "thumb": {
+   "text": "PROVE CITIZENSHIP TO VOTE?",
+   "highlight": "PROVE",
+   "tag": "SUPREME COURT",
+   "photo": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/suprema_corte_1.jpg",
+   "focus_point": [
+    0.7,
+    0.4
+   ]
+  },
+  "caption_keywords": [
+   "Supreme Court",
+   "citizenship",
+   "Arizona",
+   "90 days"
+  ],
+  "mood": "tense"
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "Supreme Court",
+   "headline": "Prove you're a citizen to vote?",
+   "dek": "Arizona's laws before the justices today",
+   "icon": "how_to_vote",
+   "say": "This morning, the Supreme Court weighed a Trump-backed push to make Arizona voters prove they're citizens."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/suprema_corte_1.jpg",
+   "focus_point": [
+    0.7,
+    0.4
+   ],
+   "layout": "full",
+   "caption": "U.S. Supreme Court (file photo)",
+   "say": "The justices clashed fast. Justice Elena Kagan said Republicans read a key phrase the opposite way ninety-nine of a hundred people would.",
+   "request": "photo bank file photo"
+  },
+  {
+   "type": "us_map",
+   "title": "Arizona",
+   "highlight": [
+    {
+     "name": "Arizona",
+     "color": "red",
+     "label": "ARIZONA"
+    }
+   ],
+   "focus": [
+    "Arizona",
+    "New Mexico",
+    "Nevada"
+   ],
+   "markers": [
+    {
+     "name": "Phoenix",
+     "lat": 33.45,
+     "lon": -112.07,
+     "label": "Phoenix",
+     "cue": "two laws"
+    }
+   ],
+   "say": "It started in Arizona. In 2022, the state passed two laws."
+  },
+  {
+   "type": "headline",
+   "kicker": "Law 1 \u00b7 HB 2492",
+   "headline": "Show your papers to register",
+   "dek": "Birth certificate or passport on the state form",
+   "icon": "badge",
+   "say": "First: register on the state form, and you must show proof of citizenship, like a birth certificate or passport."
+  },
+  {
+   "type": "icon",
+   "icon": "block",
+   "text": "No proof? Rejected.",
+   "sub": "State-form applications without documents",
+   "say": "No proof, and that application gets rejected."
+  },
+  {
+   "type": "headline",
+   "kicker": "Law 2 \u00b7 HB 2243",
+   "headline": "Monthly citizenship checks",
+   "dek": "Officials check voters they suspect are not citizens",
+   "icon": "fact_check",
+   "say": "Second: monthly citizenship checks of the voter rolls."
+  },
+  {
+   "type": "headline",
+   "kicker": "Even close to elections",
+   "headline": "Flagged voters can be cancelled",
+   "dek": "Even in the last 90 days before an election",
+   "icon": "person_remove",
+   "say": "Flagged voters can be cancelled, even in the final ninety days before an election."
+  },
+  {
+   "type": "document",
+   "doc_title": "National Voter Registration Act",
+   "doc_source": "52 U.S.C. \u00a7 20507(c)(2)(A)",
+   "lines": [
+    "A State shall complete, not later than",
+    "90 days prior to the date of a primary or",
+    "general election for Federal office, any program",
+    "to systematically remove the names",
+    "of ineligible voters"
+   ],
+   "highlight": [
+    1,
+    4
+   ],
+   "kicker": "The conflict",
+   "headline": "The 90-day rule",
+   "say": "But a 1993 federal law bans systematic purges in those last ninety days."
+  },
+  {
+   "type": "headline",
+   "kicker": "Lower courts",
+   "headline": "Key parts blocked",
+   "dek": "A divided Ninth Circuit agreed",
+   "icon": "gavel",
+   "say": "Lower courts blocked key parts of both laws, and a divided appeals court agreed."
+  },
+  {
+   "type": "collage",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/suprema_corte_2.jpg",
+   "tint": "red",
+   "layout": "right",
+   "people": [
+    {
+     "file": "bank:trump_serio_1"
+    }
+   ],
+   "kicker": "Today's argument",
+   "headline": "Trump DOJ sides with the RNC",
+   "dek": "Republicans want both laws back",
+   "credit": "Illustration \u00b7 file photos",
+   "say": "Now the Republican National Committee wants them back, and Trump's Justice Department argued on its side today."
+  },
+  {
+   "type": "quote",
+   "text": "Why is it important to Arizona to be able to do this kind of systematic non-citizenship purge within 90 days?",
+   "speaker": "Justice Amy Coney Barrett",
+   "role": "Oral argument, Dec. 8, 2026",
+   "source": "AP",
+   "say": "But Justice Amy Coney Barrett, a conservative whose vote could be key, asked why Arizona needs these purges inside ninety days, instead of doing it earlier."
+  },
+  {
+   "type": "quote",
+   "text": "This is a process that's not as easy as most people imagine.",
+   "speaker": "Justice Sonia Sotomayor",
+   "role": "Oral argument, Dec. 8, 2026",
+   "source": "AP",
+   "say": "Justice Sonia Sotomayor warned that getting documents can take naturalized citizens months, sometimes years."
+  },
+  {
+   "type": "stat",
+   "value": 218000,
+   "label": "Voters treated as proven citizens",
+   "sub": "They never were \u00b7 Arizona records error, 2024",
+   "icon": "error",
+   "source": "Arizona Secretary of State via AP",
+   "say": "And the twist: in 2024, a state records error let about two hundred eighteen thousand voters be treated as proven citizens when they never were."
+  },
+  {
+   "type": "versus",
+   "title": "Two sides",
+   "left": {
+    "title": "RNC",
+    "color": "gop",
+    "points": [
+     "Only citizens should vote",
+     "Protect the vote for 2028"
+    ]
+   },
+   "right": {
+    "title": "Voting groups",
+    "color": "dem",
+    "points": [
+     "Eligible citizens purged",
+     "Documents hard to get"
+    ]
+   },
+   "say": "Republicans say this is where the fight to protect the 2028 vote starts. Voting groups say eligible citizens will get shut out."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/capitolio_2.jpg",
+   "focus_point": [
+    0.5,
+    0.4
+   ],
+   "layout": "full",
+   "caption": "U.S. Capitol (file photo)",
+   "say": "A ruling is expected by early summer, and it could shape voting rules in other states before 2028.",
+   "request": "photo bank file photo"
+  },
+  {
+   "type": "icon",
+   "icon": "how_to_vote",
+   "text": "Should voters have to prove citizenship?",
+   "sub": "Tell us below",
+   "say": "Should every voter have to prove citizenship to register? Tell us below. Follow for updates."
+  }
+ ]
+}
