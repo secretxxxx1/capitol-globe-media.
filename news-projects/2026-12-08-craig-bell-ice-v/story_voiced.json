@@ -1,0 +1,243 @@
+{
+ "meta": {
+  "channel": "Capitol Globe News",
+  "brand": "#C8102E",
+  "template": "auto",
+  "category": "Crime",
+  "title": "Minnesota police chief killed; ICE wants the suspect",
+  "lower": "ICE wants suspect in Minnesota police chief's killing",
+  "published_at": "2026-12-08T09:35-05:00",
+  "date": "Dec 8, 2026",
+  "time": "6:15 PM ET",
+  "short": true,
+  "target_seconds": 95,
+  "hook_type": "stakes",
+  "ticker": [
+   "ICE lodges detainer on suspect in Minnesota police chief killing",
+   "Charging deadline for both suspects: noon Wednesday",
+   "Funeral for Chief Craig Bell set for noon Wednesday in Minneapolis",
+   "Funding deadline Friday: shutdown possible Saturday 12:01 a.m.",
+   "Supreme Court hears Arizona proof-of-citizenship voting case"
+  ],
+  "thumb": {
+   "text": "HAND HIM OVER?",
+   "highlight": "HAND",
+   "tag": "CRIME",
+   "photo": "media/img_01.jpg",
+   "focus_point": [
+    0.5,
+    0.5
+   ]
+  },
+  "caption_keywords": [
+   "Craig Bell",
+   "ICE",
+   "Hennepin County",
+   "noon Wednesday",
+   "illegally"
+  ],
+  "mood": "tense"
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "Minnesota",
+   "headline": "Fallen chief laid to rest at noon",
+   "dek": "Noon Wednesday, Minneapolis",
+   "icon": "local_police",
+   "say": "Tomorrow at noon, Minnesota police chief Craig Bell will be laid to rest."
+  },
+  {
+   "type": "countdown",
+   "kicker": "Same hour",
+   "hours": 17,
+   "minutes": 45,
+   "label": "Charging deadline: noon Wednesday",
+   "sub": "Two men arrested, no charges yet",
+   "say": "That is the same hour prosecutors must charge the two men arrested in his killing."
+  },
+  {
+   "type": "photo",
+   "file": "media/img_01.jpg",
+   "layout": "framed",
+   "kicker": "Fallen chief",
+   "headline": "Chief Craig Bell, 55",
+   "dek": "Elko New Market Police",
+   "caption": "Craig Bell (file photo)",
+   "request": "Official portrait of Elko New Market (MN) Police Chief Craig Bell, ideally vertical; also the likeness for the thumbnail",
+   "say": "And Washington says the main suspect should never have been in this country at all.",
+   "credit": "Photo: Elko New Market Police Department",
+   "focus_point": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "type": "us_map",
+   "title": "Minnesota",
+   "highlight": [
+    {
+     "name": "Minnesota",
+     "color": "red",
+     "label": "MINNESOTA"
+    }
+   ],
+   "focus": [
+    "Minnesota",
+    "Wisconsin",
+    "Iowa"
+   ],
+   "markers": [
+    {
+     "name": "Minneapolis",
+     "lat": 44.98,
+     "lon": -93.27,
+     "label": "Minneapolis",
+     "cue": "six"
+    }
+   ],
+   "say": "Friday, around six in the morning, the off-duty chief stepped outside his home in south Minneapolis."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/viatura_policial_ia_1.jpg",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "layout": "framed",
+   "kicker": "Friday, 6 a.m.",
+   "headline": "Shot confronting car break-ins",
+   "dek": "Off duty, outside his own home",
+   "caption": "Police vehicle (illustration)",
+   "say": "Police say he confronted people breaking into vehicles. He fired his gun, and was shot multiple times.",
+   "request": "photo bank file photo"
+  },
+  {
+   "type": "headline",
+   "kicker": "A second career",
+   "headline": "Died at 55",
+   "dek": "He joined policing in his thirties",
+   "icon": "military_tech",
+   "say": "Bell, fifty-five, died at the hospital. He came to policing as a second career."
+  },
+  {
+   "type": "headline",
+   "kicker": "The manhunt",
+   "headline": "Blood trail near neighbors' homes",
+   "dek": "It led police to a nearby garage",
+   "icon": "search",
+   "say": "Neighbors found blood near their homes."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/faixa_policial_ia_1.jpg",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "layout": "framed",
+   "kicker": "Hours later",
+   "headline": "Wounded suspect found hiding",
+   "dek": "Inside a car in a garage",
+   "caption": "Police tape (illustration)",
+   "request": "photo bank file image",
+   "say": "Police found a wounded twenty-four-year-old hiding in a car inside a garage."
+  },
+  {
+   "type": "headline",
+   "kicker": "Second arrest",
+   "headline": "26-year-old caught after a chase",
+   "dek": "Investigators: no other suspects sought",
+   "icon": "directions_car",
+   "say": "A second man, twenty-six, was caught after a chase. Investigators say they are not looking for anyone else."
+  },
+  {
+   "type": "headline",
+   "kicker": "Homeland Security",
+   "headline": "\"In the country illegally\"",
+   "dek": "DHS: entered from Mexico, date and place unknown",
+   "icon": "gpp_bad",
+   "say": "Then Homeland Security went public. It says the twenty-four-year-old entered the U.S. illegally from Mexico, at an unknown date and place."
+  },
+  {
+   "type": "photo",
+   "file": "media/img_02.jpg",
+   "layout": "framed",
+   "kicker": "DHS Secretary",
+   "headline": "Markwayne Mullin",
+   "dek": "\"Never should have been in this country\"",
+   "caption": "Markwayne Mullin (file photo)",
+   "request": "Photo of DHS Secretary Markwayne Mullin (portrait or at a podium), vertical or horizontal",
+   "say": "Secretary Markwayne Mullin said the chief's killer never should have been in this country to begin with.",
+   "credit": "Photo: Tia Dufour / DHS",
+   "focus_point": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/agentes_ice_prisao_1.jpg",
+   "layout": "framed",
+   "kicker": "Monday",
+   "headline": "ICE files a detainer",
+   "dek": "Asks Hennepin County to hand him over",
+   "caption": "ICE officers (file photo)",
+   "say": "On Monday, ICE filed a detainer, asking Hennepin County to hand him over for deportation.",
+   "request": "photo bank file photo"
+  },
+  {
+   "type": "headline",
+   "kicker": "The standoff",
+   "headline": "County ignores ICE holds",
+   "dek": "For roughly a decade, the Star Tribune reports",
+   "icon": "block",
+   "say": "But the Star Tribune reports the county has not honored ICE hold requests for roughly a decade."
+  },
+  {
+   "type": "headline",
+   "kicker": "Court records",
+   "headline": "Multiple theft convictions",
+   "dek": "24-year-old's record dates back to 2022 \u00b7 MPR News",
+   "icon": "gavel",
+   "say": "MPR News reports his record dates back to 2022, with multiple theft convictions."
+  },
+  {
+   "type": "headline",
+   "kicker": "The twist",
+   "headline": "\"Charged\"? Not yet",
+   "dek": "No charges filed as of Tuesday morning",
+   "icon": "report",
+   "say": "And one twist. Mullin said he was charged. But as of Tuesday morning, no charges had been filed. Prosecutors have until noon tomorrow."
+  },
+  {
+   "type": "versus",
+   "title": "Two sides",
+   "left": {
+    "title": "Hand him over",
+    "color": "gop",
+    "points": [
+     "He should be deported",
+     "Cooperate with ICE"
+    ]
+   },
+   "right": {
+    "title": "Sanctuary policy",
+    "color": "dem",
+    "points": [
+     "Local jails aren't ICE",
+     "Holds need a warrant"
+    ]
+   },
+   "say": "Supporters of ICE say sanctuary rules put officers at risk. Defenders say local jails should not do federal immigration work."
+  },
+  {
+   "type": "icon",
+   "icon": "how_to_vote",
+   "text": "Should the county hand him to ICE?",
+   "sub": "Tell us below",
+   "say": "Should Hennepin County hand him over to ICE? Tell us below. Follow for updates."
+  }
+ ]
+}
