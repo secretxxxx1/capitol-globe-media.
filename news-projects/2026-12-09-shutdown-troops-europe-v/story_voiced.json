@@ -1,0 +1,206 @@
+{
+ "meta": {
+  "channel": "Capitol Globe News",
+  "brand": "#C8102E",
+  "template": "auto",
+  "category": "Politics",
+  "title": "Shutdown clock: Trump warns troops could leave Europe",
+  "lower": "Congress has until midnight Friday to avoid a shutdown",
+  "published_at": "2026-12-09T13:40-05:00",
+  "date": "Dec 9, 2026",
+  "time": "6:10 PM ET",
+  "short": true,
+  "target_seconds": 95,
+  "hook_type": "countdown",
+  "ticker": [
+   "House passes stopgap funding bill 344-74",
+   "Senate delays key shutdown vote",
+   "Government funding runs out Friday at 11:59 p.m. ET",
+   "Houthi strike hits Riyadh's Kingdom Tower, 13 hurt",
+   "Russia launches overnight missile and drone attack on Ukraine"
+  ],
+  "thumb": {
+   "text": "TROOPS OUT OF EUROPE?",
+   "highlight": "EUROPE",
+   "tag": "WHITE HOUSE",
+   "photo": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/people/trump_bravo_2.jpg",
+   "focus_point": [
+    0.5,
+    0.35
+   ]
+  },
+  "caption_keywords": [
+   "shutdown",
+   "midnight Friday",
+   "Ukraine",
+   "Europe",
+   "NATO",
+   "344",
+   "80,000"
+  ],
+  "mood": "tense"
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "Shutdown clock",
+   "headline": "Troops out of Europe?",
+   "dek": "Congress has until midnight Friday",
+   "icon": "timer",
+   "say": "Right now, the clock is ticking. If Congress doesn't fund the government by midnight Friday, Trump warns U.S. troops could be pulled from Europe, and aid to Ukraine cut off."
+  },
+  {
+   "type": "collage",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/casa_branca_2.jpg",
+   "tint": "red",
+   "layout": "right",
+   "people": [
+    {
+     "file": "bank:trump_bravo_2"
+    }
+   ],
+   "kicker": "Trump's warning",
+   "headline": "\"Including Ukraine and NATO\"",
+   "dek": "Truth Social post, Dec. 7",
+   "credit": "Illustration \u00b7 file photos",
+   "say": "Trump wrote it himself. If Democrats force a shutdown, he said, he'll be forced to move troops from Asia, Europe, including Ukraine and NATO, and Africa."
+  },
+  {
+   "type": "quote",
+   "text": "We will not be in a position to give any further Foreign Aid, including to Ukraine.",
+   "speaker": "President Donald Trump",
+   "role": "Truth Social, Dec. 7, 2026",
+   "source": "CBS News",
+   "say": "And, quote, we will not be in a position to give any further foreign aid, including to Ukraine."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/pentagono_aereo_1.jpg",
+   "focus_point": [
+    0.52,
+    0.55
+   ],
+   "layout": "framed",
+   "kicker": "The Pentagon",
+   "headline": "A plan to halt Ukraine support",
+   "dek": "Document seen by CBS News",
+   "caption": "The Pentagon (file photo)",
+   "request": "photo bank file photo",
+   "say": "The Pentagon has a plan. A document seen by CBS News says Pete Hegseth's department would immediately suspend all U.S. military activities in support of Ukraine."
+  },
+  {
+   "type": "stat",
+   "value": 80000,
+   "prefix": "~",
+   "label": "U.S. troops in Europe",
+   "sub": "Plan gives no number to be moved",
+   "icon": "groups",
+   "source": "CBS News",
+   "say": "European Command would start moving some of the roughly eighty thousand U.S. troops in Europe. How many, and where? It doesn't say."
+  },
+  {
+   "type": "votes",
+   "chamber": "House",
+   "title": "Stopgap to March 19",
+   "yes": 344,
+   "no": 74,
+   "total": 418,
+   "threshold": 279,
+   "result": "PASSED",
+   "sub": "Two-thirds needed",
+   "say": "Today, the House passed a stopgap bill, three hundred forty-four to seventy-four, funding the government until March nineteenth."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/capitolio_2.jpg",
+   "focus_point": [
+    0.4,
+    0.35
+   ],
+   "layout": "full",
+   "caption": "U.S. Capitol (file photo)",
+   "request": "photo bank file photo",
+   "say": "But the Senate stalled. John Thune delayed a key vote after Democrats refused to move without seeing the text."
+  },
+  {
+   "type": "quote",
+   "text": "I'm not voting for a shell without knowing what's in it.",
+   "speaker": "Sen. Richard Blumenthal (D-Conn.)",
+   "role": "Dec. 9, 2026",
+   "source": "The Hill",
+   "say": "Democrat Richard Blumenthal: I'm not voting for a shell without knowing what's in it."
+  },
+  {
+   "type": "headline",
+   "kicker": "The real fight",
+   "headline": "The war with Iran",
+   "dek": "Democrats want limits on strikes in the deal",
+   "icon": "flight",
+   "say": "The biggest sticking point: the war with Iran. Democrats want limits on military action in the deal. Tim Kaine said Tuesday they're in shouting distance."
+  },
+  {
+   "type": "collage",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/capitolio_3.jpg",
+   "tint": "blue",
+   "layout": "sides",
+   "people": [
+    {
+     "file": "bank:johnson_serio_1"
+    },
+    {
+     "file": "bank:thune_sorrindo_1"
+    }
+   ],
+   "kicker": "Republican split",
+   "headline": "\"We're not going to be jammed\"",
+   "dek": "House bill or Senate bill?",
+   "credit": "Illustration \u00b7 file photos",
+   "say": "Republicans are split too. Speaker Mike Johnson says the House won't be jammed. Thune wants the Senate's own bill."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/people/zelensky_serio_1.jpg",
+   "focus_point": [
+    0.55,
+    0.3
+   ],
+   "layout": "framed",
+   "kicker": "Ukraine is watching",
+   "headline": "\"We need this unity\"",
+   "dek": "Zelensky in Helsinki, Dec. 8",
+   "caption": "Volodymyr Zelensky (file photo)",
+   "credit": "Photo: President.gov.ua (CC BY 4.0)",
+   "request": "photo bank file photo",
+   "say": "Ukraine's Zelensky is watching. Quote, we need this unity between Europe and the U.S."
+  },
+  {
+   "type": "countdown",
+   "hours": 54,
+   "label": "Until funding runs out",
+   "sub": "11:59 p.m. ET Friday",
+   "kicker": "No deal?",
+   "say": "No deal by eleven fifty-nine Friday night, and hundreds of thousands of federal workers could be furloughed right before Christmas."
+  },
+  {
+   "type": "versus",
+   "title": "Your call",
+   "left": {
+    "title": "Pull troops",
+    "color": "gop",
+    "points": [
+     "Shutdown has a price",
+     "Pressure on Democrats"
+    ]
+   },
+   "right": {
+    "title": "Keep them",
+    "color": "dem",
+    "points": [
+     "NATO needs the U.S.",
+     "Don't tie it to budgets"
+    ]
+   },
+   "say": "So, should a budget fight decide whether U.S. troops stay in Europe? Tell us below. Follow for updates."
+  }
+ ]
+}
