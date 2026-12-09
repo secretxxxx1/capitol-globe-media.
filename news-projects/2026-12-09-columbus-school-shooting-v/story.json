@@ -1,0 +1,205 @@
+{
+ "meta": {
+  "channel": "Capitol Globe News",
+  "brand": "#C8102E",
+  "template": "breaking",
+  "urgent_label": "DEVELOPING STORY",
+  "category": "Crime",
+  "title": "Two girls shot dead outside Ohio school",
+  "lower": "Police: mother opened fire on girls' fight near school",
+  "published_at": "2026-12-08T15:25-05:00",
+  "new_development": "Suspect Allesha Young, 37, charged with murder overnight",
+  "date": "Dec 9, 2026",
+  "time": "6:30 AM ET",
+  "short": true,
+  "target_seconds": 95,
+  "hook_type": "stakes",
+  "ticker": [
+   "Columbus: two girls, 12 and 14, killed in shooting near elementary school",
+   "Suspect Allesha Young, 37, arrested at the scene",
+   "Supreme Court hears third-country deportation case today",
+   "Funding deadline Friday 11:59 p.m.: shutdown fight in Congress",
+   "NYC subway killing: two teen suspects due back in court Thursday"
+  ],
+  "thumb": {
+   "text": "FOR WHAT? A FIGHT?",
+   "highlight": "FIGHT",
+   "tag": "CRIME",
+   "photo": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/faixa_policial_ia_1.jpg",
+   "focus_point": [
+    0.5,
+    0.5
+   ]
+  },
+  "caption_keywords": [
+   "Columbus",
+   "Weinland Park",
+   "Allesha Young",
+   "murder",
+   "daughter"
+  ],
+  "mood": "tense"
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "Columbus, Ohio",
+   "headline": "Two girls shot dead outside a school",
+   "dek": "Ages 12 and 14 · Tuesday afternoon",
+   "icon": "crisis_alert",
+   "say": "Two girls, twelve and fourteen, were shot dead outside an Ohio elementary school yesterday afternoon."
+  },
+  {
+   "type": "headline",
+   "kicker": "Police say",
+   "headline": "The shooter was a mother",
+   "dek": "She walked up to a fight involving her daughter",
+   "icon": "report",
+   "say": "And police say the shooter was no stranger. It was a mother, who walked up to a fight involving her own daughter."
+  },
+  {
+   "type": "photo",
+   "file": "media/img_01.jpg",
+   "layout": "framed",
+   "kicker": "Tuesday, just before 3 p.m.",
+   "headline": "Weinland Park Elementary",
+   "dek": "East 7th Avenue, Columbus",
+   "caption": "Weinland Park Elementary (file photo)",
+   "request": "Photo of Weinland Park Elementary School, Columbus, Ohio (exterior, building or sign), horizontal or vertical",
+   "focus_point": [
+    0.45,
+    0.4
+   ],
+   "say": "It happened just before three p.m. Tuesday, on East Seventh Avenue in Columbus, right outside Weinland Park Elementary.",
+   "credit": "Photo: Carvalho.26, CC BY-SA 4.0, cropped"
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/faixa_policial_ia_1.jpg",
+   "layout": "framed",
+   "kicker": "How it started",
+   "headline": "A fight between girls",
+   "dek": "Then a third girl joined in",
+   "caption": "Police tape (illustration)",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "request": "photo bank file image",
+   "say": "Police say it started as a fight between two girls. Then a third girl got involved."
+  },
+  {
+   "type": "headline",
+   "kicker": "Then",
+   "headline": "An adult opened fire",
+   "dek": "Two of the girls who were fighting were hit",
+   "icon": "warning",
+   "say": "Then an adult woman came up and fired a gun, hitting two of the girls who were fighting."
+  },
+  {
+   "type": "headline",
+   "kicker": "The victims",
+   "headline": "Miangel, 14 · Maliaya, 12",
+   "dek": "Both died at the hospital",
+   "icon": "emergency",
+   "say": "Fourteen-year-old Miangel Brunner and twelve-year-old Maliaya Simpson both died at the hospital."
+  },
+  {
+   "type": "headline",
+   "kicker": "School district",
+   "headline": "Not students at that school",
+   "dek": "Both attended other Columbus City Schools",
+   "icon": "school",
+   "say": "Neither girl went to that elementary school. The district says both were Columbus City Schools students."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/viatura_policial_ia_1.jpg",
+   "layout": "framed",
+   "kicker": "Dismissal time",
+   "headline": "School locked down",
+   "dek": "Police: no threat inside the building",
+   "caption": "Police vehicle (illustration)",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "request": "photo bank file image",
+   "say": "The school went on lockdown at dismissal time. Police stressed this was not a school shooting, and there was no threat inside."
+  },
+  {
+   "type": "photo",
+   "file": "media/img_02.jpg",
+   "layout": "framed",
+   "kicker": "Arrested at the scene",
+   "headline": "Allesha Young, 37",
+   "dek": "Police recovered a gun",
+   "caption": "Allesha Young, booking photo (file photo)",
+   "request": "Booking photo / mugshot of Allesha Young, 37, released by Columbus police or Franklin County (only if officially released)",
+   "focus_point": [
+    0.5,
+    0.35
+   ],
+   "say": "Officers arrested thirty-seven-year-old Allesha Young right at the scene, and recovered a gun.",
+   "credit": "Photo: Franklin County Jail (via WHIO-TV)"
+  },
+  {
+   "type": "document",
+   "kicker": "Court records",
+   "headline": "She admitted firing",
+   "doc_title": "Court records: summary",
+   "doc_source": "As reported by WHIO and WSYX/ABC6",
+   "lines": [
+    "Allesha Young, 37, told investigators",
+    "she fired her gun after a physical",
+    "altercation involving her daughter",
+    "and the two victims."
+   ],
+   "highlight": [
+    1,
+    2,
+    3
+   ],
+   "say": "Court records say she admitted firing her gun after a physical altercation involving her daughter and the two victims."
+  },
+  {
+   "type": "headline",
+   "kicker": "The charge",
+   "headline": "Charged with MURDER",
+   "dek": "She is presumed innocent until proven guilty",
+   "icon": "gavel",
+   "say": "She is now charged with murder."
+  },
+  {
+   "type": "quote",
+   "text": "Now we're looking at a double homicide scene, and again, for what?",
+   "speaker": "Sgt. James Fuqua",
+   "role": "Columbus Division of Police, Dec. 8",
+   "source": "ABC News",
+   "say": "Police Sergeant James Fuqua put it bluntly. Now we're looking at a double homicide scene, and again, for what?"
+  },
+  {
+   "type": "quote",
+   "text": "I'm furious. The kids of this community deserve better.",
+   "speaker": "Mayor Andrew Ginther",
+   "role": "Columbus, Dec. 8",
+   "source": "Columbus Dispatch",
+   "say": "Mayor Andrew Ginther said: I'm furious. The kids of this community deserve better."
+  },
+  {
+   "type": "headline",
+   "kicker": "The investigation",
+   "headline": "Caught on video",
+   "dek": "Police ask the public for any video",
+   "icon": "videocam",
+   "say": "Police say parts of the shooting were caught on video, and they are asking the public for any video and for help identifying others involved."
+  },
+  {
+   "type": "icon",
+   "icon": "how_to_vote",
+   "text": "If convicted, should she ever walk free?",
+   "sub": "Tell us below",
+   "say": "If she is convicted, should she ever walk free? Tell us below. Follow for updates."
+  }
+ ]
+}
