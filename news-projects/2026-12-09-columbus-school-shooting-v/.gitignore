@@ -1,0 +1,7 @@
+clone_voice/
+cover_src.jpg
+media/
+out/
+*.log
+voice.mp3
+voice_full.wav
