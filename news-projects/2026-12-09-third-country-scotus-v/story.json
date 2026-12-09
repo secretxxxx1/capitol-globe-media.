@@ -1,0 +1,240 @@
+{
+ "meta": {
+  "channel": "Capitol Globe News",
+  "brand": "#C8102E",
+  "template": "politics",
+  "category": "Supreme Court",
+  "title": "Justices grill Trump lawyer over 24-hour deportations",
+  "lower": "Supreme Court weighs Trump's third-country deportations",
+  "published_at": "2026-12-09T10:00-05:00",
+  "date": "Dec 9, 2026",
+  "time": "12:30 PM ET",
+  "short": true,
+  "target_seconds": 95,
+  "hook_type": "stakes",
+  "ticker": [
+   "Supreme Court hears third-country deportation case",
+   "Fed rate decision due at 2 p.m. ET",
+   "Government funding runs out Friday at midnight",
+   "Houthi strike hits Riyadh's Kingdom Tower, 13 hurt",
+   "Germany: AfD wins its first state premiership"
+  ],
+  "thumb": {
+   "text": "DEPORTED IN 24 HOURS?",
+   "highlight": "24 HOURS",
+   "tag": "SUPREME COURT",
+   "photo": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/suprema_corte_1.jpg",
+   "focus_point": [
+    0.7,
+    0.4
+   ]
+  },
+  "caption_keywords": [
+   "Supreme Court",
+   "24 hours",
+   "six hours",
+   "good graces",
+   "third countries"
+  ],
+  "mood": "tense"
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "Supreme Court",
+   "headline": "Deported with 6 hours' warning?",
+   "dek": "Trump's third-country deportations before the justices today",
+   "icon": "gavel",
+   "say": "Right now, the Supreme Court is weighing whether Trump can deport people to countries that aren't their own."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/suprema_corte_1.jpg",
+   "focus_point": [
+    0.7,
+    0.4
+   ],
+   "layout": "full",
+   "caption": "U.S. Supreme Court (file photo)",
+   "request": "photo bank file photo",
+   "say": "Sometimes with just six hours' warning. And this morning, Trump's top lawyer told the justices even that warning is not a legal right."
+  },
+  {
+   "type": "quote",
+   "text": "Our good graces is the answer.",
+   "speaker": "Solicitor General D. John Sauer",
+   "role": "Oral argument, Dec. 9, 2026",
+   "source": "Raw Story, AlterNet",
+   "say": "Asked if that notice is required by law, or given out of the government's good graces, Solicitor General John Sauer said: our good graces is the answer."
+  },
+  {
+   "type": "headline",
+   "kicker": "The policy",
+   "headline": "A promise means no notice",
+   "dek": "Country pledges no torture? No warning where you're going",
+   "icon": "flight",
+   "say": "Here's the policy. If a country promises not to torture deportees, people can be sent there with no notice of where they're going."
+  },
+  {
+   "type": "countdown",
+   "hours": 24,
+   "label": "To claim fear of torture",
+   "sub": "Six hours in urgent cases",
+   "kicker": "No promise?",
+   "say": "No promise? They get notice and twenty-four hours to claim fear of torture. In urgent cases, six."
+  },
+  {
+   "type": "quote",
+   "text": "I don't know of any proceeding where we require only 24 hours' notice.",
+   "speaker": "Justice Sonia Sotomayor",
+   "role": "Oral argument, Dec. 9, 2026",
+   "source": "AlterNet",
+   "say": "Justice Sonia Sotomayor pushed back. Quote, I don't know of any proceeding where we require only twenty-four hours' notice."
+  },
+  {
+   "type": "icon",
+   "icon": "gavel",
+   "text": "A lawyer in 24 hours?",
+   "sub": "Sotomayor: how, from a cell?",
+   "say": "She asked how anyone locked up can find a lawyer and file a lawsuit in a single day."
+  },
+  {
+   "type": "stat",
+   "value": 30000,
+   "prefix": "~",
+   "label": "Sent to countries not their own",
+   "sub": "Since Trump returned to office",
+   "icon": "groups",
+   "source": "AP, Third Country Deportation Watch",
+   "say": "The stakes are huge. About thirty thousand people have been sent to countries other than their own since Trump returned to office."
+  },
+  {
+   "type": "map",
+   "title": "Where deportees were sent",
+   "highlight": [
+    {
+     "name": "Mexico",
+     "color": "gold"
+    },
+    {
+     "name": "South Sudan",
+     "color": "red",
+     "cue": "South Sudan"
+    },
+    {
+     "name": "eSwatini",
+     "color": "red",
+     "cue": "Eswatini"
+    },
+    {
+     "name": "Ghana",
+     "color": "red",
+     "cue": "Ghana"
+    },
+    {
+     "name": "Central African Rep.",
+     "color": "red",
+     "cue": "Central African"
+    }
+   ],
+   "focus": [
+    -110,
+    -30,
+    40,
+    35
+   ],
+   "arrows": [
+    {
+     "from": "Washington",
+     "to": "Mexico City"
+    },
+    {
+     "from": "Washington",
+     "to": "Ghana"
+    }
+   ],
+   "say": "Most went to Mexico. Others were flown as far as Africa, to South Sudan, Eswatini, Ghana and the Central African Republic."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/agentes_ice_prisao_1.jpg",
+   "focus_point": [
+    0.5,
+    0.45
+   ],
+   "layout": "framed",
+   "kicker": "One deportee",
+   "headline": "15 months in custody, then Africa",
+   "dek": "Cuban man sent to the Central African Republic",
+   "caption": "ICE officers (file photo)",
+   "credit": "U.S. Immigration and Customs Enforcement",
+   "request": "photo bank file photo",
+   "say": "One Cuban man spent fifteen months in U.S. custody, then was flown to the Central African Republic. He's been there since August, with no legal status."
+  },
+  {
+   "type": "collage",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/suprema_corte_2.jpg",
+   "tint": "blue",
+   "layout": "right",
+   "people": [
+    {
+     "file": "bank:trump_serio_1"
+    }
+   ],
+   "kicker": "The administration",
+   "headline": "\"Speed is essential\"",
+   "dek": "A tool against 'the worst criminal aliens,' it says",
+   "credit": "Illustration · file photos",
+   "say": "In court filings, the administration says speed is essential, and calls this a tool against some of the worst criminal aliens, people with final deportation orders.",
+   "source": "SG filings via ABC, USA Today"
+  },
+  {
+   "type": "timeline",
+   "title": "The fight so far",
+   "events": [
+    {
+     "date": "Feb 2026",
+     "text": "Boston judge strikes policy down",
+     "cue": "Boston"
+    },
+    {
+     "date": "Sept 18",
+     "text": "Appeals court largely agrees",
+     "cue": "appeals"
+    },
+    {
+     "date": "Sept 29",
+     "text": "Supreme Court lets removals go on",
+     "cue": "September"
+    },
+    {
+     "date": "By June 2027",
+     "text": "Final ruling expected",
+     "cue": "ruling"
+    }
+   ],
+   "say": "A Boston judge struck the policy down, and an appeals court largely agreed. But in September, the Supreme Court let deportations continue. A ruling is expected by June."
+  },
+  {
+   "type": "versus",
+   "title": "Your call",
+   "left": {
+    "title": "Government",
+    "color": "gop",
+    "points": [
+     "Speed is essential",
+     "Final removal orders"
+    ]
+   },
+   "right": {
+    "title": "Challengers",
+    "color": "dem",
+    "points": [
+     "24 hours is too short",
+     "Torture risk"
+    ]
+   },
+   "say": "So, should people facing deportation to a country they've never seen get more than twenty-four hours to object? Tell us below. Follow for updates."
+  }
+ ]
+}
