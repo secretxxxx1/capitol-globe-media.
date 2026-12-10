@@ -1,0 +1,7 @@
+out/
+clone_voice/
+*.mp3
+*.wav
+*.log
+.voice_list.txt
+media/

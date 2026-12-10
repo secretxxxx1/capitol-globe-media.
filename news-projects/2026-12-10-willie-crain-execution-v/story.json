@@ -1,0 +1,280 @@
+{
+ "meta": {
+  "channel": "Capitol Globe News",
+  "brand": "#C8102E",
+  "template": "breaking",
+  "urgent_label": "DEVELOPING STORY",
+  "category": "Crime",
+  "title": "Florida set to execute 80-year-old tonight",
+  "lower": "Florida set to execute 80-year-old at 6 p.m. tonight",
+  "published_at": "2026-12-09T18:48-05:00",
+  "date": "Dec 10, 2026",
+  "time": "7:00 AM ET",
+  "short": true,
+  "target_seconds": 95,
+  "hook_type": "countdown",
+  "ticker": [
+   "Florida plans its 22nd execution of 2026 tonight at 6 p.m.",
+   "Willie Crain, 80, convicted in 1998 murder of Amanda Brown, 7",
+   "Final appeal pending before the U.S. Supreme Court",
+   "Senate Democrats block year-end funding package; shutdown deadline Friday",
+   "FBI says Director Patel returned from 'counterpart engagements' abroad"
+  ],
+  "thumb": {
+   "text": "EXECUTED AT 80?",
+   "highlight": "80",
+   "tag": "BREAKING",
+   "photo": "media/img_01.jpg",
+   "focus_point": [
+    0.5,
+    0.35
+   ]
+  },
+  "caption_keywords": [
+   "Willie Crain",
+   "Amanda Brown",
+   "6 p.m.",
+   "Supreme Court",
+   "DeSantis"
+  ],
+  "mood": "tense"
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "Tonight, 6 p.m.",
+   "headline": "Florida set to execute an 80-year-old",
+   "dek": "Convicted of killing a 7-year-old girl",
+   "icon": "gavel",
+   "say": "Tonight at 6 p.m., Florida plans to execute an eighty-year-old man for murdering a seven-year-old girl."
+  },
+  {
+   "type": "countdown",
+   "kicker": "The twist",
+   "hours": 11,
+   "minutes": 0,
+   "label": "Execution set: 6 p.m. ET",
+   "sub": "Her body was never found",
+   "say": "His last appeal is pending at the U.S. Supreme Court. The twist: her body was never found, and he says he did not do it."
+  },
+  {
+   "type": "photo",
+   "file": "media/img_01.jpg",
+   "layout": "framed",
+   "kicker": "Florida death row",
+   "headline": "Willie Crain Jr., 80",
+   "dek": "Tampa Bay crab fisherman",
+   "caption": "Willie Crain (file photo)",
+   "credit": "Florida Department of Corrections",
+   "focus_point": [
+    0.5,
+    0.35
+   ],
+   "request": "Willie Seth Crain Jr. — Florida Department of Corrections inmate photo (mugshot), vertical; also the likeness reference for the thumbnail",
+   "say": "Willie Crain, a Tampa Bay crab fisherman, was sentenced to death in 1999 for killing Amanda Brown."
+  },
+  {
+   "type": "us_map",
+   "title": "Tampa Bay, Florida",
+   "highlight": [
+    {
+     "name": "Florida",
+     "color": "red",
+     "label": "FLORIDA"
+    }
+   ],
+   "focus": [
+    "Florida",
+    "Georgia"
+   ],
+   "markers": [
+    {
+     "name": "Tampa",
+     "lat": 27.95,
+     "lon": -82.46,
+     "label": "Tampa",
+     "cue": "Tampa"
+    }
+   ],
+   "say": "In September 1998, Amanda vanished from her mother's mobile home near Tampa."
+  },
+  {
+   "type": "headline",
+   "kicker": "September 1998",
+   "headline": "A dinner invitation",
+   "dek": "By morning, Crain and Amanda were gone",
+   "icon": "nights_stay",
+   "say": "Her mother had met Crain at a bar and invited him to dinner. By morning, she said, both were gone."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/faixa_policial_ia_1.jpg",
+   "focus_point": [
+    0.55,
+    0.6
+   ],
+   "layout": "framed",
+   "kicker": "The evidence",
+   "headline": "Blood in his bathroom",
+   "dek": "DNA consistent with Amanda",
+   "caption": "Police tape (illustration)",
+   "request": "photo bank file image",
+   "say": "Investigators found blood in his bathroom and on his boxer shorts, consistent with Amanda's DNA."
+  },
+  {
+   "type": "headline",
+   "kicker": "The boat ramp",
+   "headline": "A bundle carried onto his boat",
+   "dek": "A witness at a boat ramp",
+   "icon": "directions_boat",
+   "say": "A witness at a boat ramp said he carried a bundle onto his boat that morning."
+  },
+  {
+   "type": "us_map",
+   "title": "Old Tampa Bay",
+   "highlight": [
+    {
+     "name": "Florida",
+     "color": "red",
+     "label": false
+    }
+   ],
+   "focus": [
+    -83.2,
+    27.3,
+    -82.0,
+    28.4
+   ],
+   "markers": [
+    {
+     "name": "Old Tampa Bay",
+     "lat": 27.93,
+     "lon": -82.62,
+     "label": "Old Tampa Bay",
+     "cue": "Old Tampa Bay"
+    }
+   ],
+   "say": "Investigators believe he dumped her body in Old Tampa Bay, where he set his crab traps."
+  },
+  {
+   "type": "headline",
+   "kicker": "His past",
+   "headline": "Convicted of assaulting 5 girls",
+   "dek": "Early 1980s · served 6 and a half years",
+   "icon": "report",
+   "say": "He had already been convicted of sexually assaulting five girls in the early 1980s."
+  },
+  {
+   "type": "quote",
+   "text": "I'm going to be executed for something I didn't do.",
+   "speaker": "Willie Crain",
+   "role": "to the Tampa Bay Times, Dec. 5, 2026",
+   "source": "Tampa Bay Times",
+   "say": "But last week he told the Tampa Bay Times: I'm going to be executed for something I didn't do."
+  },
+  {
+   "type": "headline",
+   "kicker": "The appeals",
+   "headline": "Federal courts refuse to stop it",
+   "dek": "Lawyers: kidnapping never proved",
+   "icon": "gavel",
+   "say": "His lawyers say the evidence never proved the kidnapping behind his conviction. Federal courts have refused to stop it."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/suprema_corte_1.jpg",
+   "focus_point": [
+    0.7,
+    0.4
+   ],
+   "layout": "full",
+   "kicker": "Last stop",
+   "headline": "U.S. Supreme Court",
+   "dek": "Final appeal pending",
+   "caption": "U.S. Supreme Court (file photo)",
+   "request": "photo bank file photo",
+   "say": "Now only the U.S. Supreme Court can halt it."
+  },
+  {
+   "type": "photo",
+   "file": "media/img_02.jpg",
+   "layout": "framed",
+   "kicker": "Florida governor",
+   "headline": "Ron DeSantis",
+   "dek": "Would be his 50th execution",
+   "caption": "Ron DeSantis (file photo)",
+   "request": "Florida Gov. Ron DeSantis — portrait or at a podium, vertical preferred",
+   "focus_point": [
+    0.5,
+    0.35
+   ],
+   "say": "If it goes ahead, it is the fiftieth execution under Governor Ron DeSantis,",
+   "credit": "Photo: Florida Government"
+  },
+  {
+   "type": "bars",
+   "title": "Florida executions per year",
+   "items": [
+    {
+     "label": "2014",
+     "value": 8
+    },
+    {
+     "label": "2025",
+     "value": 19
+    },
+    {
+     "label": "2026",
+     "value": 22,
+     "highlight": true
+    }
+   ],
+   "source": "AP, Fox 13, FADP",
+   "say": "and Florida's twenty-second this year, a modern-era state record. The old record, set last year, was nineteen."
+  },
+  {
+   "type": "photo",
+   "file": "media/img_03.jpg",
+   "layout": "full",
+   "kicker": "Raiford, Florida",
+   "headline": "Florida State Prison",
+   "dek": "More than half of all U.S. executions in 2026",
+   "caption": "Florida State Prison, July 2026 (file photo)",
+   "request": "Florida State Prison (Raiford) exterior, any orientation",
+   "focus_point": [
+    0.5,
+    0.55
+   ],
+   "say": "Florida alone has carried out more than half of America's forty-one executions this year.",
+   "credit": "Alicia Devine / Tallahassee Democrat / USA TODAY Network"
+  },
+  {
+   "type": "versus",
+   "title": "Two sides",
+   "left": {
+    "title": "Carry it out",
+    "color": "gop",
+    "points": [
+     "Family waited 28 years",
+     "Justice for Amanda"
+    ]
+   },
+   "right": {
+    "title": "Stop it",
+    "color": "dem",
+    "points": [
+     "He is 80",
+     "50 vs. Rick Scott's 28"
+    ]
+   },
+   "say": "DeSantis says victims' families have waited decades for justice. Opponents note the next highest governor, Rick Scott, had twenty-eight."
+  },
+  {
+   "type": "icon",
+   "icon": "how_to_vote",
+   "text": "Should Florida execute him at 80?",
+   "sub": "Tell us below",
+   "say": "Should Florida execute a man at eighty for a 1998 murder? Tell us below. Follow for updates."
+  }
+ ]
+}
