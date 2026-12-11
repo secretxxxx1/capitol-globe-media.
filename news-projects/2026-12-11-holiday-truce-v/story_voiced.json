@@ -1,0 +1,225 @@
+{
+ "meta": {
+  "channel": "Capitol Globe News",
+  "brand": "#C8102E",
+  "template": "auto",
+  "urgent_label": "BREAKING NEWS",
+  "category": "World",
+  "title": "Trump says Putin agreed to holiday ceasefires",
+  "lower": "Trump says Putin agreed to holiday ceasefires in Ukraine",
+  "published_at": "2026-12-11T12:59-05:00",
+  "date": "Dec 11, 2026",
+  "time": "6:10 PM ET",
+  "short": true,
+  "target_seconds": 95,
+  "hook_type": "stakes",
+  "ticker": [
+   "Trump says Putin agreed to holiday ceasefires in Ukraine",
+   "Zelensky: Ukraine supports the ceasefire",
+   "Trump says 3,404 prisoners to be swapped",
+   "U.S. Embassy in Kyiv closed to the public until Monday",
+   "House passes Iran war powers resolution 213-208"
+  ],
+  "thumb": {
+   "text": "HOLIDAY TRUCE?",
+   "highlight": "TRUCE",
+   "tag": "BREAKING",
+   "photo": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/people/putin_serio_1.jpg",
+   "focus_point": [
+    0.65,
+    0.3
+   ]
+  },
+  "caption_keywords": [
+   "ceasefire",
+   "truce",
+   "Putin",
+   "Zelensky",
+   "3,404",
+   "midnight",
+   "Orthodox Christmas"
+  ],
+  "mood": "tense"
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "Breaking news",
+   "headline": "A holiday truce in Ukraine?",
+   "dek": "Trump says Putin agreed to stop firing",
+   "icon": "handshake",
+   "say": "Today, Trump says Putin agreed to stop the shooting in Ukraine for the holidays. It starts one minute after midnight on December thirty-first. And Ukraine just said yes."
+  },
+  {
+   "type": "collage",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/kremlin_moscou_1.jpg",
+   "tint": "red",
+   "layout": "sides",
+   "people": [
+    {
+     "file": "bank:trump_serio_2"
+    },
+    {
+     "file": "bank:putin_serio_1"
+    }
+   ],
+   "kicker": "The twist",
+   "headline": "\"Putin's idea\"",
+   "dek": "Kremlin claims credit for the truce",
+   "credit": "Illustration · file photos (Putin: kremlin.ru, CC BY 4.0; Kremlin: okruz, CC BY-SA 4.0)",
+   "say": "But here's the twist. The Kremlin says this was Putin's idea. His adviser Yuri Ushakov told Russian reporters the proposal came from Putin himself."
+  },
+  {
+   "type": "timeline",
+   "title": "The truce windows",
+   "events": [
+    {
+     "date": "Dec 31 - Jan 2",
+     "text": "New Year truce",
+     "cue": "thirty-first"
+    },
+    {
+     "date": "Jan 6 - Jan 8",
+     "text": "Orthodox Christmas truce",
+     "cue": "sixth"
+    }
+   ],
+   "say": "Here are the dates. December thirty-first through January second. Then January sixth through eighth, covering Orthodox Christmas."
+  },
+  {
+   "type": "headline",
+   "kicker": "Still open",
+   "headline": "Christmas too?",
+   "dek": "Trump asked for Dec. 24-26",
+   "icon": "event",
+   "say": "Trump also asked for a third, December twenty-fourth to twenty-sixth. That one is still being considered."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/people/trump_discursando_2.jpg",
+   "focus_point": [
+    0.45,
+    0.3
+   ],
+   "layout": "full",
+   "caption": "President Donald Trump (file photo)",
+   "request": "photo bank file photo",
+   "say": "Trump posted it after a forty-five minute phone call with Putin."
+  },
+  {
+   "type": "quote",
+   "text": "End this ridiculous, bloodstained War, as soon as possible!",
+   "speaker": "President Donald Trump",
+   "role": "Truth Social, Dec. 11, 2026",
+   "source": "Axios",
+   "say": "Our goal, he wrote, is to bring home all prisoners and end this ridiculous, bloodstained war, as soon as possible."
+  },
+  {
+   "type": "stat",
+   "value": 3404,
+   "label": "Prisoners to be swapped",
+   "sub": "1,702 from each side, Trump says",
+   "icon": "groups",
+   "source": "Axios",
+   "say": "And there's more. Trump says three thousand four hundred and four prisoners will be released before the holidays, one thousand seven hundred and two from each side."
+  },
+  {
+   "type": "headline",
+   "kicker": "If it happens",
+   "headline": "Largest swap yet?",
+   "dek": "Agreed weeks ago in Abu Dhabi talks",
+   "icon": "swap_horiz",
+   "say": "If it happens, it could be the largest prisoner swap of the full-scale war."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/people/zelensky_serio_1.jpg",
+   "focus_point": [
+    0.55,
+    0.3
+   ],
+   "layout": "framed",
+   "kicker": "Kyiv answers",
+   "headline": "\"Ukraine supports it\"",
+   "dek": "Zelensky backs all three windows",
+   "caption": "Volodymyr Zelensky (file photo)",
+   "credit": "Photo: President.gov.ua (CC BY 4.0)",
+   "say": "Then Kyiv answered. Volodymyr Zelensky said, the American president proposed a ceasefire, and Ukraine supports it. He backs all three windows. Nine days in total.",
+   "request": "photo bank file photo"
+  },
+  {
+   "type": "headline",
+   "kicker": "Today",
+   "headline": "A 50-minute call",
+   "dek": "Zelensky and Trump, with Rubio, Witkoff and Kushner",
+   "icon": "call",
+   "say": "Earlier today, Zelensky and Trump spoke for more than fifty minutes, with Marco Rubio, Steve Witkoff and Jared Kushner on the line."
+  },
+  {
+   "type": "map",
+   "title": "Russia vs. Ukraine",
+   "highlight": [
+    {
+     "name": "Ukraine",
+     "color": "blue",
+     "label": "UKRAINE"
+    },
+    {
+     "name": "Russia",
+     "color": "red",
+     "label": "RUSSIA"
+    }
+   ],
+   "focus": [
+    22,
+    43,
+    50,
+    57
+   ],
+   "markers": [
+    {
+     "name": "Kyiv",
+     "cue": "Kyiv"
+    }
+   ],
+   "say": "But the war isn't pausing yet. Here in Kyiv, the U.S. Embassy closed its doors to the public today, and won't reopen until Monday."
+  },
+  {
+   "type": "headline",
+   "kicker": "The catch",
+   "headline": "Who keeps the peace?",
+   "dek": "No details yet on how it will be monitored",
+   "icon": "policy",
+   "say": "And here's the catch. So far, no details have been released on how the truce will be monitored, or what happens if it's broken."
+  },
+  {
+   "type": "quote",
+   "text": "We would really like to avoid returning to war after this truce.",
+   "speaker": "Volodymyr Zelensky",
+   "role": "President of Ukraine, Dec. 11, 2026",
+   "source": "ANI / UNN",
+   "say": "Zelensky put it plainly. We would really like to avoid returning to war after this truce."
+  },
+  {
+   "type": "versus",
+   "title": "Your call",
+   "left": {
+    "title": "Trust it",
+    "color": "blue",
+    "points": [
+     "Truce saves lives",
+     "Path to a real deal"
+    ]
+   },
+   "right": {
+    "title": "Don't",
+    "color": "red",
+    "points": [
+     "Russia gains time",
+     "No way to enforce it"
+    ]
+   },
+   "say": "So, can Putin be trusted to keep this truce? Tell us below. Follow for updates."
+  }
+ ]
+}
