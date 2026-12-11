@@ -124,12 +124,17 @@
    "type": "photo",
    "file": "media/img_01.jpg",
    "layout": "framed",
-   "kicker": "Kyiv",
+   "kicker": "Kyiv · file photo",
    "headline": "Missile hits the Southern Bridge",
    "dek": "Traffic partially restricted",
-   "caption": "Southern Bridge, Kyiv",
+   "caption": "Southern Bridge, Kyiv (file photo, 2023)",
    "request": "Photo of Kyiv's Southern (Pivdennyi) Bridge — ideally the damage after the Dec 10, 2026 strike; otherwise any file photo of the bridge. Horizontal.",
-   "say": "In Kyiv, a missile hit the Southern Bridge, a main crossing over the Dnieper."
+   "say": "In Kyiv, a missile hit the Southern Bridge, a main crossing over the Dnieper.",
+   "credit": "Photo: Meri Verbina / Pexels",
+   "focus_point": [
+    0.56,
+    0.62
+   ]
   },
   {
    "type": "stat",
@@ -157,9 +162,14 @@
    "kicker": "U.S. Embassy Kyiv",
    "headline": "\"Maximum telework day\"",
    "dek": "Reopens to the public Monday, Dec. 14",
-   "caption": "U.S. Embassy, Kyiv",
+   "caption": "U.S. Embassy, Kyiv (file photo)",
    "request": "Photo of the U.S. Embassy building in Kyiv (exterior, any date). Horizontal or vertical.",
-   "say": "Then the U.S. Embassy posted: today is a maximum telework day. It reopens to the public Monday, December fourteenth. No reason given."
+   "say": "Then the U.S. Embassy posted: today is a maximum telework day. It reopens to the public Monday, December fourteenth. No reason given.",
+   "credit": "Photo: Kholodovsky / Wikimedia Commons / Public Domain",
+   "focus_point": [
+    0.6,
+    0.55
+   ]
   },
   {
    "type": "headline",
