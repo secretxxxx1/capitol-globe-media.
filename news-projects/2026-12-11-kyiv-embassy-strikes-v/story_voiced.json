@@ -1,0 +1,237 @@
+{
+ "meta": {
+  "channel": "Capitol Globe News",
+  "brand": "#C8102E",
+  "template": "breaking",
+  "urgent_label": "DEVELOPING STORY",
+  "category": "World",
+  "title": "U.S. Embassy in Kyiv shuts doors as Russian missiles hit",
+  "lower": "U.S. Embassy in Kyiv closed to the public until Monday",
+  "published_at": "2026-12-10T23:52-05:00",
+  "new_development": "U.S. Embassy Kyiv maximum telework Dec 11; overnight strikes kill at least 5",
+  "date": "Dec 11, 2026",
+  "time": "7:00 AM ET",
+  "short": true,
+  "target_seconds": 95,
+  "hook_type": "stakes",
+  "ticker": [
+   "Russia fired 28 missiles, 150+ drones at Kyiv and 12 regions, Zelensky says",
+   "Missile hits Kyiv's Southern Bridge",
+   "U.S. Embassy in Kyiv reopens to the public Monday",
+   "Putin skips Miami G20; Lavrov to lead Russian delegation",
+   "Senate expected to vote today as shutdown deadline nears"
+  ],
+  "thumb": {
+   "text": "EMBASSY SHUT",
+   "highlight": "SHUT",
+   "tag": "BREAKING",
+   "photo": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/people/putin_serio_1.jpg",
+   "focus_point": [
+    0.65,
+    0.3
+   ]
+  },
+  "caption_keywords": [
+   "Kyiv",
+   "embassy",
+   "Putin",
+   "Donbas",
+   "Southern Bridge",
+   "G20",
+   "Miami"
+  ],
+  "mood": "urgent"
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "Developing story",
+   "headline": "U.S. Embassy in Kyiv shuts doors",
+   "dek": "Russian missiles and drones hit Ukraine all night",
+   "icon": "crisis_alert",
+   "say": "Right now, the U.S. Embassy in Kyiv is closed to the public, after Russian missiles and drones hit Ukraine through the night, just hours after Putin vowed to keep fighting."
+  },
+  {
+   "type": "collage",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/kremlin_moscou_1.jpg",
+   "tint": "red",
+   "layout": "right",
+   "people": [
+    {
+     "file": "bank:putin_serio_1"
+    }
+   ],
+   "kicker": "Putin, Dec. 10",
+   "headline": "\"Liberate the Donbas\" first",
+   "dek": "Year-end press conference",
+   "credit": "Illustration · file photos (Putin: kremlin.ru, CC BY 4.0; Kremlin: okruz, CC BY-SA 4.0)",
+   "say": "Here's the twist. Days before Trump's G20 summit in Miami, Putin said the war ends only when Russia takes the Donbas."
+  },
+  {
+   "type": "quote",
+   "text": "Once we finish this and liberate [the Donbas], we will see what to do next…",
+   "speaker": "Vladimir Putin",
+   "role": "Year-end press conference, Dec. 10, 2026 (translation)",
+   "source": "The Moscow Times",
+   "say": "His words: once we finish this and liberate the Donbas, we will see what to do next."
+  },
+  {
+   "type": "map",
+   "title": "Ballistic strike, Thursday evening",
+   "highlight": [],
+   "focus": [
+    27,
+    45.5,
+    40,
+    52.5
+   ],
+   "markers": [
+    {
+     "name": "Kyiv",
+     "cue": "Kyiv"
+    },
+    {
+     "name": "Dnipro",
+     "lat": 48.4647,
+     "lon": 35.0462,
+     "label": "DNIPRO",
+     "cue": "Dnipro"
+    }
+   ],
+   "arrows": [
+    {
+     "from": {
+      "lat": 50.5,
+      "lon": 39.5
+     },
+     "to": "Kyiv"
+    },
+    {
+     "from": {
+      "lat": 49.0,
+      "lon": 39.8
+     },
+     "to": {
+      "lat": 48.4647,
+      "lon": 35.0462
+     }
+    }
+   ],
+   "source": "Zelensky via Kyiv Post",
+   "say": "Hours later, Zelensky says, Russia fired sixteen ballistic missiles at Kyiv and Dnipro in under an hour."
+  },
+  {
+   "type": "photo",
+   "file": "media/img_01.jpg",
+   "layout": "framed",
+   "kicker": "Kyiv",
+   "headline": "Missile hits the Southern Bridge",
+   "dek": "Traffic partially restricted",
+   "caption": "Southern Bridge, Kyiv",
+   "request": "Photo of Kyiv's Southern (Pivdennyi) Bridge — ideally the damage after the Dec 10, 2026 strike; otherwise any file photo of the bridge. Horizontal.",
+   "say": "In Kyiv, a missile hit the Southern Bridge, a main crossing over the Dnieper."
+  },
+  {
+   "type": "stat",
+   "value": 28,
+   "label": "Missiles fired at Ukraine",
+   "sub": "Plus 150+ drones · Kyiv and 12 regions",
+   "icon": "rocket_launch",
+   "source": "Zelensky, Dec. 11",
+   "say": "In all, Zelensky says, Russia fired twenty-eight missiles and over a hundred fifty drones at Kyiv and twelve regions."
+  },
+  {
+   "type": "stat",
+   "value": 6,
+   "prefix": "At least ",
+   "label": "Killed across Ukraine",
+   "sub": "Children among the wounded",
+   "icon": "emergency",
+   "source": "Reuters",
+   "say": "At least six people were killed: two near Kyiv, two in Dnipro and two in the Sumy region. Children are among the wounded."
+  },
+  {
+   "type": "photo",
+   "file": "media/img_02.jpg",
+   "layout": "framed",
+   "kicker": "U.S. Embassy Kyiv",
+   "headline": "\"Maximum telework day\"",
+   "dek": "Reopens to the public Monday, Dec. 14",
+   "caption": "U.S. Embassy, Kyiv",
+   "request": "Photo of the U.S. Embassy building in Kyiv (exterior, any date). Horizontal or vertical.",
+   "say": "Then the U.S. Embassy posted: today is a maximum telework day. It reopens to the public Monday, December fourteenth. No reason given."
+  },
+  {
+   "type": "headline",
+   "kicker": "Last time",
+   "headline": "Nov. 2024: \"significant air attack\" warning",
+   "dek": "The embassy closed for a day",
+   "icon": "warning",
+   "say": "The last time it shut its doors like this, in November twenty twenty-four, it warned of a potential significant air attack."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/people/zelensky_serio_1.jpg",
+   "focus_point": [
+    0.55,
+    0.3
+   ],
+   "layout": "framed",
+   "kicker": "Zelensky",
+   "headline": "\"Targets remain unchanged\"",
+   "dek": "Homes, substations, power plants",
+   "caption": "Volodymyr Zelensky (file photo)",
+   "credit": "Photo: President.gov.ua (CC BY 4.0)",
+   "say": "Zelensky says the targets haven't changed: homes, substations, power plants and businesses. And he admits interceptors are in short supply.",
+   "request": "photo bank file photo"
+  },
+  {
+   "type": "headline",
+   "kicker": "Moscow's claim",
+   "headline": "Power plants and a drone factory",
+   "dek": "Russian Defense Ministry claim",
+   "icon": "factory",
+   "say": "Moscow claims it hit power stations and a plant it says makes rockets and drones."
+  },
+  {
+   "type": "collage",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/casa_branca_2.jpg",
+   "tint": "blue",
+   "layout": "sides",
+   "people": [
+    {
+     "file": "bank:trump_serio_1"
+    },
+    {
+     "file": "bank:putin_serio_1"
+    }
+   ],
+   "kicker": "G20 Miami · Dec. 14–15",
+   "headline": "Putin won't show",
+   "dek": "Lavrov leads Russia's delegation",
+   "credit": "Illustration · file photos (Putin: kremlin.ru, CC BY 4.0)",
+   "say": "Now all eyes are on Miami. Trump invited Putin to the G20. Putin is staying home and sending Sergey Lavrov."
+  },
+  {
+   "type": "versus",
+   "title": "Your call",
+   "left": {
+    "title": "Keep talking",
+    "color": "gop",
+    "points": [
+     "Push Putin to a deal",
+     "Avoid a wider war"
+    ]
+   },
+   "right": {
+    "title": "Arm Ukraine",
+    "color": "dem",
+    "points": [
+     "More air defense",
+     "Pressure on Moscow"
+    ]
+   },
+   "say": "So, should Trump keep pushing Putin for a deal, or send Ukraine more air defense? Tell us below. Follow for updates."
+  }
+ ]
+}
