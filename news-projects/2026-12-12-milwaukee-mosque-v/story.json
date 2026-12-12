@@ -1,0 +1,217 @@
+{
+ "meta": {
+  "channel": "Capitol Globe News",
+  "brand": "#C8102E",
+  "template": "breaking",
+  "urgent_label": "DEVELOPING STORY",
+  "category": "Crime",
+  "title": "Armed man stops gunman at Milwaukee mosque",
+  "lower": "Police: armed man stopped mosque gunman in Milwaukee",
+  "published_at": "2026-12-11T15:04-05:00",
+  "new_development": "Gunman identified and confirmed dead; victim named; AP obtains his writings",
+  "date": "Dec 12, 2026",
+  "time": "6:30 AM ET",
+  "short": true,
+  "target_seconds": 95,
+  "hook_type": "stakes",
+  "ticker": [
+   "Police: 1 killed, 1 wounded at Milwaukee's Islamic Dawah Center",
+   "Gunman, 19, died at a hospital, police say",
+   "Police found body armor with a swastika",
+   "FBI assisting Milwaukee police",
+   "White House: Trump briefed on the shooting"
+  ],
+  "thumb": {
+   "text": "ARMED HERO|STOPS GUNMAN",
+   "highlight": "ARMED HERO",
+   "tag": "CRIME",
+   "photo": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/faixa_policial_ia_1.jpg",
+   "focus_point": [
+    0.55,
+    0.6
+   ]
+  },
+  "caption_keywords": [
+   "swastika",
+   "heroic",
+   "Milwaukee",
+   "armed",
+   "security"
+  ],
+  "mood": "tense",
+  "ticker_label": "Top stories"
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "Milwaukee",
+   "headline": "Gunman opens fire at a mosque",
+   "dek": "Body armor marked with a swastika",
+   "icon": "local_police",
+   "say": "On Friday afternoon, a nineteen-year-old in body armor marked with a swastika opened fire at a Milwaukee mosque."
+  },
+  {
+   "type": "headline",
+   "kicker": "The twist",
+   "headline": "Not stopped by police",
+   "dek": "An armed man at the scene shot him",
+   "icon": "shield",
+   "say": "And the man who stopped him was not a police officer."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/faixa_policial_ia_1.jpg",
+   "focus_point": [
+    0.55,
+    0.6
+   ],
+   "layout": "full",
+   "caption": "Police line (illustration)",
+   "request": "photo bank illustration",
+   "say": "Police say an armed person who saw the attack shot the gunman, stopping the threat."
+  },
+  {
+   "type": "quote",
+   "text": "His actions were heroic.",
+   "speaker": "Jeffrey Norman",
+   "role": "Milwaukee Police Chief, Dec. 11, 2026",
+   "source": "FOX6 / NBC Chicago",
+   "say": "Chief Jeffrey Norman said his actions were heroic, and prevented multiple casualties."
+  },
+  {
+   "type": "us_map",
+   "title": "Milwaukee, Wisconsin",
+   "highlight": [
+    {
+     "name": "Wisconsin",
+     "color": "blue",
+     "label": "WISCONSIN"
+    }
+   ],
+   "focus": [
+    -93.5,
+    42.2,
+    -85.5,
+    47.2
+   ],
+   "markers": [
+    {
+     "name": "Milwaukee",
+     "lat": 43.0389,
+     "lon": -87.9065,
+     "label": "MILWAUKEE",
+     "cue": "Islamic"
+    }
+   ],
+   "say": "Police got the call at one-eighteen p.m. Central. It was the Islamic Dawah Center, during Friday prayers, when more than two hundred people usually gather."
+  },
+  {
+   "type": "photo",
+   "file": "media/img_01.jpg",
+   "layout": "full",
+   "caption": "Islamic Dawah Center, Milwaukee (file photo)",
+   "request": "Exterior photo of the Islamic Dawah (Da'wa) Center, north side of Milwaukee (near N. Teutonia Ave & W. Villard Ave) - building or parking lot, police scene OK; vertical preferred",
+   "say": "Police say the gunman got out of his vehicle and immediately began shooting."
+  },
+  {
+   "type": "headline",
+   "kicker": "The victim",
+   "headline": "David Alston, 21",
+   "dek": "Providing security, his uncle says",
+   "icon": "shield",
+   "say": "Twenty-one-year-old David Alston, known as Dawood, was killed. His uncle says he was providing security there. His stepfather is an imam. Another person was wounded."
+  },
+  {
+   "type": "bullets",
+   "title": "The gunman",
+   "items": [
+    {
+     "text": "19 years old",
+     "cue": "officials"
+    },
+    {
+     "text": "Died at a hospital",
+     "cue": "hospital"
+    }
+   ],
+   "say": "Law enforcement officials told the AP the gunman was Kaiden Fitterer. Police say he died at a hospital."
+  },
+  {
+   "type": "headline",
+   "kicker": "Police found",
+   "headline": "A swastika on his armor",
+   "dek": "Plus multiple firearms",
+   "icon": "report",
+   "say": "They found multiple firearms, and ballistic armor with a swastika on it."
+  },
+  {
+   "type": "quote",
+   "text": "It is disturbing to watch. This is not a game.",
+   "speaker": "Jeffrey Norman",
+   "role": "Milwaukee Police Chief",
+   "source": "AP",
+   "say": "The AP says he livestreamed it on Kick. The chief: It is disturbing to watch. This is not a game."
+  },
+  {
+   "type": "document",
+   "kicker": "AP obtained it",
+   "headline": "Months of planning",
+   "doc_title": "Writing attributed to the gunman",
+   "doc_source": "Associated Press",
+   "lines": [
+    "Planned the attack for months",
+    "Quietly quit his job",
+    "Acquired weapons",
+    "Planned to livestream it",
+    "Race-based grievances"
+   ],
+   "highlight": [
+    0,
+    4
+   ],
+   "say": "A document the AP obtained describes months of planning, quitting his job, and race-based grievances."
+  },
+  {
+   "type": "photo",
+   "file": "media/img_02.jpg",
+   "layout": "framed",
+   "kicker": "Police",
+   "headline": "\"A targeted attack\"",
+   "dek": "FBI is assisting",
+   "caption": "Chief Jeffrey Norman (file photo)",
+   "request": "Photo of Milwaukee Police Chief Jeffrey Norman, ideally at the Dec. 11, 2026 press briefing; vertical or horizontal",
+   "say": "Police call it a targeted attack on the Muslim community. The FBI is assisting, with every asset we have, its Milwaukee chief says."
+  },
+  {
+   "type": "bullets",
+   "title": "The reaction",
+   "items": [
+    {
+     "text": "White House: Trump briefed",
+     "cue": "briefed"
+    },
+    {
+     "text": "Mayor: \"This was an attack on Milwaukee\"",
+     "cue": "mayor"
+    },
+    {
+     "text": "More patrols in other cities",
+     "cue": "patrols"
+    }
+   ],
+   "say": "President Trump was briefed. The mayor called it an attack on Milwaukee. And police in Philadelphia, Dearborn and San Diego stepped up patrols."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/viatura_policial_ia_1.jpg",
+   "focus_point": [
+    0.55,
+    0.45
+   ],
+   "layout": "full",
+   "caption": "Police car (illustration)",
+   "request": "photo bank illustration",
+   "say": "An armed civilian stopped this attack. Should every house of worship have armed security? Tell us below. Follow for updates."
+  }
+ ]
+}
