@@ -106,11 +106,11 @@
    "say": "Police got the call at one-eighteen p.m. Central. It was the Islamic Dawah Center, during Friday prayers, when more than two hundred people usually gather."
   },
   {
-   "type": "photo",
-   "file": "media/img_01.jpg",
-   "layout": "full",
-   "caption": "Islamic Dawah Center, Milwaukee (file photo)",
-   "request": "Exterior photo of the Islamic Dawah (Da'wa) Center, north side of Milwaukee (near N. Teutonia Ave & W. Villard Ave) - building or parking lot, police scene OK; vertical preferred",
+   "type": "headline",
+   "kicker": "1:18 p.m. Central",
+   "headline": "Shots in the parking lot",
+   "dek": "Police: he began shooting right away",
+   "icon": "crisis_alert",
    "say": "Police say the gunman got out of his vehicle and immediately began shooting."
   },
   {
@@ -172,14 +172,11 @@
    "say": "A document the AP obtained describes months of planning, quitting his job, and race-based grievances."
   },
   {
-   "type": "photo",
-   "file": "media/img_02.jpg",
-   "layout": "framed",
-   "kicker": "Police",
-   "headline": "\"A targeted attack\"",
-   "dek": "FBI is assisting",
-   "caption": "Chief Jeffrey Norman (file photo)",
-   "request": "Photo of Milwaukee Police Chief Jeffrey Norman, ideally at the Dec. 11, 2026 press briefing; vertical or horizontal",
+   "type": "quote",
+   "text": "We believe this was a targeted attack on the Muslim community.",
+   "speaker": "Jeffrey Norman",
+   "role": "Milwaukee Police Chief",
+   "source": "FOX6 / AP",
    "say": "Police call it a targeted attack on the Muslim community. The FBI is assisting, with every asset we have, its Milwaukee chief says."
   },
   {
