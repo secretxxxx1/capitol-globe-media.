@@ -1,0 +1,263 @@
+{
+ "meta": {
+  "channel": "Capitol Globe News",
+  "brand": "#C8102E",
+  "template": "auto",
+  "category": "World",
+  "title": "US military plan for Cuba awaits Trump",
+  "lower": "Report: US military action on Cuba awaits Trump's OK",
+  "published_at": "2026-12-11T19:30-05:00",
+  "new_development": "Dec 12: Cuba's deputy foreign minister accuses US intelligence of leaking the plans to intimidate Cubans",
+  "date": "Dec 12, 2026",
+  "time": "6:15 PM ET",
+  "short": true,
+  "target_seconds": 95,
+  "hook_type": "stakes",
+  "ticker": [
+   "Report: US offered Cuban leaders exile in Turkey",
+   "Pentagon: we do not speculate on future operations",
+   "Trump signs stopgap bill, shutdown averted",
+   "Xi to attend G20 summit in Miami next week",
+   "Trump: Putin agreed to holiday ceasefires in Ukraine"
+  ],
+  "ticker_label": "Top stories",
+  "thumb": {
+   "text": "CUBA|NEXT?",
+   "highlight": "NEXT?",
+   "tag": "WORLD",
+   "photo": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/people/trump_serio_2.jpg",
+   "focus_point": [
+    0.55,
+    0.3
+   ]
+  },
+  "caption_keywords": [
+   "Cuba",
+   "Havana",
+   "Rubio",
+   "Maduro",
+   "Congress"
+  ],
+  "mood": "tense"
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "Cuba",
+   "headline": "Military plan awaits Trump",
+   "dek": "Approval could come this month, report says",
+   "icon": "military_tech",
+   "say": "As soon as this month, President Trump could green-light U.S. military action to change Cuba's leadership, The Atlantic reports. The plans are already drawn up."
+  },
+  {
+   "type": "collage",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/porta_avioes_1.jpg",
+   "tint": "blue",
+   "people": [
+    {
+     "file": "bank:trump_serio_2"
+    }
+   ],
+   "kicker": "The twist",
+   "headline": "Exile offer: not taken",
+   "dek": "Turkey was on the table, NYT says",
+   "credit": "Illustration · file photos",
+   "say": "Here's the twist: Cuba's leaders were first offered a way out. Exile in Turkey, The New York Times reports. So far, they haven't taken it."
+  },
+  {
+   "type": "photo",
+   "file": "media/img_01.jpg",
+   "layout": "framed",
+   "kicker": "Awaiting sign-off",
+   "headline": "Marco Rubio",
+   "dek": "Secretary of State",
+   "caption": "Secretary of State Marco Rubio (file photo)",
+   "request": "Official portrait of Secretary of State Marco Rubio (state.gov, public domain), vertical preferred",
+   "focus_point": [
+    0.5,
+    0.35
+   ],
+   "say": "Six people familiar with the planning told The Atlantic the plans await a final OK from Marco Rubio and the president.",
+   "credit": "Photo: U.S. Department of State, public domain"
+  },
+  {
+   "type": "countdown",
+   "days": 19,
+   "label": "Days left in December",
+   "sub": "Approval could come this month, 3 sources say",
+   "kicker": "The clock",
+   "say": "Three of them said the go-ahead could come as early as this month."
+  },
+  {
+   "type": "map",
+   "title": "90 miles from Florida",
+   "highlight": [
+    {
+     "name": "Cuba",
+     "color": "red",
+     "label": "CUBA"
+    },
+    {
+     "name": "United States of America",
+     "flag": "usa",
+     "label": false
+    }
+   ],
+   "focus": [
+    -88,
+    18,
+    -74,
+    30
+   ],
+   "markers": [
+    {
+     "name": "Havana",
+     "lat": 23.11,
+     "lon": -82.37,
+     "label": "HAVANA"
+    },
+    {
+     "name": "Key West",
+     "lat": 24.56,
+     "lon": -81.78,
+     "label": "KEY WEST"
+    }
+   ],
+   "say": "Cuba sits about ninety miles from Key West."
+  },
+  {
+   "type": "map",
+   "title": "The blueprint: Venezuela",
+   "highlight": [
+    {
+     "name": "Venezuela",
+     "color": "gold",
+     "label": "VENEZUELA",
+     "cue": "Venezuela"
+    },
+    {
+     "name": "Cuba",
+     "color": "red",
+     "label": "CUBA",
+     "cue": "Cuba"
+    }
+   ],
+   "focus": [
+    -90,
+    0,
+    -58,
+    28
+   ],
+   "markers": [
+    {
+     "name": "Caracas",
+     "cue": "Caracas"
+    }
+   ],
+   "arrows": [
+    {
+     "from": "Caracas",
+     "to": {
+      "lat": 23.11,
+      "lon": -82.37
+     },
+     "label": "Next?"
+    }
+   ],
+   "say": "The blueprint is Venezuela. In January, U.S. forces captured Nicolás Maduro, and The Atlantic says officials called that raid a dry run for Cuba."
+  },
+  {
+   "type": "quote",
+   "text": "Don't let what happened to Maduro happen to you.",
+   "speaker": "John Ratcliffe",
+   "role": "CIA Director, early December",
+   "source": "Reagan National Defense Forum",
+   "say": "CIA Director John Ratcliffe says Havana already got a warning: Don't let what happened to Maduro happen to you."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/salao_oval_2.jpg",
+   "focus_point": [
+    0.6,
+    0.55
+   ],
+   "layout": "full",
+   "caption": "Oval Office (file photo)",
+   "say": "And Trump says the day Cuba is free is coming soon. In his words: It's going to happen.",
+   "request": "Bank photo (file photo)"
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/pentagono_aereo_1.jpg",
+   "focus_point": [
+    0.52,
+    0.55
+   ],
+   "layout": "full",
+   "fit": "cover",
+   "caption": "The Pentagon (file photo)",
+   "say": "But some officials are uneasy. A small group led by Rubio holds the plans, and some at the Pentagon and State Department question whether it's legal.",
+   "request": "Bank photo (file photo)"
+  },
+  {
+   "type": "bullets",
+   "title": "The day after",
+   "items": [
+    {
+     "text": "Food shortages",
+     "cue": "food"
+    },
+    {
+     "text": "A new wave of migrants",
+     "cue": "migrants"
+    }
+   ],
+   "say": "Former State Department officials see little planning for the day after: food shortages, and a new wave of migrants."
+  },
+  {
+   "type": "photo",
+   "file": "media/img_02.jpg",
+   "layout": "framed",
+   "kicker": "Havana fires back",
+   "headline": "Miguel Díaz-Canel",
+   "dek": "Cuba's president",
+   "caption": "Cuban President Miguel Díaz-Canel (file photo)",
+   "request": "Photo of Cuban President Miguel Díaz-Canel (Wikimedia Commons, free licence), vertical preferred",
+   "focus_point": [
+    0.45,
+    0.3
+   ],
+   "say": "Havana is firing back. Cuba's deputy foreign minister called the exile reports fables, and on Saturday blamed U.S. intelligence for the leaks.",
+   "credit": "Photo: Presidencia de El Salvador, CC0 1.0"
+  },
+  {
+   "type": "headline",
+   "kicker": "Washington",
+   "headline": "No comment",
+   "dek": "Pentagon won't speculate on future operations",
+   "icon": "policy",
+   "say": "The Pentagon says it does not speculate on future operations. No order has been given, and Trump could still choose more talks."
+  },
+  {
+   "type": "photo",
+   "file": "media/img_03.jpg",
+   "layout": "full",
+   "caption": "Havana, Cuba (illustration)",
+   "request": "Photo of Havana skyline or the Malecón seafront (Wikimedia Commons, free licence), vertical or horizontal",
+   "focus_point": [
+    0.45,
+    0.5
+   ],
+   "say": "And Democrats take control of Congress in January. Democratic congressman Jim McGovern says trade and diplomacy, not war, are the path forward.",
+   "credit": "Illustration"
+  },
+  {
+   "type": "headline",
+   "kicker": "Your turn",
+   "headline": "Should Trump act without Congress?",
+   "dek": "Yes or no — tell us below",
+   "icon": "how_to_vote",
+   "say": "So should Trump move on Cuba without waiting for Congress? Yes or no? Follow for updates."
+  }
+ ]
+}
