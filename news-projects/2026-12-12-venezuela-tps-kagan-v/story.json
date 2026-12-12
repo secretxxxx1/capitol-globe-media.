@@ -1,0 +1,237 @@
+{
+ "meta": {
+  "channel": "Capitol Globe News",
+  "brand": "#C8102E",
+  "template": "politics",
+  "category": "Supreme Court",
+  "title": "Kagan pauses return of Venezuelan TPS",
+  "lower": "Justice Kagan freezes order restoring Venezuelan TPS",
+  "published_at": "2026-12-11T16:29-05:00",
+  "new_development": "Justice Kagan's administrative stay (Dec 11) freezes the Dec 8 Ninth Circuit win days before it took effect",
+  "date": "Dec 12, 2026",
+  "time": "12:30 PM ET",
+  "short": true,
+  "target_seconds": 95,
+  "hook_type": "stakes",
+  "ticker": [
+   "Senate passes stopgap bill to avert shutdown",
+   "Trump: Putin agreed to holiday ceasefires in Ukraine",
+   "Knesset installs Gadi Eisenkot as Israel's prime minister",
+   "Xi to attend G20 summit in Miami next week",
+   "Challengers' reply to Supreme Court due Dec. 18"
+  ],
+  "ticker_label": "Top stories",
+  "thumb": {
+   "text": "TPS|FROZEN",
+   "highlight": "FROZEN",
+   "tag": "SUPREME COURT",
+   "photo": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/suprema_corte_1.jpg",
+   "focus_point": [
+    0.6,
+    0.45
+   ]
+  },
+  "caption_keywords": [
+   "Kagan",
+   "TPS",
+   "Supreme Court",
+   "Venezuelans",
+   "detention"
+  ],
+  "mood": "tense"
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "Supreme Court",
+   "headline": "Venezuelan TPS: frozen",
+   "dek": "Protections were set to return Tuesday",
+   "icon": "gavel",
+   "say": "By Tuesday, deportation protections for hundreds of thousands of Venezuelans were set to come back. Then Justice Elena Kagan hit pause."
+  },
+  {
+   "type": "photo",
+   "file": "media/img_01.jpg",
+   "layout": "full",
+   "kicker": "The twist",
+   "headline": "Justice Elena Kagan",
+   "dek": "A liberal justice, acting alone",
+   "caption": "Justice Elena Kagan (file photo)",
+   "request": "Official portrait or recent photo of Supreme Court Justice Elena Kagan, vertical preferred",
+   "say": "Here's the twist: Kagan is one of the Supreme Court's liberal justices.",
+   "credit": "Photo: Steve Petteway / Supreme Court of the U.S., CC BY-SA 3.0",
+   "focus_point": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "type": "headline",
+   "kicker": "Friday afternoon",
+   "headline": "Order frozen",
+   "dek": "Days before it took effect",
+   "icon": "pause_circle",
+   "say": "Acting alone on Friday, she froze a lower court order days before it took effect."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/suprema_corte_1.jpg",
+   "focus_point": [
+    0.6,
+    0.45
+   ],
+   "layout": "full",
+   "caption": "U.S. Supreme Court (file photo)",
+   "say": "It's an emergency fight between the Trump administration and the lower courts over Temporary Protected Status."
+  },
+  {
+   "type": "stat",
+   "value": 2000,
+   "prefix": "~",
+   "label": "Venezuelans in detention",
+   "sub": "Could have been released, DOJ says",
+   "icon": "lock",
+   "source": "Justice Department filing, via AP",
+   "say": "The Justice Department says about two thousand Venezuelans in immigration detention could have been released."
+  },
+  {
+   "type": "stat",
+   "value": 300,
+   "suffix": "+",
+   "label": "Final deportation orders",
+   "sub": "Would have been blocked, DOJ says",
+   "icon": "block",
+   "source": "Justice Department filing, via AP",
+   "say": "And more than three hundred final deportation orders blocked."
+  },
+  {
+   "type": "map",
+   "title": "Venezuela to the U.S.",
+   "highlight": [
+    {
+     "name": "Venezuela",
+     "color": "gold",
+     "label": "VENEZUELA"
+    },
+    {
+     "name": "United States of America",
+     "flag": "usa",
+     "label": false
+    }
+   ],
+   "focus": [
+    -100,
+    0,
+    -60,
+    40
+   ],
+   "arrows": [
+    {
+     "from": "Caracas",
+     "to": "Miami",
+     "label": "TPS"
+    }
+   ],
+   "source": "DHS",
+   "say": "Under the 2023 designation for Venezuela alone, Homeland Security counted about three hundred forty-eight thousand people."
+  },
+  {
+   "type": "timeline",
+   "title": "How we got here",
+   "events": [
+    {
+     "date": "2025",
+     "text": "Administration ends the protections",
+     "cue": "ended"
+    },
+    {
+     "date": "Sept. 2025",
+     "text": "Judge Edward Chen: unlawful",
+     "cue": "Chen"
+    },
+    {
+     "date": "Dec. 8, 2026",
+     "text": "Ninth Circuit agrees",
+     "cue": "Ninth"
+    }
+   ],
+   "say": "The administration ended the protections in 2025. Judge Edward Chen in San Francisco called that unlawful. On Tuesday, the Ninth Circuit agreed."
+  },
+  {
+   "type": "quote",
+   "text": "The power to do does not necessarily encompass a power to undo.",
+   "speaker": "U.S. Court of Appeals, Ninth Circuit",
+   "role": "Earlier ruling in this case",
+   "source": "Ninth Circuit opinion",
+   "say": "As the Ninth Circuit has put it, the power to do does not necessarily encompass a power to undo."
+  },
+  {
+   "type": "quote",
+   "text": "So obviously wrong that it cries out for summary reversal.",
+   "speaker": "D. John Sauer",
+   "role": "U.S. Solicitor General, Dec. 10, 2026",
+   "source": "Supreme Court application No. 26A841",
+   "say": "The administration fired back. Solicitor General John Sauer called that ruling so obviously wrong that it cries out for summary reversal."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/centro_detencao_1.jpg",
+   "layout": "full",
+   "caption": "Karnes County detention center, Texas (file photo)",
+   "credit": "U.S. government photo",
+   "say": "He warned that reviving it after a nineteen month gap would be enormously disruptive."
+  },
+  {
+   "type": "versus",
+   "title": "Two sides",
+   "left": {
+    "title": "Administration",
+    "color": "gop",
+    "points": [
+     "Ruling is \"obviously wrong\"",
+     "Courts can't review it"
+    ]
+   },
+   "right": {
+    "title": "Challengers (ACLU)",
+    "color": "dem",
+    "points": [
+     "Ending it was \"lawless\"",
+     "Say holders are entitled to status"
+    ]
+   },
+   "say": "The challengers' lawyers at the A-C-L-U have called the government's actions lawless."
+  },
+  {
+   "type": "collage",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/suprema_corte_2.jpg",
+   "tint": "blue",
+   "layout": "right",
+   "people": [
+    {
+     "file": "bank:trump_serio_1"
+    }
+   ],
+   "kicker": "Next",
+   "headline": "Keep the pause?",
+   "dek": "Reply due noon, Dec. 18",
+   "credit": "Illustration \u00b7 file photos",
+   "say": "Kagan's order is not a final ruling. The challengers must answer by noon on Friday, December eighteenth. Then the Supreme Court decides whether to keep the pause."
+  },
+  {
+   "type": "headline",
+   "kicker": "The track record",
+   "headline": "6-3 in June",
+   "dek": "Courts generally can't review TPS decisions",
+   "icon": "gavel",
+   "say": "Twice in 2025, the justices let the administration move ahead. And in June, they ruled six to three that courts generally can't review these calls."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/capitolio_2.jpg",
+   "layout": "full",
+   "caption": "U.S. Capitol (file photo)",
+   "say": "Should judges be able to bring these protections back? Tell us below. Follow for updates."
+  }
+ ]
+}
