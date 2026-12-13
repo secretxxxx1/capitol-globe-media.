@@ -47,8 +47,10 @@
    "request": "5-15 s official clip: Louisiana Legislature floor during the May 2026 congressional map vote (legis.la.gov / senate.la.gov video archive), or Gov. Jeff Landry signing the map (gov.louisiana.gov). Any orientation.",
    "kicker": "Louisiana",
    "headline": "GOP wins the last 2 House seats",
-   "credit": "Louisiana Legislature",
-   "say": "Last night in Louisiana, Republicans won the final two House seats of the 2026 midterms."
+   "credit": "Louisiana State Senate video",
+   "say": "Last night in Louisiana, Republicans won the final two House seats of the 2026 midterms.",
+   "clip_start": 0,
+   "caption": "Louisiana Senate in session, May 29, 2026"
   },
   {
    "type": "headline",
@@ -101,9 +103,13 @@
    "headline": "Gabe Firment (R) wins",
    "dek": "Beat Democrat Pat Moore",
    "request": "Official portrait of Louisiana state Rep. Gabe Firment (house.louisiana.gov), vertical",
-   "credit": "Louisiana House of Representatives",
+   "credit": "Louisiana House of Representatives (official portrait)",
    "caption": "Gabe Firment (file photo)",
-   "say": "In the Fifth District, state Representative Gabe Firment beat Democrat Pat Moore. He replaces Julia Letlow, who just won a Senate seat."
+   "say": "In the Fifth District, state Representative Gabe Firment beat Democrat Pat Moore. He replaces Julia Letlow, who just won a Senate seat.",
+   "focus_point": [
+    0.5,
+    0.3
+   ]
   },
   {
    "type": "photo",
@@ -113,9 +119,13 @@
    "headline": "Blake Miguez (R) wins",
    "dek": "Seat held by Democrat Cleo Fields",
    "request": "Official portrait of Louisiana state Sen. Blake Miguez (senate.la.gov), vertical",
-   "credit": "Louisiana State Senate",
+   "credit": "Louisiana State Senate (official portrait)",
    "caption": "Blake Miguez (file photo)",
-   "say": "In the Sixth, state Senator Blake Miguez beat Democrat Chauna Banks. That seat is held by Democrat Cleo Fields, who did not run again."
+   "say": "In the Sixth, state Senator Blake Miguez beat Democrat Chauna Banks. That seat is held by Democrat Cleo Fields, who did not run again.",
+   "focus_point": [
+    0.5,
+    0.3
+   ]
   },
   {
    "type": "photo",
