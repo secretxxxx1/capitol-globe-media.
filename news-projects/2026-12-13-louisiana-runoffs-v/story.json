@@ -1,0 +1,257 @@
+{
+ "meta": {
+  "channel": "Capitol Globe News",
+  "brand": "#C8102E",
+  "template": "breaking",
+  "urgent_label": "JUST IN",
+  "category": "Elections",
+  "title": "GOP wins last 2 House seats of 2026",
+  "lower": "Republicans win both Louisiana House runoffs",
+  "published_at": "2026-12-12T22:00-05:00",
+  "date": "Dec 13, 2026",
+  "time": "7:00 AM ET",
+  "short": true,
+  "target_seconds": 95,
+  "hook_type": "contrast",
+  "ticker": [
+   "Republicans win both Louisiana House runoffs",
+   "Firment wins 5th District, Miguez wins 6th",
+   "GOP nets one seat in Louisiana",
+   "Democrats hold 260 House seats, Republicans 175",
+   "Trump: 'So proud of them'"
+  ],
+  "thumb": {
+   "text": "GOP GRABS|LAST 2 SEATS",
+   "highlight": "GRABS",
+   "tag": "BREAKING",
+   "photo": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/people/trump_sorrindo_3.jpg",
+   "focus_point": [
+    0.5,
+    0.3
+   ]
+  },
+  "caption_keywords": [
+   "Louisiana",
+   "Supreme Court",
+   "map",
+   "260",
+   "175"
+  ],
+  "mood": "tense",
+  "ticker_label": "Top stories"
+ },
+ "scenes": [
+  {
+   "type": "video",
+   "file": "media/clip_01.mp4",
+   "request": "5-15 s official clip: Louisiana Legislature floor during the May 2026 congressional map vote (legis.la.gov / senate.la.gov video archive), or Gov. Jeff Landry signing the map (gov.louisiana.gov). Any orientation.",
+   "kicker": "Louisiana",
+   "headline": "GOP wins the last 2 House seats",
+   "credit": "Louisiana Legislature",
+   "say": "Last night in Louisiana, Republicans won the final two House seats of the 2026 midterms."
+  },
+  {
+   "type": "headline",
+   "kicker": "Flipped",
+   "headline": "A Democrat's seat turns red",
+   "dek": "After the map was redrawn",
+   "icon": "how_to_vote",
+   "say": "And one of them is a Democratic seat, flipped after the map was redrawn."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/capitolio_2.jpg",
+   "focus_point": [
+    0.4,
+    0.35
+   ],
+   "layout": "full",
+   "caption": "US Capitol (file photo)",
+   "say": "But here's the twist. Democrats still walk into January with their biggest House majority since 1990.",
+   "request": "photo bank"
+  },
+  {
+   "type": "us_map",
+   "title": "Louisiana runoffs",
+   "highlight": [
+    {
+     "name": "Louisiana",
+     "color": "gop",
+     "label": "LOUISIANA"
+    }
+   ],
+   "focus": [
+    "Louisiana",
+    "Mississippi",
+    "Arkansas"
+   ],
+   "legend": [
+    {
+     "color": "gop",
+     "label": "2 GOP wins"
+    }
+   ],
+   "say": "Saturday night, the networks projected both races for Republicans. Both men had Donald Trump's endorsement."
+  },
+  {
+   "type": "photo",
+   "file": "media/img_02.jpg",
+   "layout": "framed",
+   "kicker": "5th District",
+   "headline": "Gabe Firment (R) wins",
+   "dek": "Beat Democrat Pat Moore",
+   "request": "Official portrait of Louisiana state Rep. Gabe Firment (house.louisiana.gov), vertical",
+   "credit": "Louisiana House of Representatives",
+   "caption": "Gabe Firment (file photo)",
+   "say": "In the Fifth District, state Representative Gabe Firment beat Democrat Pat Moore. He replaces Julia Letlow, who just won a Senate seat."
+  },
+  {
+   "type": "photo",
+   "file": "media/img_03.jpg",
+   "layout": "framed",
+   "kicker": "6th District",
+   "headline": "Blake Miguez (R) wins",
+   "dek": "Seat held by Democrat Cleo Fields",
+   "request": "Official portrait of Louisiana state Sen. Blake Miguez (senate.la.gov), vertical",
+   "credit": "Louisiana State Senate",
+   "caption": "Blake Miguez (file photo)",
+   "say": "In the Sixth, state Senator Blake Miguez beat Democrat Chauna Banks. That seat is held by Democrat Cleo Fields, who did not run again."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/suprema_corte_1.jpg",
+   "focus_point": [
+    0.7,
+    0.4
+   ],
+   "layout": "full",
+   "caption": "Supreme Court (file photo)",
+   "say": "Why? In April, the Supreme Court ruled in Louisiana versus Callais.",
+   "request": "photo bank"
+  },
+  {
+   "type": "document",
+   "kicker": "Supreme Court",
+   "headline": "Louisiana v. Callais",
+   "doc_title": "Louisiana v. Callais, April 2026",
+   "doc_source": "AP summary",
+   "lines": [
+    "Decided April 29, 2026",
+    "Court: old map relied too heavily on race",
+    "Key part of the Voting Rights Act hollowed out (AP)",
+    "Legislature redraws the map in May"
+   ],
+   "highlight": [
+    2
+   ],
+   "say": "A decision the AP says hollowed out a key part of the Voting Rights Act."
+  },
+  {
+   "type": "timeline",
+   "title": "How the seat flipped",
+   "events": [
+    {
+     "date": "April",
+     "text": "Supreme Court rules on Louisiana's map",
+     "cue": "April"
+    },
+    {
+     "date": "May",
+     "text": "New map erases a majority-Black district",
+     "cue": "May"
+    },
+    {
+     "date": "Dec. 12",
+     "text": "Republicans win the new 6th",
+     "cue": "Saturday"
+    }
+   ],
+   "say": "In May, Louisiana drew a new map that erased one of its two majority-Black districts. On Saturday, Republicans collected the seat."
+  },
+  {
+   "type": "bars",
+   "title": "6th District money (incl. $3.5M self-loan)",
+   "prefix": "$",
+   "suffix": "M",
+   "decimals": 2,
+   "items": [
+    {
+     "label": "Miguez (R)",
+     "value": 8.3,
+     "color": "gop",
+     "highlight": true
+    },
+    {
+     "label": "Banks (D)",
+     "value": 0.33,
+     "color": "dem"
+    }
+   ],
+   "source": "FEC via AP",
+   "say": "The money wasn't close. Miguez raised more than eight point three million dollars, three and a half million of it his own. Banks, about three hundred thirty thousand."
+  },
+  {
+   "type": "collage",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/capitolio_3.jpg",
+   "tint": "blue",
+   "layout": "right",
+   "people": [
+    {
+     "file": "bank:trump_sorrindo_3"
+    }
+   ],
+   "kicker": "Truth Social",
+   "headline": "\"So proud of them\"",
+   "dek": "Trump endorsed both winners",
+   "credit": "Illustration \u00b7 file photos",
+   "say": "Trump celebrated on Truth Social. So proud of them. They will be fantastic new Members of Congress!"
+  },
+  {
+   "type": "headline",
+   "kicker": "The other side",
+   "headline": "Harris and Pritzker backed Democrats",
+   "dek": "They still lost both races",
+   "icon": "how_to_vote",
+   "say": "Democrats had Kamala Harris and JB Pritzker's super PAC in their corner. They still lost both."
+  },
+  {
+   "type": "bars",
+   "title": "House seats in January",
+   "items": [
+    {
+     "label": "Democrats",
+     "value": 260,
+     "color": "dem",
+     "highlight": true
+    },
+    {
+     "label": "Republicans",
+     "value": 175,
+     "color": "gop"
+    }
+   ],
+   "source": "AP",
+   "say": "Still, the final count: Democrats, at least two hundred sixty seats. Republicans, one hundred seventy-five. Democrats take the House in January."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/plenario_camara_2.jpg",
+   "focus_point": [
+    0.4,
+    0.4
+   ],
+   "layout": "full",
+   "caption": "House chamber (illustration)",
+   "say": "So Republicans needed a Supreme Court ruling and a brand-new map to flip one seat. And they're still at least eighty-five behind. Some victory lap.",
+   "request": "photo bank"
+  },
+  {
+   "type": "headline",
+   "kicker": "Your turn",
+   "headline": "Fair map or rigged map?",
+   "dek": "Pick a side in the comments",
+   "icon": "how_to_vote",
+   "say": "Fair redraw, or rigged map? Pick a side below. Follow for updates."
+  }
+ ]
+}
