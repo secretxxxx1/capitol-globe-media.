@@ -1,0 +1,13 @@
+# Trump v. BBC — deposition set Jan 19, 2027 (S.D. Fla. 1:25-cv-25894). First report AP, Dec 15 2026 ~11:23 AM ET
+- Dec 15 2026 hearing, Fort Lauderdale, ~15 min: Trump side texted dates, BBC agreed, Judge Kuntz signed off; deposition starts Jan 19; location not announced [AP/clickondetroit; TheWrap]
+- Filed Dec 15 2025; $5B defamation + $5B FDUTPA [PBS/AP]. Doc "Trump: A Second Chance?" aired Oct 2024, quotes ~an hour / ~55 min apart [PBS; Jurist]
+- BBC apology (chairman: "gave the mistaken impression that you had made a direct call for violent action") [ruling ECF 209]; Davie & Turness resigned; no compensation; denies defamation
+- BBC first asked for dates July 10; agreed July 30 to Oct 16; cancelled Sept 28 "other matters of national importance" [Tampa FP; Raw Story; IBTimes]. Listed reasons: Iran conflict, Russia-Ukraine [Raw Story Nov 11]
+- Oct 16: Dalton GA rally (AP photo caption; C-SPAN), then RNC fundraiser Mar-a-Lago (BBC filing) [IBTimes; Raw Story]. Tobin quote [PBS Oct 22]
+- Lett: "unilaterally cancelled..." ; testify by Dec 11 or "sanctions up to dismissal" [Raw Story; PBS]. Trump side: "contrary to law", "utmost deference" [Raw Story Nov 11]; offered Jan 11-22
+- Kuntz: Trump nominee, confirmed 51-46 on July 15 2026 [FJC; Oncor]. Extended on joint request. Secret Service caveat and Dec 1 order quotes [Newsweek/Yahoo; City AM; TheWrap]
+- Nov 10 ruling: defamation survives; FDUTPA dismissed; "not trimming around the edges..." [Euronews; Jurist]. Trump "Huge Victory"
+- BBC answer Dec 1: substantially true/accurate; 12 seconds; unintentional; Trump won Florida by 13 points [KhanList/Inews; Newsweek]. 11th Cir. denied mandamus Dec 1 [Washington Sun; City AM]
+- BBC seeks Jack Smith testimony; Trump: "lacks any personal knowledge" [PBS Oct 22]
+- Records: July 27 Lett order, Trust, ~400 entities, from Jan 1 2023 [ECF 104]; "seven-year financial dragnet" [ECF 111]; Aug 4 motion to amend; Aug 6 stay [Raw Story; politicallyinclined]
+- Up to 7 hours, filmed, lawyers only initially [Al Jazeera; Mandatory] ; discovery to Jan 29; trial ready May 3 2027 [TheWrap]

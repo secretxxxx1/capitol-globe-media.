@@ -1,0 +1,52 @@
+{
+ "meta": {
+  "channel": "Capitol Globe News",
+  "brand": "#C8102E",
+  "template": "politics",
+  "category": "Courts",
+  "title": "Trump sued the BBC. Now he must testify under oath",
+  "lower": "Trump v. BBC: testimony under oath set for January 19",
+  "published_at": "2026-12-15T11:23-05:00",
+  "new_development": "Deposition date set in court on Dec 15, 2026",
+  "evergreen": true,
+  "date": "Dec 15, 2026",
+  "time": "7:00 PM ET",
+  "music": false,
+  "hook_type": "contrast",
+  "mood": "tense",
+  "ticker": [
+   "Trump deposition in BBC lawsuit to start January 19",
+   "Judge dismisses classified leak case against James Comey",
+   "Supreme Court declines Texas and Louisiana Ten Commandments classroom cases",
+   "Trump says Putin agreed to extend holiday truce to December 24\u201326",
+   "Judge bars Homeland Security from withholding grants from Democratic-led states"
+  ],
+  "ticker_label": "Top stories",
+  "caption_keywords": [
+   "BBC",
+   "under oath",
+   "Kuntz",
+   "plaintiff"
+  ],
+  "thumb": {
+   "text": "HIS OWN PICK",
+   "highlight": "PICK",
+   "tag": "COURTS",
+   "photo": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/people/trump_bravo_2.jpg",
+   "focus_point": [
+    0.42,
+    0.3
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "type": "quote",
+   "text": "I'm suing the BBC for putting words in my mouth, literally.",
+   "speaker": "President Donald Trump",
+   "role": "Oval Office, December 15, 2025",
+   "source": "Official transcript of remarks",
+   "say": "\"I'm suing the BBC for putting words in my mouth, literally.\" That was President Trump, one year ago, hours before he filed."
+  }
+ ]
+}
