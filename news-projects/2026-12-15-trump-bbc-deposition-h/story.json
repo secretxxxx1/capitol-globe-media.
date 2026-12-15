@@ -104,12 +104,20 @@
    "credit": "File photo"
   },
   {
-   "type": "headline",
+   "type": "photo",
+   "file": "media/img_01.jpg",
+   "request": "BBC Broadcasting House, Londres (fachada) — a mesma foto do Short de hoje serve",
+   "say": "Here is the case in one breath. In October of 2024, days before the election, the BBC aired a documentary about Trump.",
+   "layout": "framed",
    "kicker": "October 2024",
    "headline": "\"Trump: A Second Chance?\"",
    "dek": "A BBC documentary, days before the election",
-   "icon": "campaign",
-   "say": "Here is the case in one breath. In October of 2024, days before the election, the BBC aired a documentary about Trump."
+   "caption": "BBC headquarters, London (file photo)",
+   "credit": "Paul Farmer, CC BY-SA 2.0",
+   "focus_point": [
+    0.45,
+    0.6
+   ]
   },
   {
    "type": "map",
@@ -333,16 +341,15 @@
    "say": "He was in Dalton, Georgia, at a campaign rally. Then, according to the BBC's filing, he went on to Mar-a-Lago, in Florida, for a Republican Party fundraiser."
   },
   {
-   "type": "photo",
-   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/people/trump_discursando_1.jpg",
-   "focus_point": [
-    0.5,
-    0.25
-   ],
+   "type": "video",
+   "file": "media/clip_02.mp4",
+   "request": "Trump no comício de Dalton, Geórgia, 16 out 2026",
    "say": "The BBC's attorney, Charles Tobin, told the judge that the president was participating in party politics, and prioritized that over sitting for the deposition.",
-   "layout": "full",
-   "caption": "Donald Trump at a rally (file photo)",
-   "credit": "File photo"
+   "clip_start": 0,
+   "kicker": "Dalton, Georgia",
+   "headline": "A rally, not a deposition",
+   "caption": "Trump rally, Dalton, Georgia, Oct. 16, 2026",
+   "credit": "Rally video via Roll Call Factba.se"
   },
   {
    "type": "document",
@@ -405,12 +412,20 @@
    "say": "His lawyers pushed back. They said warning of dismissal before any violation is contrary to law. They said a president's duties deserve the utmost deference. And they offered dates in January."
   },
   {
-   "type": "headline",
+   "type": "photo",
+   "file": "media/img_02.jpg",
+   "request": "Juiz Jeffrey T. Kuntz (Sul da Flórida), retrato vertical — a mesma imagem do Short de hoje serve",
+   "say": "So it went up to the judge in charge of the whole case. His name is Jeffrey Kuntz.",
+   "layout": "framed",
    "kicker": "The judge",
-   "headline": "Judge Jeffrey Kuntz",
-   "dek": "U.S. District Court, Southern Florida",
-   "icon": "gavel",
-   "say": "So it went up to the judge in charge of the whole case. His name is Jeffrey Kuntz."
+   "headline": "Jeffrey Kuntz",
+   "dek": "U.S. District Judge, Southern Florida",
+   "caption": "Judge Jeffrey Kuntz (file photo)",
+   "credit": "Senate confirmation hearing video",
+   "focus_point": [
+    0.57,
+    0.32
+   ]
   },
   {
    "type": "votes",
@@ -460,28 +475,16 @@
    "say": "And then this. President Trump is the plaintiff in this lawsuit, and is pushing it forward. If this lawsuit is to continue, he will in fact be deposed."
   },
   {
-   "type": "us_map",
-   "title": "Fort Lauderdale: done in 15 minutes",
-   "highlight": [
-    {
-     "name": "FL",
-     "color": "blue",
-     "label": false
-    }
-   ],
-   "focus": [
-    "FL"
-   ],
-   "markers": [
-    {
-     "name": "Fort Lauderdale",
-     "lat": 26.12,
-     "lon": -80.14,
-     "label": "Fort Lauderdale",
-     "cue": "Fort"
-    }
-   ],
-   "say": "Which brings us to this morning, in Fort Lauderdale, Florida. The hearing took about fifteen minutes. Trump's attorney had texted the dates to the BBC's attorney. The BBC agreed. The judge signed off. January nineteenth."
+   "type": "photo",
+   "file": "media/img_03.jpg",
+   "request": "Tribunal federal de Fort Lauderdale, Flórida (fachada)",
+   "say": "Which brings us to this morning, in Fort Lauderdale, Florida. The hearing took about fifteen minutes. Trump's attorney had texted the dates to the BBC's attorney. The BBC agreed. The judge signed off. January nineteenth.",
+   "layout": "framed",
+   "kicker": "Today · Fort Lauderdale",
+   "headline": "Done in 15 minutes",
+   "dek": "Both sides agree: January 19",
+   "caption": "Federal courthouse, Fort Lauderdale (file photo)",
+   "credit": "flsp.uscourts.gov (U.S. Courts)"
   },
   {
    "type": "icon",
@@ -498,12 +501,15 @@
    "say": "Question two. Does Trump actually have a case? This is where the BBC should be nervous."
   },
   {
-   "type": "quote",
-   "text": "... to peacefully and patriotically make your voices heard.",
-   "speaker": "President Donald Trump",
-   "role": "Speech near the White House, January 6, 2021",
-   "source": "Speech transcript, via Al Jazeera",
-   "say": "January sixth, 2021. Trump tells the crowd, we're going to walk down to the Capitol, and cheer on senators and members of Congress. He also tells them to make their voices heard, peacefully and patriotically."
+   "type": "video",
+   "file": "media/clip_01.mp4",
+   "request": "Trump no discurso de 6 jan 2021 (Ellipse)",
+   "say": "January sixth, 2021. Trump tells the crowd, we're going to walk down to the Capitol, and cheer on senators and members of Congress. He also tells them to make their voices heard, peacefully and patriotically.",
+   "clip_start": 0,
+   "kicker": "January 6, 2021",
+   "headline": "The speech",
+   "caption": "Trump's speech near the White House, Jan. 6, 2021",
+   "credit": "C-SPAN"
   },
   {
    "type": "stat",
@@ -681,20 +687,27 @@
    "credit": "File photo"
   },
   {
-   "type": "headline",
+   "type": "video",
+   "file": "media/clip_03.mp4",
+   "request": "Jack Smith depondo na Câmara",
+   "say": "The BBC also wanted to hear from Jack Smith, the former special counsel who charged Trump over the 2020 election. In November, Trump's Justice Department said no. Trump's lawyers say Smith has no personal knowledge of this case.",
+   "clip_start": 0,
    "kicker": "Another witness?",
    "headline": "The BBC wanted Jack Smith. Washington said no.",
-   "dek": "He charged Trump over the 2020 election",
-   "icon": "record_voice_over",
-   "say": "The BBC also wanted to hear from Jack Smith, the former special counsel who charged Trump over the 2020 election. In November, Trump's Justice Department said no. Trump's lawyers say Smith has no personal knowledge of this case."
+   "caption": "Jack Smith, House Judiciary hearing, Jan. 22, 2026",
+   "credit": "House Judiciary Committee hearing video"
   },
   {
-   "type": "headline",
+   "type": "photo",
+   "file": "media/img_04.jpg",
+   "request": "Mar-a-Lago, Palm Beach (vista aérea ou fachada)",
+   "say": "And then, the money. The original lawsuit said the BBC hurt Trump's brand, his properties and his businesses. So the BBC asked to see the books.",
+   "layout": "framed",
    "kicker": "Follow the money",
    "headline": "\"Brand, properties, and businesses\"",
    "dek": "The harm he first claimed",
-   "icon": "payments",
-   "say": "And then, the money. The original lawsuit said the BBC hurt Trump's brand, his properties and his businesses. So the BBC asked to see the books."
+   "caption": "Mar-a-Lago, Palm Beach, Florida (file photo)",
+   "credit": "Jud McCranie, CC BY-SA 4.0"
   },
   {
    "type": "stat",
