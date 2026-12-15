@@ -1,0 +1,14 @@
+# Trump v. BBC — deposition date set (first report AP, Dec 15 2026, 11:23 AM ET)
+- Trump agreed to sit for a deposition starting Jan. 19 in his $10B defamation suit v. BBC, his lawyers said Tuesday Dec 15. Judge Jeffrey Kuntz signed off in court, as did BBC lawyers; ~15-min hearing. Location not announced. [AP via KSAT, WRAL, Scripps/WTVR]
+- Suit filed Dec 15, 2025, S.D. Fla. 1:25-cv-25894 [Al Jazeera; Wikipedia; AP says Dec 2025]. Trump is the plaintiff.
+- Documentary "Trump: A Second Chance?" (Oct 2024) spliced parts of the Jan 6, 2021 speech delivered almost an hour apart [AP] / ~54 min [Al Jazeera]. BBC acknowledged the edit gave a mistaken impression of a direct call for violent action [AP, Al Jazeera].
+- BBC apologized, DG Tim Davie and news head Deborah Turness resigned (Nov 9, 2025); BBC rejected compensation, denies defamation [AP, CBS, Al Jazeera].
+- Oct 16, 2026 deposition cancelled, "matter of national importance"; BBC counsel Charles Tobin said Trump was campaigning in Georgia that day [AP/PBS, CBS, Al Jazeera].
+- Magistrate Judge Lett ordered deposition by Dec 11 or face sanctions up to dismissal (Oct 22) [AP/PBS, CBS]. Kuntz extended on Nov 17 on joint request; window Jan 11-22 [Raw Story, Mandatory, Law&Crime].
+- Trump lawyer Brito: must await Secret Service direction [Law&Crime Nov 20]. Kuntz rejected that; said Trump "will in fact be deposed before the close of business on January 22, 2027" if the suit is to continue [Law&Crime Dec 1].
+- Kuntz: "It is Trump's case, so he should expect to be deposed." [Raw Story]
+- Kuntz is a Trump appointee [Politico Nov 11; political.org: confirmed July 15, 2026, 51-46].
+- Up to seven hours, filmed, video initially limited to lawyers [Al Jazeera; Mandatory].
+- Nov 10: Kuntz denied dismissal of the defamation claim ("On its face, the editing may independently establish the plausibility of actual malice"); tossed the Florida unfair-trade-practices claim [Politico, UPI, AP, political.org]. Trump: "A Huge Victory against Fake News BBC" [Politico].
+- Trial May 3, 2027, Fort Lauderdale; discovery to Jan 29 [political.org; Mandatory].
+- Kuntz order ~Dec 1: "The Court is confident that President Trump dictates his schedule, not the Secret Service (nor his lawyer)" [Newsweek Dec 2; AlterNet Dec 1]. Dec 11 deadline extended Nov 17 on joint request [WHTC/Reuters; Mandatory]. Fact-check pass done Dec 15: 4 fixes applied.

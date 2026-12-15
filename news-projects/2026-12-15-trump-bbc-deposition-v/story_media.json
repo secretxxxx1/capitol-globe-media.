@@ -1,0 +1,263 @@
+{
+ "meta": {
+  "channel": "Capitol Globe News",
+  "brand": "#C8102E",
+  "template": "politics",
+  "category": "White House",
+  "title": "Trump to face BBC lawyers under oath",
+  "lower": "Trump to be questioned under oath in BBC lawsuit",
+  "published_at": "2026-12-15T11:23-05:00",
+  "date": "Dec 15, 2026",
+  "time": "1:00 PM ET",
+  "short": true,
+  "target_seconds": 95,
+  "hook_type": "contrast",
+  "ticker": [
+   "Trump deposition in BBC lawsuit to start January 19",
+   "Judge dismisses leak case against James Comey",
+   "Supreme Court leaves Ten Commandments school laws in place",
+   "House to try again on defense bill after procedural vote failed",
+   "G20 summit wraps up at Trump's Doral resort"
+  ],
+  "ticker_label": "Top stories",
+  "thumb": {
+   "text": "UNDER OATH|JAN. 19",
+   "highlight": "UNDER OATH",
+   "tag": "WHITE HOUSE",
+   "photo": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/people/trump_bravo_1.jpg",
+   "focus_point": [
+    0.55,
+    0.35
+   ]
+  },
+  "caption_keywords": [
+   "BBC",
+   "under oath",
+   "Kuntz",
+   "Trump"
+  ],
+  "mood": "tense"
+ },
+ "scenes": [
+  {
+   "type": "video",
+   "file": "media/clip_01.mp4",
+   "clip_start": 0,
+   "kicker": "Trump v. BBC",
+   "headline": "Trump to face BBC lawyers under oath",
+   "caption": "Trump's speech, Jan. 6, 2021",
+   "credit": "Official video",
+   "request": "5-15 s official clip: Trump speaking at the Ellipse on Jan. 6, 2021 (archived Trump White House / C-SPAN video). Any orientation.",
+   "say": "On January nineteenth, President Trump will face the BBC's lawyers under oath, in his own ten-billion-dollar lawsuit."
+  },
+  {
+   "type": "countdown",
+   "days": 35,
+   "label": "Until Trump's deposition starts",
+   "sub": "January 19, 2027",
+   "kicker": "Date set today",
+   "say": "His attorneys locked in the date today. And here's the twist: he's the one who sued."
+  },
+  {
+   "type": "photo",
+   "file": "media/img_01.jpg",
+   "layout": "framed",
+   "kicker": "One year ago today",
+   "headline": "Trump sues the BBC",
+   "dek": "Over a January 6 documentary",
+   "caption": "BBC headquarters, London (file photo)",
+   "credit": "",
+   "request": "BBC Broadcasting House, London (exterior), vertical preferred, Wikimedia Commons CC/own photo",
+   "say": "One year ago today, Trump sued the BBC over a January sixth documentary."
+  },
+  {
+   "type": "document",
+   "kicker": "The edit",
+   "headline": "Two moments, one sentence",
+   "doc_title": "Trump: A Second Chance?",
+   "doc_source": "AP; Al Jazeera",
+   "lines": [
+    "BBC documentary, October 2024",
+    "Lines from Trump's Jan. 6 speech spliced together",
+    "Spoken almost an hour apart",
+    "BBC: edit gave a mistaken impression"
+   ],
+   "highlight": [
+    2
+   ],
+   "say": "It spliced together lines he spoke almost an hour apart, and made it look like he directly urged violence."
+  },
+  {
+   "type": "bullets",
+   "title": "The fallout at the BBC",
+   "items": [
+    {
+     "text": "Apologized for the edit",
+     "cue": "apologized"
+    },
+    {
+     "text": "Two top bosses resigned",
+     "cue": "resigned"
+    },
+    {
+     "text": "Refused to pay Trump",
+     "cue": "refused"
+    },
+    {
+     "text": "Denies defamation",
+     "cue": "denies"
+    }
+   ],
+   "say": "The BBC apologized. Two top bosses resigned. But it refused to pay, and it denies defaming him."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/people/trump_discursando_2.jpg",
+   "focus_point": [
+    0.45,
+    0.3
+   ],
+   "layout": "full",
+   "caption": "Donald Trump (file photo)",
+   "request": "photo bank",
+   "say": "Then the BBC asked to question him. And the delays began."
+  },
+  {
+   "type": "timeline",
+   "title": "The delays",
+   "events": [
+    {
+     "date": "Oct. 16",
+     "text": "Canceled: \"national importance\"",
+     "cue": "October"
+    },
+    {
+     "date": "Same day",
+     "text": "BBC lawyer: he was campaigning in Georgia",
+     "cue": "campaigning"
+    }
+   ],
+   "say": "October sixteenth: canceled, over a matter of national importance. The BBC's lawyer says Trump was campaigning in Georgia."
+  },
+  {
+   "type": "bullets",
+   "title": "Then a new reason to wait",
+   "items": [
+    {
+     "text": "Dec. 11 deadline extended: both sides asked",
+     "cue": "December"
+    },
+    {
+     "text": "Lawyers: waiting on the Secret Service",
+     "cue": "Secret Service"
+    }
+   ],
+   "say": "The December deadline: extended, at both sides' request. Then his lawyers said they had to wait for the Secret Service."
+  },
+  {
+   "type": "photo",
+   "file": "media/img_02.jpg",
+   "layout": "framed",
+   "kicker": "The judge wasn't buying it",
+   "headline": "Judge Jeffrey Kuntz",
+   "dek": "Appointed by Trump",
+   "caption": "Judge Jeffrey Kuntz (file photo)",
+   "credit": "",
+   "request": "Judge Jeffrey T. Kuntz (S.D. Florida): official court portrait, or a still from his 2026 Senate Judiciary hearing; vertical preferred",
+   "say": "The judge wasn't buying it. And Trump himself put him on the bench: Jeffrey Kuntz."
+  },
+  {
+   "type": "quote",
+   "text": "The Court is confident that President Trump dictates his schedule, not the Secret Service (nor his lawyer).",
+   "speaker": "Judge Jeffrey Kuntz",
+   "role": "US District Court, Southern Florida",
+   "source": "Court order, December 2026 (via Newsweek)",
+   "say": "Kuntz wrote: The Court is confident that President Trump dictates his schedule, not the Secret Service, nor his lawyer."
+  },
+  {
+   "type": "collage",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/salao_oval_2.jpg",
+   "tint": "blue",
+   "people": [
+    {
+     "file": "bank:trump_bravo_2"
+    }
+   ],
+   "kicker": "The ultimatum",
+   "headline": "Testify by Jan. 22",
+   "dek": "If the lawsuit is to continue",
+   "credit": "Illustration · file photos",
+   "say": "His order: if this lawsuit is to continue, Trump will be questioned by January twenty-second."
+  },
+  {
+   "type": "stat",
+   "value": 7,
+   "from": 0,
+   "suffix": " hours",
+   "label": "Maximum questioning expected",
+   "sub": "On video, for the lawyers only, for now",
+   "icon": "schedule",
+   "source": "Al Jazeera",
+   "say": "Expect up to seven hours, on video. For now, only the lawyers see the tape."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/people/trump_sorrindo_1.jpg",
+   "focus_point": [
+    0.5,
+    0.35
+   ],
+   "layout": "full",
+   "caption": "Donald Trump (file photo)",
+   "request": "photo bank",
+   "say": "But Trump has won here, too. In November, Kuntz let his defamation claim go forward. Trump called it a huge victory."
+  },
+  {
+   "type": "versus",
+   "title": "What the judge decided",
+   "left": {
+    "title": "Alive",
+    "color": "green",
+    "points": [
+     "Defamation claim"
+    ]
+   },
+   "right": {
+    "title": "Tossed",
+    "color": "red",
+    "points": [
+     "Unfair business practices claim"
+    ]
+   },
+   "say": "Kuntz did toss a second claim. Trial is set for May third."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/casa_branca_1.jpg",
+   "focus_point": [
+    0.5,
+    0.45
+   ],
+   "layout": "full",
+   "caption": "Our take (file photo)",
+   "request": "photo bank",
+   "say": "So he demanded ten billion dollars, then acted like the questions were the insult."
+  },
+  {
+   "type": "headline",
+   "kicker": "Our take",
+   "headline": "Sue someone? They get to ask back",
+   "dek": "That's how lawsuits work",
+   "icon": "gavel",
+   "say": "Funny thing about suing people: they get to ask questions back."
+  },
+  {
+   "type": "headline",
+   "kicker": "Your turn",
+   "headline": "Should he have to testify?",
+   "dek": "Pick a side in the comments",
+   "icon": "how_to_vote",
+   "say": "Should a sitting president have to testify in his own lawsuit? Pick a side below. Follow for updates."
+  }
+ ]
+}
