@@ -8,7 +8,7 @@
   "lower": "Trump to be questioned under oath in BBC lawsuit",
   "published_at": "2026-12-15T11:23-05:00",
   "date": "Dec 15, 2026",
-  "time": "1:00 PM ET",
+  "time": "12:30 PM ET",
   "short": true,
   "target_seconds": 95,
   "hook_type": "contrast",
@@ -40,19 +40,16 @@
  },
  "scenes": [
   {
-   "type": "collage",
-   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/salao_oval_1.jpg",
-   "tint": "red",
-   "people": [
-    {
-     "file": "bank:trump_serio_2"
-    }
-   ],
+   "type": "video",
+   "file": "media/clip_01.mp4",
+   "clip_start": 0,
    "kicker": "Trump v. BBC",
-   "headline": "Trump to face BBC lawyers under oath",
-   "dek": "In his own $10 billion lawsuit",
-   "credit": "Illustration · file photos",
-   "say": "On January nineteenth, President Trump will face the BBC's lawyers under oath, in his own ten-billion-dollar lawsuit."
+   "headline": "Trump must face BBC lawyers",
+   "caption": "Trump's speech, Jan. 6, 2021 (file video)",
+   "credit": "C-SPAN (Jan. 6, 2021 speech)",
+   "request": "5-15 s official clip: Trump speaking at the Ellipse on Jan. 6, 2021 (archived Trump White House / C-SPAN video). Any orientation.",
+   "say": "On January nineteenth, President Trump will face the BBC's lawyers under oath, in his own ten-billion-dollar lawsuit.",
+   "dek": "Under oath, in his own $10 billion lawsuit"
   },
   {
    "type": "countdown",
@@ -63,38 +60,20 @@
    "say": "His attorneys locked in the date today. And here's the twist: he's the one who sued."
   },
   {
-   "type": "map",
-   "title": "Trump sues the BBC",
-   "highlight": [
-    {
-     "name": "United States of America",
-     "flag": "usa",
-     "label": false
-    },
-    {
-     "name": "United Kingdom",
-     "color": "blue",
-     "label": "UK"
-    }
-   ],
-   "focus": [
-    -100,
-    20,
-    15,
-    65
-   ],
-   "markers": [
-    "Washington",
-    "London"
-   ],
-   "arrows": [
-    {
-     "from": "Washington",
-     "to": "London",
-     "label": "$10 billion lawsuit"
-    }
-   ],
-   "say": "One year ago today, Trump sued the BBC over a January sixth documentary."
+   "type": "photo",
+   "file": "media/img_01.jpg",
+   "layout": "framed",
+   "kicker": "One year ago today",
+   "headline": "Trump sues the BBC",
+   "dek": "Over a January 6 documentary",
+   "caption": "BBC headquarters, London (file photo)",
+   "credit": "Paul Farmer, CC BY-SA 2.0",
+   "request": "BBC Broadcasting House, London (exterior), vertical preferred, Wikimedia Commons CC/own photo",
+   "say": "One year ago today, Trump sued the BBC over a January sixth documentary.",
+   "focus_point": [
+    0.45,
+    0.6
+   ]
   },
   {
    "type": "document",
@@ -181,12 +160,20 @@
    "say": "The December deadline: extended, at both sides' request. Then his lawyers said they had to wait for the Secret Service."
   },
   {
-   "type": "headline",
-   "kicker": "Federal court, Florida",
-   "headline": "The judge wasn't buying it",
-   "dek": "Jeffrey Kuntz, appointed by Trump",
-   "icon": "gavel",
-   "say": "The judge wasn't buying it. And Trump himself put him on the bench: Jeffrey Kuntz."
+   "type": "photo",
+   "file": "media/img_02.jpg",
+   "layout": "framed",
+   "kicker": "The judge wasn't buying it",
+   "headline": "Judge Jeffrey Kuntz",
+   "dek": "Appointed by Trump",
+   "caption": "Judge Jeffrey Kuntz (file photo)",
+   "credit": "Senate confirmation hearing video",
+   "request": "Judge Jeffrey T. Kuntz (S.D. Florida): official court portrait, or a still from his 2026 Senate Judiciary hearing; vertical preferred",
+   "say": "The judge wasn't buying it. And Trump himself put him on the bench: Jeffrey Kuntz.",
+   "focus_point": [
+    0.57,
+    0.32
+   ]
   },
   {
    "type": "quote",
