@@ -1,0 +1,11 @@
+# Facts — United States v. City of Houston (Dec 16, 2026)
+- DOJ sued City of Houston Dec 16, 2026, S.D. Tex., No. 4:26-cv-10791. No judge assigned yet (Courthouse News). Sources: justice.gov OPA release; complaint PDF (courthousenews.com); Texas Tribune 12:06 pm CT (1:06 pm ET) first report.
+- Order: Executive Order 1-74, signed Nov 6, 2026, three days after Election Day, by Mayor John Whitmire (Democrat). DOJ: an officer who stops and releases someone named in an ICE administrative warrant may not notify ICE (DOJ release wording). TPR/TT/AP: contact with ICE allowed if the person is being arrested/jailed on other charges.
+- Complaint ¶52-53: ~170 referrals by HPD in 2026 before the order; ICE took custody of 50; 23 of the 50 had pending charge, conviction or both. Since the order: no one turned over.
+- Reitz (US attorney SDTX): "bad policy and bad law" (AP, Axios, Fox). "If you try to turn your city into a sanctuary zone, we will sue you." (AP, Axios, TPR). "To other cities watching what Houston has done today, you're on notice." (TPR)
+- Whitmire Dec 16: "I stand by my executive order because it's working and improving Houston's public safety." (Fox, Courthouse News) "We're not ICE." (TT, Click2Houston)
+- Legal: 8 USC 1373/1644, Supremacy Clause. Cities cannot prohibit officers from sharing info (DOJ argument).
+- April: Whitmire voted for council ordinance (12-5, Apr 8); Abbott threatened ~$110M in public safety grants; council passed Whitmire's amended version 13-4 Apr 22 (Click2Houston, Axios, complaint ¶48).
+- Nov 2026: Abbott lost re-election (Houston Press). Whitmire: "Elections matter" (Houston Press).
+- Federal judges dismissed several similar DOJ suits incl. Denver (Axios). DOJ has filed 20+ such suits (AP).
+- Houston = 4th-largest US city by population.
