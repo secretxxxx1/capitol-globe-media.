@@ -1,0 +1,257 @@
+{
+ "meta": {
+  "channel": "Capitol Globe News",
+  "brand": "#C8102E",
+  "template": "politics",
+  "category": "Supreme Court",
+  "title": "Supreme Court takes Trump's $83 million case",
+  "lower": "Supreme Court takes Trump's $83M case",
+  "published_at": "2026-12-16T09:53-05:00",
+  "date": "Dec 16, 2026",
+  "time": "12:45 PM ET",
+  "short": true,
+  "target_seconds": 95,
+  "hook_type": "quote",
+  "ticker": [
+   "Supreme Court to hear bid to erase $83.3M Carroll verdict",
+   "Supreme Court tosses ruling against Alabama congressional map",
+   "Epstein files bill set to become law at midnight unless Trump vetoes it",
+   "Border Patrol agent charged with murder in Alex Pretti shooting",
+   "Trump agrees to January 19 deposition in BBC lawsuit"
+  ],
+  "ticker_label": "Top stories",
+  "thumb": {
+   "text": "$83 MILLION|ERASED?",
+   "highlight": "$83 MILLION",
+   "tag": "SUPREME COURT",
+   "photo": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/people/trump_serio_1.jpg",
+   "focus_point": [
+    0.5,
+    0.3
+   ]
+  },
+  "caption_keywords": [
+   "Supreme Court",
+   "Justice Department",
+   "Trump",
+   "Carroll",
+   "immunity",
+   "eraser"
+  ],
+  "mood": "tense"
+ },
+ "scenes": [
+  {
+   "type": "video",
+   "file": "media/clip_01.mp4",
+   "clip_start": 0,
+   "kicker": "Trump, June 2019",
+   "headline": "\"I have no idea who this woman is\"",
+   "dek": "His answer on E. Jean Carroll",
+   "caption": "President Trump, June 22, 2019 (file video)",
+   "credit": "The White House, June 22, 2019",
+   "request": "received",
+   "say": "I have no idea who this woman is."
+  },
+  {
+   "type": "video",
+   "file": "media/clip_01.mp4",
+   "clip_start": 2.5,
+   "transition": "cut",
+   "kicker": "Supreme Court",
+   "headline": "$83 million verdict could be erased",
+   "dek": "Justices take the Trump–Carroll case",
+   "caption": "President Trump, June 22, 2019 (file video)",
+   "credit": "The White House, June 22, 2019",
+   "request": "received",
+   "say": "Today, the Supreme Court agreed to hear the case that could wipe out the 83-million-dollar verdict against President Trump."
+  },
+  {
+   "type": "headline",
+   "kicker": "The twist",
+   "headline": "It's not his lawyers' appeal",
+   "dek": "It's the Justice Department's",
+   "icon": "gavel",
+   "say": "The twist: it's not his own lawyers' appeal they took. It's the Justice Department's."
+  },
+  {
+   "type": "versus",
+   "title": "The swap",
+   "left": {
+    "title": "Out",
+    "color": "red",
+    "points": [
+     "Donald Trump"
+    ]
+   },
+   "right": {
+    "title": "In",
+    "color": "blue",
+    "points": [
+     "The United States"
+    ]
+   },
+   "say": "The goal: take Trump out of the lawsuit, and put the United States government in his place."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/suprema_corte_1.jpg",
+   "focus_point": [
+    0.7,
+    0.4
+   ],
+   "layout": "full",
+   "caption": "US Supreme Court (file photo)",
+   "request": "photo bank",
+   "say": "The federal government can't be held liable for defamation. So the department could ask to throw the case out."
+  },
+  {
+   "type": "photo",
+   "file": "media/img_01.jpg",
+   "layout": "framed",
+   "kicker": "The other side",
+   "headline": "E. Jean Carroll",
+   "dek": "Writer and former advice columnist",
+   "caption": "E. Jean Carroll (file photo)",
+   "credit": "Neil Grabowsky / Montclair Film, CC BY 4.0",
+   "request": "E. Jean Carroll, portrait or outside court, vertical preferred, free licence (Wikimedia Commons) or your own right to use",
+   "focus_point": [
+    0.5,
+    0.2
+   ],
+   "say": "On the other side: writer E. Jean Carroll. In 2019, she accused Trump of sexually assaulting her in the nineties."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/people/trump_serio_2.jpg",
+   "focus_point": [
+    0.55,
+    0.3
+   ],
+   "layout": "full",
+   "caption": "Donald Trump (file photo)",
+   "request": "photo bank",
+   "say": "Trump, then president, said she made it up. She sued for defamation. He denies any wrongdoing."
+  },
+  {
+   "type": "stat",
+   "value": 83.3,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "Jury award, January 2024",
+   "sub": "$65 million of it: punitive damages",
+   "icon": "gavel",
+   "source": "NPR; court records",
+   "say": "In January 2024, a jury ordered him to pay 83.3 million dollars. 65 million of that was punishment."
+  },
+  {
+   "type": "headline",
+   "kicker": "The big question",
+   "headline": "Official duty or personal fight?",
+   "dek": "When a president answers an accusation",
+   "icon": "account_balance",
+   "say": "So when a president answers a personal accusation, is he doing his job?"
+  },
+  {
+   "type": "quote",
+   "text": "That error threatens all Presidents and the Presidency, and warrants review.",
+   "speaker": "US Justice Department",
+   "role": "On the appeals court ruling against it",
+   "source": "Petition to the Supreme Court, via Roll Call",
+   "say": "The Justice Department says yes, and that the lower court's error threatens all presidents."
+  },
+  {
+   "type": "document",
+   "kicker": "The appeals court",
+   "headline": "Too late, judges said",
+   "doc_title": "United States v. Carroll",
+   "doc_source": "Roll Call; Reuters",
+   "lines": [
+    "Carroll's side: not part of his job",
+    "Appeals court: government came back after trial",
+    "Request to replace Trump: rejected"
+   ],
+   "highlight": [
+    1
+   ],
+   "say": "Carroll's lawyers say no. And an appeals court said no, too, partly because the government came back after the trial."
+  },
+  {
+   "type": "timeline",
+   "title": "The department keeps flipping",
+   "events": [
+    {
+     "date": "2020",
+     "text": "Trump Justice Dept.: yes, official duty",
+     "cue": "Yes under Trump"
+    },
+    {
+     "date": "2021–23",
+     "text": "Biden Justice Dept.: yes, then no",
+     "cue": "then no"
+    },
+    {
+     "date": "2025",
+     "text": "Trump Justice Dept.: yes again",
+     "cue": "again"
+    }
+   ],
+   "say": "The department keeps flipping. Yes under Trump. Yes, then no, under Biden. Now, yes again."
+  },
+  {
+   "type": "collage",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/suprema_corte_2.jpg",
+   "tint": "blue",
+   "people": [
+    {
+     "file": "bank:trump_serio_1"
+    }
+   ],
+   "kicker": "What he didn't get",
+   "headline": "Immunity appeal not taken up",
+   "dek": "Trump's own petition",
+   "credit": "Illustration · file photos",
+   "say": "But Trump didn't get everything. The justices did not take up his own appeal, on presidential immunity."
+  },
+  {
+   "type": "stat",
+   "value": 5,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "Separate verdict, 2023: he lost and paid",
+   "sub": "Jury: liable for sexual abuse and defamation",
+   "icon": "payments",
+   "source": "Reuters; KFOX",
+   "say": "And he already paid a separate five-million-dollar verdict, where a jury found him liable for sexual abuse and defamation."
+  },
+  {
+   "type": "headline",
+   "kicker": "What happens next",
+   "headline": "Ruling likely by end of June",
+   "dek": "The $83 million stays on hold",
+   "icon": "event",
+   "say": "A decision is likely by the end of June. Until then, the 83 million is on hold."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/casa_branca_1.jpg",
+   "focus_point": [
+    0.5,
+    0.45
+   ],
+   "layout": "full",
+   "caption": "Our take (file photo)",
+   "request": "photo bank",
+   "say": "Our take? The presidency comes with a house, a plane, and now, maybe, an 83-million-dollar eraser."
+  },
+  {
+   "type": "headline",
+   "kicker": "Your turn",
+   "headline": "Who should pay?",
+   "dek": "Pick a side in the comments",
+   "icon": "how_to_vote",
+   "say": "Should the government step in for Trump, or should he pay? Pick a side below. Follow for updates."
+  }
+ ]
+}
