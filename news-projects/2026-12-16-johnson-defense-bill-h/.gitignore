@@ -1,0 +1,8 @@
+media/
+out/
+clone_voice/
+clone_voice_bak/
+*.mp3
+*.wav
+*.mp4
+*.log
