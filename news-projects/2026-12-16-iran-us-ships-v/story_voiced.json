@@ -1,0 +1,272 @@
+{
+ "meta": {
+  "channel": "Capitol Globe News",
+  "brand": "#C8102E",
+  "template": "breaking",
+  "urgent_label": "BREAKING NEWS",
+  "category": "World",
+  "title": "Iran threatens to strike US ships first",
+  "lower": "Iran threatens to strike US ships first",
+  "published_at": "2026-12-16T04:29-05:00",
+  "date": "Dec 16, 2026",
+  "time": "6:40 AM ET",
+  "short": true,
+  "target_seconds": 95,
+  "hook_type": "stakes",
+  "ticker": [
+   "Iranian general: preemptive operation on US ships possible",
+   "House again fails to advance defense bill",
+   "Border Patrol agent charged with murder in Alex Pretti shooting",
+   "AP: US judges have repeatedly rebuked ICE over false claims",
+   "Trump agrees to January 19 deposition in BBC lawsuit"
+  ],
+  "ticker_label": "Top stories",
+  "thumb": {
+   "text": "STRIKE|US SHIPS FIRST?",
+   "highlight": "STRIKE",
+   "tag": "BREAKING",
+   "photo": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/people/rezaei_mesa_1.jpg",
+   "focus_point": [
+    0.5,
+    0.3
+   ]
+  },
+  "caption_keywords": [
+   "Iran",
+   "blockade",
+   "Hormuz",
+   "Trump",
+   "first"
+  ],
+  "mood": "urgent"
+ },
+ "scenes": [
+  {
+   "type": "video",
+   "file": "media/clip_01.mp4",
+   "clip_start": 0,
+   "kicker": "Breaking news",
+   "headline": "Iran: we may strike US ships first",
+   "dek": "General's warning this morning",
+   "caption": "US forces disable a tanker, July 15, 2026 (file video)",
+   "credit": "File video, July 15, 2026 · U.S. Central Command",
+   "request": "US forces disable a tanker running the Iran blockade, July 15 2026 (DVIDS 1014825), horizontal, 18 s",
+   "say": "This morning, an Iranian general warned that Iran could strike American ships first, in the near future."
+  },
+  {
+   "type": "map",
+   "title": "The flashpoint",
+   "highlight": [
+    {
+     "name": "Iran",
+     "flag": "iran",
+     "label": false
+    },
+    {
+     "name": "Oman",
+     "color": "blue"
+    }
+   ],
+   "focus": [
+    48,
+    20,
+    64,
+    32
+   ],
+   "markers": [
+    {
+     "name": "Strait of Hormuz",
+     "cue": "blockade"
+    }
+   ],
+   "say": "The flashpoint: the US naval blockade choking off Iran's oil. And Tehran says the order to break it is already out."
+  },
+  {
+   "type": "quote",
+   "text": "If the enemy wants to continue the naval blockade, we will certainly organize offensive operations.",
+   "speaker": "Gen. Ahmad Reza Pourdastan",
+   "role": "Iranian Army strategic studies chief, Dec. 16",
+   "source": "Fars, via Newsquawk (translated)",
+   "say": "His words: If the enemy wants to continue the naval blockade, we will certainly organize offensive operations."
+  },
+  {
+   "type": "headline",
+   "kicker": "Iran's first step",
+   "headline": "No ship without permission",
+   "dek": "Strait of Hormuz",
+   "icon": "directions_boat",
+   "say": "Step one, he says: no vessel will be allowed through the Strait of Hormuz without permission."
+  },
+  {
+   "type": "photo",
+   "file": "media/img_03.jpg",
+   "focus_point": [
+    0.55,
+    0.4
+   ],
+   "caption": "Mohsen Rezaei (file photo)",
+   "request": "photo bank",
+   "say": "And he's not alone. On Monday, Iran's security council chief, Mohsen Rezaei, went on state TV.",
+   "layout": "framed",
+   "kicker": "Monday, December 14",
+   "headline": "Mohsen Rezaei",
+   "dek": "Iran's security council secretary",
+   "credit": "Wikimedia Commons, CC0"
+  },
+  {
+   "type": "quote",
+   "text": "So the first order to break the blockade has been given to the armed forces.",
+   "speaker": "Mohsen Rezaei",
+   "role": "Iranian state TV, Dec. 14",
+   "source": "Euronews (translated)",
+   "say": "He said the first order to break the blockade has been given to the armed forces."
+  },
+  {
+   "type": "collage",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/bandeira_ira_1.jpg",
+   "tint": "red",
+   "people": [
+    {
+     "file": "bank:rezaei_mesa_1",
+     "h": 0.58,
+     "z": 2
+    },
+    {
+     "file": "bank:trump_serio_2",
+     "h": 0.86,
+     "z": 1
+    }
+   ],
+   "kicker": "The threat to Trump",
+   "headline": "Attack, and Iran will ruin you",
+   "dek": "Rezaei's warning to Trump (paraphrase)",
+   "credit": "Illustration · file photos",
+   "say": "He threatened US warships that come too close, and warned Trump that if he attacks, Iran will ruin him."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/porta_avioes_1.jpg",
+   "focus_point": [
+    0.55,
+    0.5
+   ],
+   "caption": "US aircraft carrier (file photo)",
+   "request": "photo bank",
+   "say": "Here's what Iran would be taking on: two American aircraft carriers and at least ten destroyers in the Arabian Sea.",
+   "layout": "framed",
+   "kicker": "Arabian Sea, Dec. 14",
+   "headline": "2 carriers, 10+ destroyers",
+   "dek": "Source: USNI fleet tracker",
+   "credit": "US Navy"
+  },
+  {
+   "type": "video",
+   "file": "media/clip_02.mp4",
+   "clip_start": 16.5,
+   "kicker": "The blockade",
+   "headline": "170 commercial ships redirected",
+   "dek": "Since July 14, US Central Command says",
+   "caption": "US forces confront an Iranian-flagged cargo ship, April 19, 2026 (file video)",
+   "credit": "File video, April 19, 2026 · U.S. Central Command",
+   "request": "received",
+   "say": "Central Command says it has redirected one hundred seventy commercial ships since July."
+  },
+  {
+   "type": "bars",
+   "title": "Iran's seaborne oil exports (million barrels/day)",
+   "items": [
+    {
+     "label": "Before the war",
+     "value": 1.8
+    },
+    {
+     "label": "Now",
+     "value": 0,
+     "highlight": true
+    }
+   ],
+   "suffix": "M",
+   "decimals": 1,
+   "source": "IMF, Dec. 10",
+   "say": "And the IMF says Iran's oil exports by sea are at zero. Tehran calls the blockade an act of war."
+  },
+  {
+   "type": "map",
+   "title": "Tanker hit off Oman",
+   "highlight": [
+    {
+     "name": "Iran",
+     "flag": "iran"
+    },
+    {
+     "name": "Oman",
+     "color": "blue"
+    }
+   ],
+   "focus": [
+    53,
+    23,
+    60,
+    29
+   ],
+   "markers": [
+    {
+     "name": "Strait of Hormuz",
+     "label": "Area of Monday's tanker hit",
+     "cue": "tanker"
+    }
+   ],
+   "say": "Meanwhile, a tanker is burning. On Monday, an unidentified projectile hit it off Oman. The crew had to abandon ship."
+  },
+  {
+   "type": "versus",
+   "title": "Are there mines?",
+   "left": {
+    "title": "Iran",
+    "color": "green",
+    "points": [
+     "Other tankers hit naval mines"
+    ]
+   },
+   "right": {
+    "title": "US military",
+    "color": "blue",
+    "points": [
+     "No ship hit a mine in recognized lanes"
+    ]
+   },
+   "say": "Iran says other tankers hit naval mines. The US military denies it, saying no ships hit mines in the recognized lanes."
+  },
+  {
+   "type": "photo",
+   "file": "media/img_04.jpg",
+   "focus_point": [
+    0.5,
+    0.45
+   ],
+   "caption": "Donald Trump (file photo)",
+   "request": "photo bank",
+   "say": "Trump said Monday: We hit them very hard. So far, we've seen no US response to today's threat.",
+   "layout": "framed",
+   "kicker": "Monday, December 14",
+   "headline": "\"We hit them very hard\"",
+   "dek": "No US response yet to today's threat"
+  },
+  {
+   "type": "headline",
+   "kicker": "Our take",
+   "headline": "Some surprise attack",
+   "dek": "Announced to reporters first",
+   "icon": "campaign",
+   "say": "Our take? When you announce your sneak attack to reporters, it's not much of a sneak attack."
+  },
+  {
+   "type": "headline",
+   "kicker": "Your turn",
+   "headline": "Hit first, or hold the line?",
+   "dek": "Pick a side in the comments",
+   "icon": "how_to_vote",
+   "say": "Should Trump strike first, or hold the blockade and wait? Pick a side below. Follow for updates."
+  }
+ ]
+}
