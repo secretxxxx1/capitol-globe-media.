@@ -1,0 +1,258 @@
+{
+ "meta": {
+  "channel": "Capitol Globe News",
+  "brand": "#C8102E",
+  "template": "politics",
+  "category": "Crime",
+  "title": "Newsom asks for temporary judges",
+  "lower": "Newsom asks court for temporary judges to empty death row",
+  "published_at": "2026-12-17T17:10-05:00",
+  "date": "Dec 17, 2026",
+  "time": "6:45 PM ET",
+  "short": true,
+  "target_seconds": 95,
+  "hook_type": "stakes",
+  "ticker": [
+   "Newsom asks California Supreme Court for temporary justices in death row case",
+   "Court split 3-2 on commuting 382 death sentences; four votes needed",
+   "Congress overrides Trump's veto of Epstein files bill",
+   "Maduro returns to Manhattan court to argue immunity",
+   "Judge blocks rule speeding up deportation appeals"
+  ],
+  "ticker_label": "Top stories",
+  "thumb": {
+   "text": "EMPTY|DEATH ROW?",
+   "highlight": "EMPTY",
+   "tag": "CRIME",
+   "photo": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/faixa_policial_ia_1.jpg",
+   "focus_point": [
+    0.55,
+    0.6
+   ]
+  },
+  "caption_keywords": [
+   "Newsom",
+   "death",
+   "row",
+   "killers",
+   "Klaas",
+   "officers"
+  ],
+  "mood": "tense"
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "California · Today",
+   "headline": "Newsom wants temporary judges",
+   "dek": "To empty death row before he leaves",
+   "icon": "gavel",
+   "say": "One vote short of emptying death row, Gavin Newsom asked California's top court today to bring in temporary judges."
+  },
+  {
+   "type": "us_map",
+   "title": "548 people on California's death row",
+   "highlight": [
+    {
+     "name": "California",
+     "color": "red",
+     "label": false
+    }
+   ],
+   "focus": [
+    "California",
+    "Nevada"
+   ],
+   "markers": [
+    {
+     "name": "San Quentin",
+     "lat": 37.94,
+     "lon": -122.49,
+     "label": "San Quentin"
+    },
+    {
+     "name": "Sacramento"
+    }
+   ],
+   "source": "Governor's Office, Nov. 5, 2026",
+   "say": "He wants all 548 people on death row to get life in prison, with no chance of parole."
+  },
+  {
+   "type": "timeline",
+   "title": "The Polly Klaas case",
+   "events": [
+    {
+     "date": "1993",
+     "text": "Davis kidnaps and murders Polly Klaas, 12",
+     "cue": "1993"
+    },
+    {
+     "date": "1996",
+     "text": "A jury votes for death",
+     "cue": "kidnapped"
+    },
+    {
+     "date": "2026",
+     "text": "His sentence could become life",
+     "cue": "murdered"
+    }
+   ],
+   "say": "One of them is Richard Allen Davis. In 1993, he walked into a home during a sleepover, kidnapped 12-year-old Polly Klaas, and murdered her."
+  },
+  {
+   "type": "quote",
+   "text": "A shiv in my back.",
+   "speaker": "Marc Klaas",
+   "role": "Polly's father, on how the news felt",
+   "source": "CNN, Nov. 7, 2026",
+   "say": "Her father, Marc Klaas, says Newsom's announcement felt like, quote, a shiv in my back."
+  },
+  {
+   "type": "votes",
+   "chamber": "California Supreme Court",
+   "title": "Newsom's plan for 382 inmates",
+   "yes": 3,
+   "no": 2,
+   "total": 7,
+   "threshold": 4,
+   "result": "ONE SHORT",
+   "labels": [
+    "Yes",
+    "No"
+   ],
+   "sub": "Four votes needed · one seat empty, one recusal",
+   "say": "Here's the snag. For 382 inmates with more than one felony conviction, he needs four votes on the state Supreme Court. On Monday, he had three."
+  },
+  {
+   "type": "document",
+   "doc_title": "LETTER BRIEF TO THE COURT",
+   "doc_source": "For Gov. Newsom, Dec. 17, 2026 (excerpts)",
+   "lines": [
+    "“A full complement of seven",
+    "judges should decide.”",
+    "“... the Court should not deny the",
+    "Governor's request by a split",
+    "3-2 vote.”"
+   ],
+   "highlight": [
+    0,
+    1
+   ],
+   "kicker": "Filed today",
+   "headline": "“Seven judges should decide”",
+   "say": "So today's filing says: don't reject this on a three to two split. Appoint one or two temporary justices, or wait for his nominee."
+  },
+  {
+   "type": "headline",
+   "kicker": "Gov. Gavin Newsom · Wednesday",
+   "headline": "“I'm confident we'll get the four votes that we need”",
+   "dek": "The court takes filings until noon Friday",
+   "icon": "how_to_vote",
+   "color": "red",
+   "say": "His words on Wednesday: I'm confident we'll get the four votes that we need."
+  },
+  {
+   "type": "stat",
+   "value": 166,
+   "from": 0,
+   "label": "Inmates he can spare without that vote",
+   "sub": "Single-felony cases, planned for early January",
+   "icon": "gavel",
+   "color": "red",
+   "source": "Newsom filing; AP; New York Times",
+   "say": "And the other 166? He says he'll commute those himself, right before he leaves office January 4th."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/viatura_policial_ia_1.jpg",
+   "focus_point": [
+    0.55,
+    0.45
+   ],
+   "layout": "framed",
+   "kicker": "Police1 count",
+   "headline": "34 inmates tied to 37 officers' deaths",
+   "caption": "Police car (illustration)",
+   "credit": "Illustration",
+   "request": "bank",
+   "say": "A count by Police1 ties at least 34 death row inmates to the killings of 37 officers."
+  },
+  {
+   "type": "headline",
+   "kicker": "Orange County DA Todd Spitzer",
+   "headline": "“Mercy for the wolves”",
+   "dek": "He is fighting the plan in court",
+   "icon": "gavel",
+   "color": "red",
+   "say": "Orange County's district attorney, Todd Spitzer, calls the plan mercy for the wolves."
+  },
+  {
+   "type": "quote",
+   "text": "These offenders will die in prison but not by our hand.",
+   "speaker": "Gov. Gavin Newsom",
+   "role": "Open letter to Californians, Nov. 5, 2026",
+   "source": "CalMatters",
+   "say": "Newsom's answer: these offenders will die in prison, but not by our hand."
+  },
+  {
+   "type": "quote",
+   "text": "Killing a person in our name does not undo what was done to Polly.",
+   "speaker": "Jess Nichol",
+   "role": "Polly's stepsister, supports the commutations",
+   "source": "NBC Bay Area, Nov. 9, 2026",
+   "say": "And here's the twist. Polly's stepsister, Jess Nichol, is on the governor's side."
+  },
+  {
+   "type": "bars",
+   "title": "2016: end the death penalty?",
+   "items": [
+    {
+     "label": "No, keep it",
+     "value": 53,
+     "highlight": true
+    },
+    {
+     "label": "Yes, end it",
+     "value": 47
+    }
+   ],
+   "suffix": "%",
+   "source": "California Prop. 62 (rounded)",
+   "say": "But California's voters had their say. In 2016 they kept the death penalty, 53 to 47. They'd kept it in 2012, too."
+  },
+  {
+   "type": "photo",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/faixa_policial_ia_1.jpg",
+   "focus_point": [
+    0.55,
+    0.6
+   ],
+   "layout": "framed",
+   "kicker": "Our take",
+   "headline": "One vote short? Add judges.",
+   "caption": "Police line (illustration)",
+   "credit": "Illustration",
+   "request": "bank",
+   "say": "Our take? Most people who come up one vote short go home. The governor asked for more judges."
+  },
+  {
+   "type": "versus",
+   "title": "Should one governor be able to empty death row?",
+   "left": {
+    "title": "YES",
+    "color": "blue",
+    "points": [
+     "Clemency is the governor's power"
+    ]
+   },
+   "right": {
+    "title": "NO",
+    "color": "red",
+    "points": [
+     "Juries and voters decided"
+    ]
+   },
+   "say": "Should one governor be able to empty death row? Yes or no? Tell us below. Follow for updates."
+  }
+ ]
+}
