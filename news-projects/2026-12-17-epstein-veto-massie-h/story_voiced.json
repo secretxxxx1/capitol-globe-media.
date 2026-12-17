@@ -1,0 +1,980 @@
+{
+ "meta": {
+  "channel": "Capitol Globe News",
+  "brand": "#C8102E",
+  "template": "chronicle",
+  "category": "Congress",
+  "file_no": 6,
+  "file_title": "The Epstein Veto",
+  "title": "Congress overrides Trump's Epstein veto",
+  "published_at": "2026-12-17T10:38-05:00",
+  "evergreen": true,
+  "date": "Dec 17, 2026",
+  "hook_type": "contrast",
+  "ticker": [
+   "House overrides Trump's Epstein files veto, 415-5"
+  ],
+  "thumb": {
+   "text": "VETO|BACKFIRED",
+   "highlight": "BACKFIRED",
+   "tag": "CONGRESS",
+   "photo": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/people/trump_serio_1.jpg",
+   "focus_point": [
+    0.5,
+    0.3
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "Minutes before midnight on Wednesday, the president of the United States vetoed the Epstein files bill.",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/casa_branca_2.jpg",
+   "caption": "Minutes *before midnight* (file photo)",
+   "focus_point": [
+    0.5,
+    0.4
+   ],
+   "request": "photo bank",
+   "fit": "cover"
+  },
+  {
+   "type": "quote",
+   "say": "He called it, quote, patently unconstitutional.",
+   "text": "Patently UNCONSTITUTIONAL.",
+   "speaker": "President Donald Trump",
+   "role": "Veto message",
+   "source": "Dec. 16, 2026"
+  },
+  {
+   "type": "headline",
+   "say": "Less than twelve hours later, the House of Representatives voted on that veto.",
+   "headline": "Less than *12 hours* later.",
+   "kicker": "Thursday · Dec. 17, 2026"
+  },
+  {
+   "type": "headline",
+   "say": "Four hundred fifteen to five.",
+   "headline": "*415* to 5.",
+   "dek": "House vote to override the veto · Dec. 17, 2026"
+  },
+  {
+   "type": "headline",
+   "say": "To protect that veto, he needed about a hundred and forty votes. He got five.",
+   "headline": "He needed about 140.",
+   "upper": false,
+   "line2": "He got five."
+  },
+  {
+   "type": "video",
+   "say": "And the man who wrote the bill is a Republican. His name is Thomas Massie.",
+   "file": "media/clip_01.mp4",
+   "request": "Massie speaking on the House floor during the override debate, Thu Dec 17, ~9-10 AM ET",
+   "caption": "The bill's author *is a Republican*",
+   "name": "Rep. Thomas Massie",
+   "role": "Republican · Kentucky",
+   "clip_start": 0.5,
+   "source": "U.S. House of Representatives"
+  },
+  {
+   "type": "photo",
+   "say": "In May, Trump helped end his career in Congress, in the most expensive House primary in history.",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/people/trump_discursando_1.jpg",
+   "caption": "Trump went after *his own party's* congressman (file photo)",
+   "focus_point": [
+    0.5,
+    0.0
+   ],
+   "request": "photo bank",
+   "fit": "cover"
+  },
+  {
+   "type": "headline",
+   "say": "But this week, that fight started coming back.",
+   "headline": "But this week,",
+   "upper": false,
+   "line2": "that fight started coming back."
+  },
+  {
+   "type": "photo",
+   "say": "A rebuke from almost every Republican in the House.",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/plenario_camara_1.jpg",
+   "caption": "A rebuke from *his own side* (illustration)",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "request": "photo bank",
+   "fit": "cover"
+  },
+  {
+   "type": "headline",
+   "say": "Then, the Senate. Ninety-eight to one.",
+   "headline": "*98* to 1.",
+   "kicker": "The Senate · Thursday afternoon",
+   "dek": "Veto overridden"
+  },
+  {
+   "type": "headline",
+   "say": "And a new law that could put the Justice Department in front of a judge.",
+   "headline": "The Justice Department,",
+   "upper": false,
+   "line2": "in front of a judge."
+  },
+  {
+   "type": "photo",
+   "say": "Tonight: the promise, the veto, and why the president may have beaten the one Republican he can no longer threaten.",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/people/trump_bravo_2.jpg",
+   "caption": "The one Republican he *can no longer threaten* (file photo)",
+   "focus_point": [
+    0.5,
+    0.3
+   ],
+   "request": "photo bank",
+   "fit": "cover"
+  },
+  {
+   "type": "chapter",
+   "say": "It starts with a post.",
+   "number": 1,
+   "title": "The Promise",
+   "dek": "November 16, 2025"
+  },
+  {
+   "type": "photo",
+   "say": "It's a Sunday night in November, 2025. The House is two days from voting on the first Epstein files bill.",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/capitolio_3.jpg",
+   "caption": "Two days *before the first vote* (file photo)",
+   "focus_point": [
+    0.5,
+    0.4
+   ],
+   "request": "photo bank",
+   "fit": "cover"
+  },
+  {
+   "type": "headline",
+   "say": "For months, Trump had called the whole thing a Democrat hoax. That night, he still called it a hoax. But he changed his advice on the vote.",
+   "headline": "“A Democrat *hoax*.”",
+   "kicker": "Trump, for months",
+   "dek": "via Al Jazeera / PolitiFact · 2025"
+  },
+  {
+   "type": "quote",
+   "say": "House Republicans should vote to release the Epstein files, because we have nothing to hide.",
+   "text": "House Republicans should vote to release the Epstein files, because we have nothing to hide.",
+   "speaker": "Donald Trump",
+   "role": "Truth Social",
+   "source": "Nov. 16, 2025"
+  },
+  {
+   "type": "headline",
+   "say": "Remember that sentence.",
+   "headline": "“We have nothing to *hide*.”"
+  },
+  {
+   "type": "headline",
+   "say": "Two days later, the House passed the bill, four hundred twenty-seven to one.",
+   "headline": "*427* to 1.",
+   "kicker": "November 18, 2025",
+   "dek": "House vote on the first Epstein files bill"
+  },
+  {
+   "type": "photo",
+   "say": "On November nineteenth, Trump signed it.",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/salao_oval_1.jpg",
+   "caption": "November 19, 2025: *signed* (file photo)",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "request": "photo bank",
+   "fit": "cover"
+  },
+  {
+   "type": "document",
+   "say": "The law gave the Justice Department thirty days. And it said no record could be held back because of embarrassment, reputational harm, or political sensitivity.",
+   "kicker": "The law",
+   "headline": "30 days",
+   "dek": "No exception for embarrassment",
+   "doc_title": "Epstein Files Transparency Act",
+   "doc_source": "Public Law 119-38 · signed Nov. 19, 2025",
+   "lines": [
+    "“Not later than 30 days after the date",
+    "of enactment of this Act, the Attorney General shall …”",
+    "“No record shall be withheld, delayed, or redacted",
+    "on the basis of embarrassment, reputational harm,",
+    "or political sensitivity …”"
+   ],
+   "highlight": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "type": "headline",
+   "say": "The deadline was December nineteenth. Only part of the files came out.",
+   "headline": "Deadline: *missed*.",
+   "kicker": "December 19, 2025",
+   "dek": "Only part of the files was released"
+  },
+  {
+   "type": "photo",
+   "say": "By the end of January, the Justice Department said it had published about three and a half million pages, and that its job was done.",
+   "file": "media/img_02.jpg",
+   "request": "Department of Justice building (Robert F. Kennedy building), Washington, landscape",
+   "caption": "3.5 million pages. *Job done?* (file photo)",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "fit": "cover",
+   "source": "Photo: APK · CC BY 4.0 · Wikimedia Commons"
+  },
+  {
+   "type": "headline",
+   "say": "House Democrats say about two and a half million pages are still being withheld. The department denies breaking the law.",
+   "headline": "2.5 million pages,",
+   "dek": "The Justice Department says it complied · House Oversight Democrats, Dec. 15, 2026",
+   "upper": false,
+   "line2": "still withheld, Democrats say."
+  },
+  {
+   "type": "headline",
+   "say": "And that law had one big hole. It set no penalty for breaking it.",
+   "headline": "No *penalty*.",
+   "kicker": "The hole in the law"
+  },
+  {
+   "type": "chapter",
+   "say": "Enter Thomas Massie.",
+   "number": 2,
+   "title": "The Rebel",
+   "dek": "Rep. Thomas Massie, Republican, Kentucky"
+  },
+  {
+   "type": "photo",
+   "say": "Republican. Farmer. In Congress since twenty twelve.",
+   "file": "media/img_01.jpg",
+   "request": "Official portrait of Rep. Thomas Massie (vertical is fine)",
+   "layout": "framed",
+   "kicker": "Republican · Kentucky",
+   "headline": "Thomas Massie",
+   "dek": "Farmer. In Congress since 2012.",
+   "focus_point": [
+    0.5,
+    0.0
+   ],
+   "credit": "U.S. Congress",
+   "caption": "(file photo)"
+  },
+  {
+   "type": "us_map",
+   "say": "He represents the north of Kentucky, along the Ohio River. And he wrote the first Epstein files law with a Democrat, Ro Khanna of California.",
+   "title": "One Republican, one Democrat",
+   "highlight": [
+    {
+     "name": "KY",
+     "color": "gop",
+     "label": "MASSIE",
+     "cue": "Kentucky"
+    },
+    {
+     "name": "CA",
+     "color": "dem",
+     "label": "KHANNA",
+     "cue": "Khanna"
+    }
+   ],
+   "source": "massie.house.gov"
+  },
+  {
+   "type": "headline",
+   "say": "Trump had wanted him gone since March of twenty twenty-five, when Massie opposed a short-term spending bill.",
+   "headline": "Trump wanted him *gone*.",
+   "kicker": "March 2025"
+  },
+  {
+   "type": "photo",
+   "say": "He should be primaried, and I will lead the charge against him.",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/people/trump_discursando_2.jpg",
+   "layout": "framed",
+   "focus_point": [
+    0.5,
+    0.3
+   ],
+   "kicker": "Truth Social · March 2025",
+   "headline": "“He should be primaried”",
+   "dek": "“… and I will lead the charge against him.”",
+   "caption": "(file photo)",
+   "request": "photo bank"
+  },
+  {
+   "type": "headline",
+   "say": "He kept that promise. He backed a former Navy SEAL named Ed Gallrein.",
+   "headline": "Ed *Gallrein*.",
+   "kicker": "Trump's pick",
+   "dek": "Former Navy SEAL · endorsed October 17, 2025"
+  },
+  {
+   "type": "photo",
+   "say": "And he called Massie the worst congressman in the history of our country.",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/people/trump_bravo_1.jpg",
+   "layout": "framed",
+   "focus_point": [
+    0.5,
+    0.3
+   ],
+   "kicker": "Truth Social video · May 18, 2026",
+   "headline": "“The worst congressman in the history of our country”",
+   "dek": "Donald Trump, via the Cincinnati Enquirer",
+   "caption": "(file photo)",
+   "request": "photo bank"
+  },
+  {
+   "type": "stat",
+   "say": "More than thirty-two million dollars went into ads. No House primary had ever cost more.",
+   "value": 32,
+   "prefix": "$",
+   "suffix": " million+",
+   "label": "Ad spending in one House primary",
+   "sub": "The most expensive in history",
+   "source": "AdImpact, via Axios"
+  },
+  {
+   "type": "headline",
+   "say": "On May nineteenth, Massie lost, by ten points.",
+   "headline": "Lost by *10 points*.",
+   "kicker": "May 19, 2026",
+   "dek": "Kentucky's 4th District Republican primary"
+  },
+  {
+   "type": "photo",
+   "say": "Most politicians go quiet after a night like that. Massie had seven months left in Congress, and no primary left to lose.",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/capitolio_1.jpg",
+   "caption": "Seven months left. *Nothing to lose* (file photo)",
+   "focus_point": [
+    0.5,
+    0.45
+   ],
+   "request": "photo bank",
+   "fit": "cover"
+  },
+  {
+   "type": "chapter",
+   "say": "So he went back to work.",
+   "number": 3,
+   "title": "The Bill",
+   "dek": "Six dates, five months"
+  },
+  {
+   "type": "headline",
+   "say": "July fifteenth. Massie and Khanna introduce a second Epstein files bill. This one has teeth.",
+   "headline": "A second *bill*.",
+   "kicker": "July 15, 2026",
+   "dek": "Epstein Files Transparency Act II"
+  },
+  {
+   "type": "bullets",
+   "say": "Victims could sue the Justice Department for their own records. State attorneys general could sue, too. And members of Congress could demand unredacted files, and get them within seven days.",
+   "title": "Who gets a key",
+   "items": [
+    {
+     "text": "Victims can sue for their own records",
+     "cue": "Victims"
+    },
+    {
+     "text": "State attorneys general can sue",
+     "cue": "State"
+    },
+    {
+     "text": "Congress gets unredacted files in 7 days",
+     "cue": "members"
+    }
+   ]
+  },
+  {
+   "type": "headline",
+   "say": "And officials who hide or destroy records could face federal criminal penalties.",
+   "headline": "Hide a file,",
+   "dek": "Existing federal penalties · bill text",
+   "upper": false,
+   "line2": "face a criminal charge."
+  },
+  {
+   "type": "photo",
+   "say": "November eleventh. A petition to force a vote reaches two hundred eighteen signatures. Speaker Mike Johnson, who calls the bill dangerous, can't bury it.",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/people/johnson_discursando_1.jpg",
+   "caption": "Speaker Johnson calls it *“dangerous”* (file photo)",
+   "focus_point": [
+    0.55,
+    0.3
+   ],
+   "request": "photo bank",
+   "fit": "cover"
+  },
+  {
+   "type": "headline",
+   "say": "December first. The House passes it, four hundred nineteen to four.",
+   "headline": "*419* to 4.",
+   "kicker": "December 1, 2026"
+  },
+  {
+   "type": "headline",
+   "say": "December second. The Senate passes it without a single objection.",
+   "headline": "*No* objections.",
+   "kicker": "December 2, 2026",
+   "dek": "Passed by unanimous consent in the Senate"
+  },
+  {
+   "type": "photo",
+   "say": "December fifteenth. Attorney General Todd Blanche and the White House counsel write to Congress.",
+   "file": "media/img_03.jpg",
+   "request": "Official portrait of Todd Blanche (Justice Department)",
+   "layout": "framed",
+   "kicker": "December 15, 2026",
+   "headline": "The warning letter",
+   "dek": "Todd Blanche, attorney general",
+   "focus_point": [
+    0.5,
+    0.25
+   ],
+   "credit": "Ryan M. Biller, U.S. Department of Justice",
+   "caption": "(file photo)"
+  },
+  {
+   "type": "quote",
+   "say": "The bill, they say, is, simply put, bad policy.",
+   "text": "[It] is, simply put, bad policy.",
+   "speaker": "Todd Blanche and William Scharf",
+   "role": "Letter to Congress",
+   "source": "Dec. 15, 2026, via Florida's Voice"
+  },
+  {
+   "type": "photo",
+   "say": "December sixteenth. Less than twenty minutes before the deadline, the veto.",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/people/trump_serio_1.jpg",
+   "caption": "Less than 20 minutes *before the deadline* (file photo)",
+   "focus_point": [
+    0.5,
+    0.3
+   ],
+   "request": "photo bank",
+   "fit": "cover"
+  },
+  {
+   "type": "photo",
+   "say": "And December seventeenth, the House answers.",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/plenario_camara_2.jpg",
+   "layout": "framed",
+   "focus_point": [
+    0.4,
+    0.4
+   ],
+   "kicker": "December 17, 2026",
+   "headline": "The House answers",
+   "dek": "415 to 5",
+   "caption": "(illustration)",
+   "request": "photo bank"
+  },
+  {
+   "type": "us_map",
+   "say": "All five votes to save the veto came from Republicans: in California, Florida, Louisiana, North Carolina, and Tennessee.",
+   "title": "The five who stood by the veto",
+   "highlight": [
+    {
+     "name": "CA",
+     "color": "gop",
+     "label": "McCLINTOCK",
+     "cue": "California"
+    },
+    {
+     "name": "FL",
+     "color": "gop",
+     "label": "RUTHERFORD",
+     "cue": "Florida"
+    },
+    {
+     "name": "LA",
+     "color": "gop",
+     "label": "HIGGINS",
+     "cue": "Louisiana"
+    },
+    {
+     "name": "NC",
+     "color": "gop",
+     "label": "EDWARDS",
+     "cue": "North Carolina"
+    },
+    {
+     "name": "TN",
+     "color": "gop",
+     "label": "OGLES",
+     "cue": "Tennessee"
+    }
+   ],
+   "source": "Roll Call"
+  },
+  {
+   "type": "headline",
+   "say": "Quick thing before we go on. If you want the legal fallout of every big Washington story with the documents on screen, subscribe. It helps more than you think.",
+   "headline": "Subscribe.",
+   "kicker": "Capitol Globe News",
+   "dek": "The documents, on screen."
+  },
+  {
+   "type": "chapter",
+   "say": "Now, put two statements side by side.",
+   "number": 4,
+   "title": "The Retreat",
+   "dek": "What he said. What he did."
+  },
+  {
+   "type": "versus",
+   "say": "November, twenty twenty-five. Release the files, because we have nothing to hide. December, twenty twenty-six. The files are, quote, yesterday's news.",
+   "title": "Thirteen months apart",
+   "left": {
+    "title": "Nov. 2025",
+    "color": "blue",
+    "points": [
+     "“Vote to release the Epstein files”",
+     "“We have nothing to hide”"
+    ]
+   },
+   "right": {
+    "title": "Dec. 2026",
+    "color": "orange",
+    "points": [
+     "“Old, yesterday's news”",
+     "Vetoed"
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "say": "I cannot let the entire United States government spend another one or two years on Epstein.",
+   "text": "I cannot let the entire United States Government spend another one or two years on Epstein.",
+   "speaker": "Donald Trump",
+   "role": "Veto message",
+   "source": "Dec. 16, 2026"
+  },
+  {
+   "type": "photo",
+   "say": "In the same message, he says the Justice Department has already released every permissible document.",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/casa_branca_1.jpg",
+   "layout": "framed",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "Veto message · Dec. 16, 2026",
+   "headline": "“Every permissible Epstein document”",
+   "dek": "The president says it is all out",
+   "caption": "(file photo)",
+   "request": "photo bank"
+  },
+  {
+   "type": "headline",
+   "say": "But in June, a federal judge found the administration had likely violated the first law. The department denied it, and appealed. That appeal is still pending.",
+   "headline": "Judge: *likely violated* the law.",
+   "kicker": "U.S. District Court · June 25, 2026",
+   "dek": "Phang v. Blanche · appeal pending"
+  },
+  {
+   "type": "headline",
+   "say": "And in November, Republicans on the House Oversight Committee wrote that survivors still hadn't been allowed to see their own files.",
+   "headline": "Survivors: still *locked out*.",
+   "kicker": "House Oversight Republicans · Nov. 10, 2026",
+   "dek": "of their own files, the committee's report says"
+  },
+  {
+   "type": "headline",
+   "say": "Either everything that can come out is already out, and a lawsuit would find nothing. Or it isn't. Neither answer makes the veto look good.",
+   "headline": "Either it's all out. Or it isn't.",
+   "upper": false,
+   "line2": "Neither answer looks good."
+  },
+  {
+   "type": "photo",
+   "say": "And this morning, he made a vow. I will veto again and again, if it is resubmitted.",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/people/trump_serio_3.jpg",
+   "layout": "framed",
+   "focus_point": [
+    0.5,
+    0.3
+   ],
+   "kicker": "Truth Social · Dec. 17, 2026",
+   "headline": "“I will VETO again and again if it is resubmitted.”",
+   "dek": "Donald Trump",
+   "caption": "(file photo)",
+   "request": "photo bank"
+  },
+  {
+   "type": "headline",
+   "say": "There's one problem with that plan.",
+   "headline": "One *problem*."
+  },
+  {
+   "type": "chapter",
+   "say": "It's in Article One of the Constitution.",
+   "number": 5,
+   "title": "The Shield",
+   "dek": "Article I, Section 7"
+  },
+  {
+   "type": "document",
+   "say": "If two thirds of both chambers approve a vetoed bill, it becomes law. No signature. No second veto.",
+   "kicker": "The Constitution",
+   "headline": "Two thirds, twice",
+   "dek": "Article I, Section 7",
+   "doc_title": "Constitution of the United States",
+   "doc_source": "Article I, Section 7, Clause 2",
+   "lines": [
+    "“If after such Reconsideration two thirds of that",
+    "House shall agree to pass the Bill, it shall be sent …",
+    "to the other House … and if approved by two thirds",
+    "of that House, it shall become a Law.”"
+   ],
+   "highlight": [
+    2,
+    3
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "To be fair, Trump raises real arguments. He says the bill would expose private information about victims, even when they object.",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/sala_imprensa_casa_branca_ia_1.jpg",
+   "caption": "To be fair: *his case* (illustration)",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "request": "photo bank",
+   "fit": "cover"
+  },
+  {
+   "type": "headline",
+   "say": "That it doesn't protect witnesses. And that it lets state officials police federal ones.",
+   "headline": "States policing",
+   "dek": "One of Trump's objections · veto message, Dec. 16, 2026",
+   "upper": false,
+   "line2": "the federal government."
+  },
+  {
+   "type": "photo",
+   "say": "He also says he was never a subject of the investigation, and authorities have not accused him of any crime in the case.",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/people/trump_serio_2.jpg",
+   "layout": "framed",
+   "focus_point": [
+    0.5,
+    0.3
+   ],
+   "kicker": "Trump's answer",
+   "headline": "“Never even a subject”",
+   "dek": "Authorities have not accused him of a crime in the case",
+   "caption": "(file photo)",
+   "request": "photo bank"
+  },
+  {
+   "type": "photo",
+   "say": "And there is precedent on his side. In nineteen ninety-seven, the Supreme Court threw out a lawsuit by members of Congress. They had no standing to sue. And this bill lets members sue.",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/suprema_corte_2.jpg",
+   "caption": "Raines v. Byrd, 1997: *no standing* (file photo)",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "request": "photo bank",
+   "fit": "cover"
+  },
+  {
+   "type": "headline",
+   "say": "But there is one case that fits this story almost too well.",
+   "headline": "One case",
+   "upper": false,
+   "line2": "fits almost too well."
+  },
+  {
+   "type": "photo",
+   "say": "Nineteen seventy-four. Richard Nixon has resigned, and Congress passes a law to take control of his tapes and papers.",
+   "file": "media/img_04.jpg",
+   "request": "Richard Nixon, official White House photo, 1970s (National Archives)",
+   "layout": "framed",
+   "kicker": "1974",
+   "headline": "Nixon's tapes",
+   "dek": "Congress passes a law to take control of them",
+   "focus_point": [
+    0.5,
+    0.25
+   ],
+   "credit": "White House Photo Office, National Archives",
+   "caption": "(file photo)"
+  },
+  {
+   "type": "headline",
+   "say": "Nixon sues the very next day. He says it violates the separation of powers.",
+   "headline": "“Separation of *powers*.”",
+   "kicker": "Nixon's argument",
+   "dek": "Nixon v. Administrator of General Services"
+  },
+  {
+   "type": "photo",
+   "say": "Nineteen seventy-seven. The Supreme Court rules, seven to two. Congress wins.",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/suprema_corte_1.jpg",
+   "layout": "framed",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "June 28, 1977",
+   "headline": "7 to 2. Congress wins.",
+   "dek": "Nixon v. Administrator of General Services",
+   "caption": "(file photo)",
+   "request": "photo bank"
+  },
+  {
+   "type": "headline",
+   "say": "That case was about a former president's papers, not the files of a working Justice Department. But it shows that argument can lose.",
+   "headline": "Not the same case.",
+   "upper": false,
+   "line2": "But the argument can lose."
+  },
+  {
+   "type": "chapter",
+   "say": "Now look at who is lining up against him.",
+   "number": 6,
+   "title": "The Backfire",
+   "dek": "His own party"
+  },
+  {
+   "type": "quote",
+   "say": "Tom Cotton, Republican of Arkansas, chairs the Senate Intelligence Committee. He told the House to override the president's veto immediately.",
+   "text": "Override the president's veto immediately.",
+   "speaker": "Sen. Tom Cotton",
+   "role": "Republican, Arkansas",
+   "source": "via ABC News, Dec. 17, 2026"
+  },
+  {
+   "type": "quote",
+   "say": "Lisa Murkowski, Republican of Alaska. The survivors have waited far too long for justice. This cannot be dragged out any further.",
+   "text": "The survivors have waited far too long for justice—this cannot be dragged out any further.",
+   "speaker": "Sen. Lisa Murkowski",
+   "role": "Republican, Alaska",
+   "source": "Dec. 17, 2026"
+  },
+  {
+   "type": "quote",
+   "say": "Nancy Mace, Republican of South Carolina, said the veto was going to go down in a ball of flames.",
+   "text": "It's going to go down in a ball of flames.",
+   "speaker": "Rep. Nancy Mace",
+   "role": "Republican, South Carolina",
+   "source": "Dec. 16, 2026"
+  },
+  {
+   "type": "photo",
+   "say": "Speaker Johnson let his members make their own decision. Nearly all of them decided against the president.",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/people/johnson_serio_1.jpg",
+   "layout": "framed",
+   "focus_point": [
+    0.5,
+    0.3
+   ],
+   "kicker": "Speaker Mike Johnson",
+   "headline": "“Make their own decision”",
+   "dek": "Nearly every Republican who voted broke with Trump",
+   "request": "photo bank",
+   "caption": "(file photo)"
+  },
+  {
+   "type": "video",
+   "say": "The Democratic leader, Hakeem Jeffries, had one word for it. Checkmate.",
+   "file": "media/clip_02.mp4",
+   "request": "Jeffries on the House floor, Thu Dec 17: 'We get the last word. Checkmate.'",
+   "caption": "“We get the last word. *Checkmate.*”",
+   "name": "Rep. Hakeem Jeffries",
+   "role": "Democratic leader · Dec. 17, 2026",
+   "clip_start": 10.3,
+   "source": "Office of Rep. Hakeem Jeffries"
+  },
+  {
+   "type": "quote",
+   "say": "And Massie? He said the veto was the worst possible thing he could do for the Republican Party.",
+   "text": "It's the worst possible thing he could do for the Republican Party.",
+   "speaker": "Rep. Thomas Massie",
+   "role": "To reporters at the Capitol",
+   "source": "Dec. 16, 2026"
+  },
+  {
+   "type": "photo",
+   "say": "And this afternoon, the Senate voted. Ninety-eight to one.",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/plenario_senado_1.jpg",
+   "caption": "The Senate: *98 to 1* (illustration)",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "request": "photo bank",
+   "fit": "cover"
+  },
+  {
+   "type": "headline",
+   "say": "The only no came from Tommy Tuberville, Republican of Alabama.",
+   "headline": "One *no*.",
+   "kicker": "Sen. Tommy Tuberville",
+   "dek": "Republican, Alabama"
+  },
+  {
+   "type": "headline",
+   "say": "The Epstein files bill is now law. Without the president's signature.",
+   "headline": "It's the *law*.",
+   "kicker": "December 17, 2026",
+   "dek": "Without the president's signature"
+  },
+  {
+   "type": "headline",
+   "say": "It's the first time Congress has overridden Donald Trump since January first, twenty twenty-one.",
+   "headline": "First time since *2021*.",
+   "kicker": "Trump, overridden",
+   "dek": "The last one: a defense bill, January 1, 2021"
+  },
+  {
+   "type": "photo",
+   "say": "One more thing about the man who says Epstein is yesterday's news. In June of twenty twenty-four, on Fox and Friends, he was asked: would you declassify the Epstein files?",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/people/trump_sorrindo_2.jpg",
+   "caption": "The campaign trail, 2024: *one question* (file photo)",
+   "focus_point": [
+    0.5,
+    0.3
+   ],
+   "request": "photo bank",
+   "fit": "cover"
+  },
+  {
+   "type": "quote",
+   "say": "Yeah. Yeah, I would. Then he hedged. He said he didn't want to affect people's lives, quote, if it's phony stuff in there.",
+   "text": "Yeah, yeah, I would. … I guess I would. I think that less so because … you don't want to affect people's lives if it's phony stuff in there.",
+   "speaker": "Donald Trump",
+   "role": "Candidate for president",
+   "source": "Fox & Friends, June 2024"
+  },
+  {
+   "type": "chapter",
+   "say": "So, what comes next?",
+   "number": 7,
+   "title": "What Comes Next",
+   "dek": "Three dates to watch"
+  },
+  {
+   "type": "timeline",
+   "say": "Three dates to watch. Today. Christmas Eve. And January third.",
+   "title": "Three dates to watch",
+   "events": [
+    {
+     "date": "Thu., Dec. 17",
+     "text": "The new law is on the books",
+     "cue": "Today"
+    },
+    {
+     "date": "Thu., Dec. 24",
+     "text": "First 7-day clock could run out",
+     "cue": "Christmas"
+    },
+    {
+     "date": "Sun., Jan. 3",
+     "text": "A new Congress",
+     "cue": "January"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Today. The law is on the books. Victims and state attorneys general can now go to court.",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/people/thune_serio_1.jpg",
+   "focus_point": [
+    0.6,
+    0.35
+   ],
+   "fit": "cover",
+   "caption": "The Senate leader who *brought it to a vote* (file photo)",
+   "name": "Sen. John Thune",
+   "role": "Republican · majority leader",
+   "request": "photo bank"
+  },
+  {
+   "type": "quote",
+   "say": "But Attorney General Todd Blanche has already warned about it. There's parts of the statute, he said, that we're going to have to fight in court.",
+   "text": "There's parts of the statute that we're going to have to fight in court.",
+   "speaker": "Todd Blanche",
+   "role": "Attorney General",
+   "source": "via Reuters, Dec. 17, 2026"
+  },
+  {
+   "type": "headline",
+   "say": "Christmas Eve. If a member of Congress sent a written request for the unredacted files today, the seven-day clock runs out on December twenty-fourth.",
+   "headline": "*Christmas* Eve.",
+   "kicker": "If a request went in today",
+   "dek": "First possible 7-day deadline: December 24"
+  },
+  {
+   "type": "photo",
+   "say": "And January third. A new Congress. Democrats take over the House Oversight Committee, and they have already promised to push for the full set of files.",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/capitolio_2.jpg",
+   "caption": "January 3: *a new Congress* (file photo)",
+   "focus_point": [
+    0.5,
+    0.4
+   ],
+   "request": "photo bank",
+   "fit": "cover"
+  },
+  {
+   "type": "headline",
+   "say": "Here's the twist.",
+   "headline": "Here's the *twist*."
+  },
+  {
+   "type": "video",
+   "say": "January third is also the day Thomas Massie leaves Congress. Trump wanted that seat, and he got it.",
+   "file": "media/clip_03.mp4",
+   "request": "Massie (second clip): walking or speaking to reporters at the Capitol, or another moment of the House floor debate, Dec 16-17",
+   "caption": "Massie's last day: *January 3*",
+   "clip_start": 4.0,
+   "source": "C-SPAN"
+  },
+  {
+   "type": "headline",
+   "say": "But a president can run a primary against a congressman. He can't run one against a law.",
+   "headline": "You can't primary",
+   "upper": false,
+   "line2": "a law."
+  },
+  {
+   "type": "quote",
+   "say": "Thirteen months ago, he told Republicans to release the files, because we have nothing to hide.",
+   "text": "… because we have nothing to hide.",
+   "speaker": "Donald Trump",
+   "role": "Truth Social",
+   "source": "Nov. 16, 2025"
+  },
+  {
+   "type": "headline",
+   "say": "Now, a judge may get to check.",
+   "headline": "A judge may get",
+   "upper": false,
+   "line2": "to check."
+  },
+  {
+   "type": "photo",
+   "say": "Christmas Eve is next. We'll be watching.",
+   "file": "/root/.claude/plugins/synced/2b8aee35-9d28-40a6-854a-7b6ba85d9b62_2da7b384-bcc5-4438-9bf3-a00f30aff9dc/news-video-studio/skills/news-video/assets/photo-bank/places/capitolio_3.jpg",
+   "caption": "Christmas Eve *is next*. (file photo)",
+   "focus_point": [
+    0.5,
+    0.4
+   ],
+   "request": "photo bank",
+   "fit": "cover"
+  }
+ ]
+}
