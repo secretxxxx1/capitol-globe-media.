@@ -1,0 +1,802 @@
+{
+ "date": "DEC 25, 2026",
+ "tag": "WORLD",
+ "countries": {
+  "Russia": "#C2203A",
+  "Serbia": "#E9B200",
+  "Ukraine": "#3E7FD0",
+  "United States of America": "blue"
+ },
+ "flags": {
+  "Russia": "ru",
+  "Serbia": "rs",
+  "United States of America": "us",
+  "Ukraine": "ua"
+ },
+ "people": {
+  "trump": {
+   "photo": "bank:trump_serio_3",
+   "funny": "bank:trump_debochado_2",
+   "name": "TRUMP",
+   "flag": "us",
+   "color": "blue"
+  },
+  "putin": {
+   "photo": "bank:putin_serio_1",
+   "name": "PUTIN",
+   "flag": "ru",
+   "color": "pink"
+  },
+  "serbia": {
+   "photo": "media/serbia.png",
+   "name": "SERBIA",
+   "color": "yellow",
+   "crop": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "p": 1,
+   "type": "map",
+   "l1": "20 DEAD IN SERBIA",
+   "l2": "DID RUSSIA DO IT?",
+   "accent": "red",
+   "src": "Sources: AP, NBC News · File photos: channel bank, Kremlin.ru (CC BY 4.0) · Map: Natural Earth",
+   "cam": [
+    {
+     "lon": 29,
+     "lat": 49.5,
+     "zoom": 2.9
+    }
+   ],
+   "highlight": [
+    {
+     "n": "Russia",
+     "at": 0
+    },
+    {
+     "n": "Serbia",
+     "at": 0
+    }
+   ],
+   "avatars": [
+    {
+     "id": "trump",
+     "at": 0,
+     "xy": [
+      420,
+      1080
+     ],
+     "d": 440
+    },
+    {
+     "id": "putin",
+     "at": "Russia",
+     "xy": [
+      1040,
+      1080
+     ],
+     "d": 380
+    }
+   ],
+   "stamps": [
+    {
+     "text": "RUSSIA SUSPECTED",
+     "at": "suspects",
+     "xy": [
+      900,
+      1590
+     ],
+     "size": 100
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "from": "and",
+   "type": "globe",
+   "l1": "TRUMP ASKS:",
+   "l2": "WHY RUSSIA?",
+   "accent": "yellow",
+   "src": "Trump to reporters, Dec 24 (AP) · Map: NASA Blue Marble, Natural Earth",
+   "cam": [
+    {
+     "lon": -50,
+     "lat": 38,
+     "zoom": 700,
+     "y": 1330
+    },
+    {
+     "at": 0.6,
+     "lon": -8,
+     "lat": 44,
+     "zoom": 760,
+     "y": 1330,
+     "move": 3
+    }
+   ],
+   "highlight": [
+    {
+     "n": "United States of America",
+     "at": 0
+    },
+    {
+     "n": "Russia",
+     "at": "Russia#2-0.4"
+    },
+    {
+     "n": "Serbia",
+     "at": 0
+    }
+   ],
+   "avatars": [
+    {
+     "id": "trump",
+     "at": 0.1,
+     "xy": [
+      330,
+      1130
+     ],
+     "d": 320
+    }
+   ],
+   "bubbles": [
+    {
+     "text": "WHY WOULD IT\nBE RUSSIA?",
+     "at": "why",
+     "xy": [
+      860,
+      1700
+     ]
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "type": "map",
+   "l1": "DECEMBER 12",
+   "l2": "AROUND 3:40 A.M.",
+   "src": "Prva Iskra plant, Baric · AP, WSMV, RFE/RL · Map: Natural Earth",
+   "cam": [
+    {
+     "lon": 20.8,
+     "lat": 45.5,
+     "zoom": 5
+    },
+    {
+     "at": 0.6,
+     "lon": 20.8,
+     "lat": 44.3,
+     "zoom": 13,
+     "move": 3
+    }
+   ],
+   "highlight": [
+    {
+     "n": "Serbia",
+     "at": 0
+    }
+   ],
+   "cities": [
+    {
+     "name": "BELGRADE",
+     "ll": [
+      20.46,
+      44.79
+     ],
+     "at": "December",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "from": "An",
+   "type": "map",
+   "l1": "AN EXPLOSIVES PLANT",
+   "l2": "BLEW UP",
+   "accent": "red",
+   "src": "Serbian officials, via AP · Map: Natural Earth",
+   "cam": [
+    {
+     "lon": 20.5,
+     "lat": 44.45,
+     "zoom": 20
+    },
+    {
+     "at": 0.3,
+     "lon": 20.4,
+     "lat": 44.5,
+     "zoom": 26,
+     "move": 4
+    }
+   ],
+   "highlight": [
+    {
+     "n": "Serbia",
+     "at": 0
+    }
+   ],
+   "cities": [
+    {
+     "name": "BELGRADE",
+     "ll": [
+      20.46,
+      44.79
+     ],
+     "side": "right"
+    },
+    {
+     "name": "BARIC",
+     "ll": [
+      20.26,
+      44.65
+     ],
+     "side": "left",
+     "color": "yellow",
+     "at": "plant"
+    }
+   ],
+   "counter": {
+    "value": 1700,
+    "at": "seventeen-0.3",
+    "l1": "PEOPLE",
+    "l2": "INJURED",
+    "color": "pink",
+    "post": "+",
+    "y": 1850
+   }
+  },
+  {
+   "p": 3,
+   "type": "doc",
+   "bg": "globe",
+   "bgLon": 18,
+   "l1": "NO ORDINARY",
+   "l2": "FACTORY",
+   "title": "PRVA ISKRA PLANT",
+   "sub": "BARIC, SERBIA",
+   "src": "AP, RFE/RL, NBC News",
+   "rows": [
+    {
+     "text": "HIGH EXPLOSIVES",
+     "sub": "STATE-OWNED PLANT",
+     "color": "yellow",
+     "at": "ordinary"
+    },
+    {
+     "text": "MADE TNT",
+     "sub": "RARE IN EUROPE",
+     "badge": "DESTROYED",
+     "color": "red",
+     "at": "few"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "type": "globe",
+   "l1": "SPY AGENCIES",
+   "l2": "SUSPECT SABOTAGE",
+   "accent": "red",
+   "src": "AP, Dec 23, citing two unnamed sources · Illustrative line · Map: NASA Blue Marble, Natural Earth",
+   "cam": [
+    {
+     "lon": -30,
+     "lat": 42,
+     "zoom": 720,
+     "y": 1330
+    },
+    {
+     "at": "suspect",
+     "lon": 27,
+     "lat": 50,
+     "zoom": 1300,
+     "y": 1330,
+     "move": 1.6
+    }
+   ],
+   "highlight": [
+    {
+     "n": "United States of America",
+     "at": 0
+    },
+    {
+     "n": "Serbia",
+     "at": 0
+    },
+    {
+     "n": "Russia",
+     "at": "directed-0.3"
+    }
+   ],
+   "cities": [
+    {
+     "name": "MOSCOW",
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "at": "directed",
+     "side": "left"
+    },
+    {
+     "name": "BELGRADE",
+     "ll": [
+      20.46,
+      44.79
+     ],
+     "at": "sabotage",
+     "side": "left",
+     "color": "yellow"
+    }
+   ],
+   "links": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      20.46,
+      44.79
+     ],
+     "at": "Russia's"
+    }
+   ],
+   "bubbles": [
+    {
+     "text": "DRONES",
+     "at": "drones",
+     "xy": [
+      400,
+      1720
+     ]
+    },
+    {
+     "text": "GRU: RUSSIAN\nMILITARY INTELLIGENCE",
+     "at": "GRU",
+     "xy": [
+      900,
+      1000
+     ],
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "from": "But",
+   "type": "photo",
+   "l1": "THE BIG CAVEAT:",
+   "l2": "NOT PROVEN YET",
+   "accent": "yellow",
+   "media": "bank:kremlin_moscou_1",
+   "label": "THE KREMLIN (file photo)",
+   "focus": [
+    0.75,
+    0.45
+   ],
+   "src": "AP; RFE/RL · Photo: okruz, CC BY-SA 4.0",
+   "highlight": [
+    "Russia"
+   ],
+   "stamps": [
+    {
+     "text": "PRELIMINARY",
+     "at": "preliminary",
+     "xy": [
+      720,
+      1860
+     ],
+     "size": 140
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "type": "claims",
+   "l1": "MOSCOW SAYS NO",
+   "l2": "SERBIA SAYS WAIT",
+   "highlight": [
+    "Russia",
+    "Serbia"
+   ],
+   "bgLon": 29,
+   "bgLat": 50,
+   "src": "Kremlin spokesman Peskov, Dec 22; prosecutor Stamenkovic (RFE/RL, Moscow Times)",
+   "cards": [
+    {
+     "id": "putin",
+     "at": 0.1,
+     "head": "THE KREMLIN SAYS",
+     "rows": [
+      {
+       "text": "ALL DENIED",
+       "at": "denies"
+      },
+      {
+       "text": "“COMPLETELY EMPTY”",
+       "at": "completely"
+      }
+     ]
+    },
+    {
+     "id": "serbia",
+     "at": "Serbian-0.1",
+     "head": "SERBIA'S PROSECUTORS",
+     "rows": [
+      {
+       "text": "ALL EXPLANATIONS OPEN",
+       "at": "all",
+       "ok": true
+      },
+      {
+       "text": "NO CAUSE NAMED YET",
+       "at": "remain"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "type": "globe",
+   "l1": "CHRISTMAS EVE",
+   "l2": "IN FLORIDA",
+   "accent": "blue",
+   "src": "AP, Dec 24 · Map: NASA Blue Marble, Natural Earth",
+   "cam": [
+    {
+     "lon": -75,
+     "lat": 34,
+     "zoom": 800,
+     "y": 1330
+    },
+    {
+     "at": 0.3,
+     "lon": -81,
+     "lat": 31,
+     "zoom": 1300,
+     "y": 1330,
+     "move": 2.5
+    }
+   ],
+   "highlight": [
+    {
+     "n": "United States of America",
+     "at": 0
+    }
+   ],
+   "cities": [
+    {
+     "name": "PALM BEACH",
+     "ll": [
+      -80.04,
+      26.68
+     ],
+     "at": "Florida",
+     "side": "left"
+    }
+   ],
+   "avatars": [
+    {
+     "id": "trump",
+     "at": "Trump-0.4",
+     "xy": [
+      1000,
+      1080
+     ],
+     "d": 360
+    }
+   ],
+   "bubbles": [
+    {
+     "text": "DID RUSSIA DO IT?",
+     "at": "Russia",
+     "xy": [
+      560,
+      1720
+     ]
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "from": "His#2",
+   "type": "quote",
+   "id": "trump",
+   "photo": "bank:trump_debochado_2",
+   "l1": "HIS ANSWER",
+   "l2": "A QUESTION",
+   "accent": "yellow",
+   "quote": "I wouldn't know … Why would it be *Russia?*",
+   "where": "PALM BEACH, FLORIDA · DEC 24",
+   "src": "Trump to reporters, Dec 24 (AP, NBC News) · File photo: channel bank"
+  },
+  {
+   "p": 7,
+   "type": "map",
+   "l1": "TRUMP'S PROMISE:",
+   "l2": "AN ANSWER SOON",
+   "accent": "green",
+   "src": "Trump to reporters, Dec 24 (AP): “We'll probably know everything about it in the next 24 hours” · Map: Natural Earth",
+   "cam": [
+    {
+     "lon": 21,
+     "lat": 45,
+     "zoom": 6.5
+    },
+    {
+     "at": 0.4,
+     "lon": 21,
+     "lat": 44.6,
+     "zoom": 9,
+     "move": 6
+    }
+   ],
+   "highlight": [
+    {
+     "n": "Serbia",
+     "at": 0
+    }
+   ],
+   "avatars": [
+    {
+     "id": "trump",
+     "at": 0.1,
+     "xy": [
+      400,
+      1050
+     ],
+     "d": 320,
+     "until": "twenty-four-0.3"
+    }
+   ],
+   "bubbles": [
+    {
+     "text": "AN ACCIDENT?",
+     "at": "accident",
+     "xy": [
+      930,
+      1020
+     ]
+    }
+   ],
+   "counter": {
+    "value": 24,
+    "at": "twenty-four",
+    "l1": "HOURS",
+    "l2": "TO KNOW EVERYTHING",
+    "y": 1400
+   },
+   "stamps": [
+    {
+     "text": "ENDS TODAY",
+     "at": "runs",
+     "xy": [
+      720,
+      1760
+     ]
+    }
+   ]
+  },
+  {
+   "p": 8,
+   "type": "map",
+   "l1": "ONE REPUBLICAN",
+   "l2": "POINTS TO PUTIN",
+   "accent": "red",
+   "src": "Rep. Don Bacon (R-Nebraska) to RFE/RL, Dec 22 · Photo: Kremlin.ru, CC BY 4.0 · Illustrative line",
+   "cam": [
+    {
+     "lon": 29.5,
+     "lat": 51.3,
+     "zoom": 3.4
+    }
+   ],
+   "highlight": [
+    {
+     "n": "Russia",
+     "at": 0
+    },
+    {
+     "n": "Serbia",
+     "at": 0
+    }
+   ],
+   "cities": [
+    {
+     "name": "BELGRADE",
+     "ll": [
+      20.46,
+      44.79
+     ],
+     "side": "right",
+     "color": "yellow"
+    }
+   ],
+   "avatars": [
+    {
+     "id": "putin",
+     "at": "Putin-0.3",
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "off": [
+      20,
+      40
+     ],
+     "d": 300,
+     "label": "PUTIN"
+    }
+   ],
+   "links": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      20.46,
+      44.79
+     ],
+     "at": "sending"
+    }
+   ],
+   "bubbles": [
+    {
+     "text": "“A THREATENING\nMESSAGE”",
+     "at": "threatening",
+     "xy": [
+      400,
+      1230
+     ],
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "p": 9,
+   "type": "doc",
+   "l1": "LOOK AT",
+   "l2": "THE TIMING",
+   "accent": "yellow",
+   "title": "SERBIA'S CALENDAR",
+   "sub": "TWO MONTHS, THREE DATES",
+   "highlight": [
+    "Serbia"
+   ],
+   "bgLon": 21,
+   "bgLat": 44.3,
+   "bgZoom": 8,
+   "src": "AP; RFE/RL",
+   "rows": [
+    {
+     "text": "OCTOBER 25",
+     "sub": "RULING PARTY VOTED OUT",
+     "color": "blue",
+     "at": "look"
+    },
+    {
+     "text": "DECEMBER 12",
+     "sub": "THE PLANT EXPLODES",
+     "color": "red",
+     "at": "timing"
+    },
+    {
+     "text": "DECEMBER 27",
+     "sub": "PRESIDENTIAL ELECTION",
+     "badge": "SUNDAY",
+     "color": "green",
+     "at": "Sunday-0.5"
+    }
+   ]
+  },
+  {
+   "p": 10,
+   "type": "globe",
+   "l1": "SPIES POINT EAST",
+   "l2": "THE BOSS SHRUGS",
+   "accent": "yellow",
+   "src": "Opinion · Map: NASA Blue Marble, Natural Earth",
+   "cam": [
+    {
+     "lon": -20,
+     "lat": 46,
+     "zoom": 700,
+     "y": 1330
+    }
+   ],
+   "highlight": [
+    {
+     "n": "United States of America",
+     "at": 0
+    },
+    {
+     "n": "Russia",
+     "at": "pointing-0.2"
+    }
+   ],
+   "routes": [
+    {
+     "from": [
+      -77,
+      38.9
+     ],
+     "to": [
+      37.62,
+      55.75
+     ],
+     "at": "pointing",
+     "dur": 1.0
+    }
+   ],
+   "cities": [
+    {
+     "name": "MOSCOW",
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "at": "one",
+     "side": "left"
+    }
+   ],
+   "avatars": [
+    {
+     "id": "trump",
+     "photo": "bank:trump_debochado_1",
+     "at": "boss-0.3",
+     "xy": [
+      480,
+      1650
+     ],
+     "d": 400
+    }
+   ],
+   "bubbles": [
+    {
+     "text": "WHICH WAY?",
+     "at": "directions",
+     "xy": [
+      990,
+      1700
+     ]
+    }
+   ]
+  },
+  {
+   "p": 11,
+   "type": "question",
+   "l1": "WHO DO YOU",
+   "l2": "BELIEVE?",
+   "accent": "yellow",
+   "photo": "bank:trump_discutindo_1",
+   "sides": [],
+   "highlight": [
+    "Russia",
+    "Serbia"
+   ],
+   "bgLon": 29,
+   "bgLat": 50,
+   "bgZoom": 3.4,
+   "src": "File photos: channel bank, Kremlin.ru (CC BY 4.0)",
+   "buttons": [
+    {
+     "text": "THE SPIES",
+     "at": "spies"
+    },
+    {
+     "text": "TRUMP",
+     "at": "Trump"
+    }
+   ]
+  }
+ ]
+}
