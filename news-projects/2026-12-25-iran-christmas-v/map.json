@@ -1,0 +1,657 @@
+{
+ "date": "DEC 25, 2026",
+ "tag": "BREAKING",
+ "countries": {
+  "Iran": "#C2203A",
+  "United States of America": "blue",
+  "Oman": "#5B6B7B"
+ },
+ "flags": {
+  "Iran": "ir",
+  "United States of America": "us"
+ },
+ "people": {
+  "trump": {
+   "photo": "bank:trump_serio_1",
+   "funny": "bank:trump_careta_1",
+   "name": "TRUMP",
+   "flag": "us",
+   "color": "blue"
+  },
+  "irgc": {
+   "photo": "bank:bandeira_ira_1",
+   "name": "IRAN'S GUARD",
+   "flag": "ir",
+   "color": "red"
+  }
+ },
+ "scenes": [
+  {
+   "p": 1,
+   "type": "map",
+   "l1": "TRUMP TO IRAN",
+   "l2": "ON CHRISTMAS EVE",
+   "accent": "red",
+   "src": "AP, Dec 24 · Map: Natural Earth",
+   "cam": [
+    {
+     "lon": 53.5,
+     "lat": 30.5,
+     "zoom": 4.2
+    }
+   ],
+   "highlight": [
+    {
+     "n": "Iran",
+     "at": 0
+    }
+   ],
+   "avatars": [
+    {
+     "id": "trump",
+     "at": 0,
+     "xy": [
+      720,
+      1150
+     ],
+     "d": 480
+    }
+   ],
+   "stamps": [
+    {
+     "text": "A WARNING",
+     "at": "warned",
+     "xy": [
+      720,
+      1640
+     ],
+     "size": 140
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "from": "Then",
+   "type": "globe",
+   "l1": "IRAN'S GUARD",
+   "l2": "THREATENS BACK",
+   "accent": "red",
+   "src": "Revolutionary Guard statement, Dec 25 (Rudaw, Tasnim) · Map: NASA Blue Marble, Natural Earth",
+   "cam": [
+    {
+     "lon": 20,
+     "lat": 33,
+     "zoom": 700,
+     "y": 1330
+    },
+    {
+     "at": "Revolutionary-0.6",
+     "lon": 52,
+     "lat": 31,
+     "zoom": 1300,
+     "y": 1330,
+     "move": 1.4
+    }
+   ],
+   "highlight": [
+    {
+     "n": "United States of America",
+     "at": 0
+    },
+    {
+     "n": "Iran",
+     "at": 0
+    }
+   ],
+   "cities": [
+    {
+     "name": "TEHRAN",
+     "ll": [
+      51.39,
+      35.69
+     ],
+     "at": "Revolutionary"
+    }
+   ],
+   "avatars": [
+    {
+     "id": "irgc",
+     "at": "Guard",
+     "ll": [
+      51.39,
+      35.69
+     ],
+     "off": [
+      -240,
+      -260
+     ]
+    }
+   ],
+   "bubbles": [
+    {
+     "text": "A THREAT OF ITS OWN",
+     "at": "threat",
+     "ll": [
+      51.39,
+      35.69
+     ],
+     "off": [
+      60,
+      330
+     ],
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "type": "quote",
+   "id": "trump",
+   "l1": "HIS WORDS",
+   "l2": "BETWEEN SANTA CALLS",
+   "quote": "If they don't behave, they're not gonna be *around* *too* *long*. Terrible thing to say at Christmastime.",
+   "where": "To reporters, Mar-a-Lago, Dec 24",
+   "highlight": [
+    "Iran"
+   ],
+   "bgLon": 53,
+   "bgLat": 32,
+   "src": "Quote: AP, Dec 24 (file photo)"
+  },
+  {
+   "p": 3,
+   "type": "photo",
+   "media": "bank:desfile_missil_ira_1",
+   "label": "IRANIAN MISSILE AT A PARADE (file photo)",
+   "l1": "A CHRISTMAS MESSAGE",
+   "l2": "TO AMERICANS",
+   "accent": "yellow",
+   "highlight": [
+    "Iran"
+   ],
+   "bgLon": 53,
+   "bgLat": 32,
+   "src": "Photo: Hossein Mersadi / Fars News, CC BY 4.0"
+  },
+  {
+   "p": 3,
+   "from": "If",
+   "type": "map",
+   "l1": "IF STRIKES RESUME",
+   "l2": "THE OIL STOPS",
+   "accent": "red",
+   "src": "Threat by Iran's Revolutionary Guard, Dec 25 (Rudaw, The New Region) · Region shown for illustration",
+   "cam": [
+    {
+     "lon": 50.5,
+     "lat": 27.5,
+     "zoom": 4.4
+    },
+    {
+     "at": 0.6,
+     "lon": 51,
+     "lat": 27.3,
+     "zoom": 5.0,
+     "move": 6
+    }
+   ],
+   "highlight": [
+    {
+     "n": "Iran",
+     "at": 0
+    },
+    {
+     "n": "Saudi Arabia",
+     "at": "twenty",
+     "color": "yellow"
+    },
+    {
+     "n": "Iraq",
+     "at": "twenty+0.2",
+     "color": "yellow"
+    },
+    {
+     "n": "Kuwait",
+     "at": "twenty+0.4",
+     "color": "yellow"
+    },
+    {
+     "n": "Qatar",
+     "at": "twenty+0.6",
+     "color": "yellow"
+    },
+    {
+     "n": "United Arab Emirates",
+     "at": "twenty+0.8",
+     "color": "yellow"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "COMPLETE HALT", "color": "white",
+     "at": "complete",
+     "xy": [
+      720,
+      1420
+     ],
+     "size": 130
+    }
+   ],
+   "counter": {
+    "value": 25,
+    "at": "twenty",
+    "l1": "MILLION BARRELS",
+    "l2": "OF OIL A DAY",
+    "y": 1880
+   }
+  },
+  {
+   "p": 4,
+   "type": "doc",
+   "l1": "WHAT THE GUARD",
+   "l2": "IS THREATENING",
+   "accent": "red",
+   "title": "THE GUARD'S THREAT",
+   "sub": "IF AIRSTRIKES RESUME",
+   "src": "Revolutionary Guard statement via Tasnim, Dec 25 (Rudaw, The New Region)",
+   "rows": [
+    {
+     "text": "OIL AND GAS HALTED",
+     "sub": "2 TO 3 YEARS",
+     "badge": "CLAIM",
+     "color": "red",
+     "at": "Two"
+    },
+    {
+     "text": "US AI INVESTMENTS",
+     "sub": "TURNED TO \"ASHES\"",
+     "badge": "THREAT",
+     "color": "red",
+     "at": "investments"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "type": "map",
+   "l1": "TRUMP CLAIMS",
+   "l2": "THE US CONTROLS IT",
+   "accent": "yellow",
+   "src": "Trump at Mar-a-Lago, Dec 24 (Gulf News, i24NEWS) · Map: Natural Earth",
+   "cam": [
+    {
+     "lon": 54,
+     "lat": 29.5,
+     "zoom": 5.2
+    },
+    {
+     "at": "Iran's",
+     "lon": 55,
+     "lat": 28.4,
+     "zoom": 6.6,
+     "move": 2
+    }
+   ],
+   "highlight": [
+    {
+     "n": "Iran",
+     "at": 0
+    },
+    {
+     "n": "Oman",
+     "at": 0
+    }
+   ],
+   "cities": [
+    {
+     "name": "STRAIT OF HORMUZ",
+     "ll": [
+      56.4,
+      26.5
+     ],
+     "at": "Strait",
+     "side": "left",
+     "color": "yellow"
+    }
+   ],
+   "avatars": [
+    {
+     "id": "trump",
+     "at": "Trump",
+     "xy": [
+      380,
+      1080
+     ],
+     "d": 330
+    }
+   ],
+   "bubbles": [
+    {
+     "text": "IRAN'S OIL",
+     "at": "oil",
+     "xy": [
+      930,
+      1010
+     ]
+    },
+    {
+     "text": "THE STRAIT",
+     "at": "Strait",
+     "xy": [
+      930,
+      1170
+     ]
+    }
+   ],
+   "stamps": [
+    {
+     "text": "HIS CLAIM",
+     "at": "Hormuz",
+     "xy": [
+      720,
+      1760
+     ],
+     "size": 120
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "type": "photo",
+   "media": "bank:porta_avioes_1",
+   "label": "US AIRCRAFT CARRIER (file photo)",
+   "l1": "WHAT WE KNOW",
+   "l2": "THE BLOCKADE IS ON",
+   "accent": "yellow",
+   "highlight": [
+    "Iran"
+   ],
+   "bgLon": 56,
+   "bgLat": 27,
+   "src": "Blockade in force since July 14 (The National, Rudaw) · File photo"
+  },
+  {
+   "p": 6,
+   "from": "and",
+   "type": "map",
+   "l1": "IRAN'S SEA EXPORTS",
+   "l2": "HAVE ALL BUT STOPPED",
+   "accent": "red",
+   "src": "IMF, via Rudaw; Iran's central bank, via Anadolu · Illustrative routes",
+   "cam": [
+    {
+     "lon": 56,
+     "lat": 26.6,
+     "zoom": 7
+    }
+   ],
+   "highlight": [
+    {
+     "n": "Iran",
+     "at": 0
+    },
+    {
+     "n": "Oman",
+     "at": 0
+    }
+   ],
+   "cities": [
+    {
+     "name": "STRAIT OF HORMUZ",
+     "ll": [
+      56.4,
+      26.5
+     ],
+     "side": "left"
+    }
+   ],
+   "links": [
+    {
+     "from": [
+      56.27,
+      27.1
+     ],
+     "to": [
+      60.5,
+      23.6
+     ],
+     "at": 0.1,
+     "cross": "stopped"
+    }
+   ]
+  },
+  {
+   "p": 7,
+   "type": "map",
+   "l1": "TANKER HIT",
+   "l2": "OFF OMAN",
+   "accent": "red",
+   "src": "Tanker Al Tarf, off Shinas, Dec 24 (Gulf News, The National) · Position approximate",
+   "cam": [
+    {
+     "lon": 57,
+     "lat": 25.8,
+     "zoom": 7
+    },
+    {
+     "at": "projectile",
+     "lon": 57,
+     "lat": 25,
+     "zoom": 11,
+     "move": 1.5
+    }
+   ],
+   "highlight": [
+    {
+     "n": "Iran",
+     "at": 0
+    },
+    {
+     "n": "Oman",
+     "at": 0
+    }
+   ],
+   "cities": [
+    {
+     "name": "STRAIT OF HORMUZ",
+     "ll": [
+      56.4,
+      26.5
+     ],
+     "side": "right"
+    },
+    {
+     "name": "TANKER HIT HERE",
+     "ll": [
+      56.6,
+      24.75
+     ],
+     "at": "tanker",
+     "color": "yellow"
+    }
+   ],
+   "counter": {
+    "value": 2,
+    "at": "Two",
+    "l1": "SAILORS",
+    "l2": "MISSING",
+    "color": "pink",
+    "y": 1880
+   }
+  },
+  {
+   "p": 8,
+   "type": "map",
+   "l1": "IRAN CLAIMS IT",
+   "l2": "DOWNED US DRONES",
+   "accent": "red",
+   "src": "Iranian military claims, Dec 24; not independently verified (Gulf News) · Illustrative radar",
+   "cam": [
+    {
+     "lon": 57.5,
+     "lat": 26.5,
+     "zoom": 6.5
+    }
+   ],
+   "highlight": [
+    {
+     "n": "Iran",
+     "at": 0
+    },
+    {
+     "n": "Oman",
+     "at": 0
+    }
+   ],
+   "radar": {},
+   "cities": [
+    {
+     "name": "JASK",
+     "ll": [
+      57.77,
+      25.64
+     ],
+     "at": "drones",
+     "color": "yellow"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "NOT CONFIRMED",
+     "at": "confirmed",
+     "xy": [
+      720,
+      1720
+     ],
+     "size": 120
+    }
+   ]
+  },
+  {
+   "p": 9,
+   "type": "globe",
+   "l1": "BUT TO AMERICANS",
+   "l2": "A DIFFERENT TONE",
+   "accent": "yellow",
+   "src": "Revolutionary Guard message, Dec 25, translated (Rudaw) · Map: NASA Blue Marble, Natural Earth",
+   "cam": [
+    {
+     "lon": 45,
+     "lat": 35,
+     "zoom": 720,
+     "y": 1330
+    },
+    {
+     "at": "never",
+     "lon": -85,
+     "lat": 38,
+     "zoom": 900,
+     "y": 1330,
+     "move": 1.6
+    }
+   ],
+   "highlight": [
+    {
+     "n": "Iran",
+     "at": 0
+    },
+    {
+     "n": "United States of America",
+     "at": 0
+    }
+   ],
+   "routes": [
+    {
+     "from": [
+      51.39,
+      35.69
+     ],
+     "to": [
+      -77,
+      38.9
+     ],
+     "at": "Guard",
+     "dur": 1.6
+    }
+   ],
+   "bubbles": [
+    {
+     "text": "\"WE NEVER HOLD THE\nAMERICAN PEOPLE\nRESPONSIBLE\"",
+     "at": "American",
+     "xy": [
+      720,
+      1650
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "p": 10,
+   "type": "map",
+   "l1": "FOR NOW, TRUMP SAYS",
+   "l2": "NO IMMEDIATE PLAN",
+   "accent": "green",
+   "src": "Trump, Dec 22 (i24NEWS, Business Recorder) · Brent close Dec 24: $90.80 (The National)",
+   "cam": [
+    {
+     "lon": 53.5,
+     "lat": 31.5,
+     "zoom": 4.6
+    }
+   ],
+   "highlight": [
+    {
+     "n": "Iran",
+     "at": 0
+    }
+   ],
+   "avatars": [
+    {
+     "id": "trump",
+     "at": 0.1,
+     "xy": [
+      720,
+      1180
+     ],
+     "d": 360
+    }
+   ],
+   "counter": {
+    "text": "$90.80",
+    "at": "ninety",
+    "l1": "BRENT CRUDE",
+    "l2": "A BARREL",
+    "y": 1850
+   }
+  },
+  {
+   "p": 11,
+   "type": "question",
+   "l1": "A CHRISTMAS CARD",
+   "l2": "WITH A THREAT INSIDE",
+   "photo": "bank:trump_debochado_2",
+   "sides": [
+    "trump",
+    "irgc"
+   ],
+   "highlight": [
+    "Iran"
+   ],
+   "bgLon": 53,
+   "bgLat": 31,
+   "bgZoom": 4,
+   "src": "Photos: channel bank (file photos)",
+   "buttons": [
+    {
+     "text": "TOUGH IS RIGHT",
+     "at": "tough"
+    },
+    {
+     "text": "TOO RISKY",
+     "at": "daring"
+    }
+   ]
+  }
+ ]
+}
