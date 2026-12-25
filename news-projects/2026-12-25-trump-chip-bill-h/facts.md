@@ -1,0 +1,19 @@
+# FACTS — Trump, the China chip bill (S. 6088, Export Controls Modernization Act of 2026). Collected Dec 25 2026
+- Senate passed by unanimous consent Dec 20 (rare weekend session). House passed 331-0 Dec 21 (roll 382; 166 R, 165 D incl. DFL; 101 not voting). Presented to the president Dec 21. [congress.gov S.6088 actions; C-SPAN House session Dec 21]
+- Dec 17: Congress overrode Trump's Epstein-files veto, House 415-5, Senate 98-1. [Newsweek/Yahoo; NPR]
+- Dec 22: asked if he would sign: "We'll see." "I'm looking at it now. I just got it." [Reuters Dec 25]
+- WSJ interview Dec 22 + text in the small hours of Wed Dec 23: "The chip market is crashing"; bill would "likely cause a large-scale trade war, and worse." "Be strong, but respectful of China." [WSJ; Reuters; NPR/AP; Guardian says 2 a.m. text]
+- Key chip stock index fell nearly 5% Tuesday Dec 22 after passage. [Axios]
+- Dec 24: NBC phone interview "I think it's a bill that can cause lots of problems but I'm going to sign it." "I'm not going to do a veto." "We can live with it." Evening, Mar-a-Lago: "a lot of the details are up to the president"; "We want to guard our elite chips, but other chips we want to sell. We want to sell all over the world, the chips."; "I think we're going to be in good shape. China and I have a good relationship." [NBC; NPR/AP; Reuters; TNW]
+- Deadline to act: Jan 1. [Reuters] Democrats take over both chambers Jan 3 and signaled they would pass it again. [stockanalysis; Guardian; NBC] Axios: enough votes to override, but unclear how/when with Congress all but done. NBC: "decision not to pick a losing fight with Congress".
+- Bill text (docs.house.gov ROS26J83): Under Secretary of Commerce for Industry and Security "shall deny all licenses for the export, reexport, or in-country transfer of a restricted integrated circuit to— (1) an entity that is located in a country of concern". Covered chips: license needed, certification to Congress not fewer than 15 days before approval; shipments to China+Macau not more than 50% of that chip shipped to US customers; technical parameters can be changed beginning 18 months after enactment. Allied toolmaking controls: 150 days, one-time waiver up to 90 days.
+- Restricted would include Nvidia Blackwell; H200 could go with a license. [TNW/ABC; manufacturingdive]
+- Lutnick told Senate Banking Dec 17 that "smuggling happens". [BBC]
+- Huang acknowledged a relationship with an executive of Megaspeed (under investigation over chips diverted to China). He says he gave her no sensitive or confidential information. AG Blanche: DOJ had no evidence Huang or Nvidia committed a crime. China calls spy allegations baseless. [CNBC, Fox Business, NPR]
+- Emily Kilcrease (CNAS, former deputy assistant US trade representative) to NPR: "They don't trust the administration."
+- Rep. Randy Fine (R-Fla.): America makes something the rest of the world wants to steal; what business leaders want may not be the same as national security. [Guardian; C-SPAN 11:38 AM]
+- China Commerce Ministry, Dec 25: "massive disruption and chaos in international supply chains"; "the US should bear full responsibility for this". [BBC]
+- China ~90% of rare earth refining capacity. [BBC] Used in EVs, fighter jets, missiles. [AP] Reuters (two sources): Beijing weighing broad new limits up to an outright ban if signed. [Reuters via Forbes, Guardian, Bloomberg]
+- Truce extension announced Dec 23, six months, through July 2027. Trump & Xi met four times this year. [AP; BBC; Al Jazeera] NBC: original Busan deal stipulates US will not impose new tech restrictions. Fox Business/Reuters: senior US official says extension does not cover export controls.
+- Japan, Netherlands object; EU: "we keep all options on the table". [Al Jazeera; Guardian]
+- Not signed as of Dec 25 midday (re-check before publishing).
