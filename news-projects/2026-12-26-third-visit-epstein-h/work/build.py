@@ -1,0 +1,115 @@
+import json,os,sys
+PR=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')
+have=lambda f: os.path.exists(os.path.join(PR,f))
+B='bank:'; S=[]
+def add(**k): S.append(k)
+def doc(f,say,k,h,**x): add(type='document',layout_h='side',file=f'media/{f}.png',focus_point=[.5,.5],kicker=k,headline=h,caption=x.pop('caption','Justice Department letter, Dec. 24, 2026'),say=say,**x)
+def bank(st,say,k,h,cap,fp=None,**x): add(type='photo',file=B+st,kicker=k,headline=h,caption=cap+' (file photo)',focus_point=fp or [.5,.4],say=say,**x)
+def img(n,req,say,k,h,cap,fb,fp=None,credit='',**x):
+    "owner photo or fallback bank photo"
+    f=f'media/img_{n:02d}.jpg'
+    if have(f) or not FINAL: add(type='photo',file=f,request=req,kicker=k,headline=h,caption=cap+' (file photo)',credit=credit,focus_point=fp or [.5,.3],say=say,**x)
+    else: fb(say)
+def clip(n,req,say,k,fb,cs=0,**x):
+    f=f'media/clip_{n:02d}.mp4'
+    if have(f) or not FINAL: add(type='video',file=f,request=req,kicker=k,clip_start=cs,say=say,**x)
+    else: fb(say)
+def txt(k,h,say,items=None,**x): add(type='headline',kicker=k,headline=h,say=say,**({'items':items} if items else {}),**x)
+FINAL='--final' in sys.argv
+CAP='C-SPAN, Dec. 17, 2026'
+# ---- cold open
+if have('media/clip_00.mp4') or not FINAL:
+    add(type='video',file='media/clip_00.mp4',sound=True,say='',clip_start=float(os.environ.get('CS0',12.45)),hold=float(os.environ.get('H0',7.75)),kicker='REP. ROBERT GARCIA · DEC. 17 · C-SPAN',headline='“You will see within a couple minutes immediate action from the Oversight Committee.”',request='clip_00 cold open')
+    first="That was December seventeenth. One week later, President Trump's Justice Department sent that congressman its answer. Four typed pages. And at the bottom, in pen, two extra words: Merry Christmas."
+else:
+    first="On Christmas Eve, President Trump's Justice Department sent a congressman its answer on the Epstein files. Four typed pages. And at the bottom, in pen, two extra words: Merry Christmas."
+add(type='collage',file=B+'casa_branca_2',people=[{'file':B+'trump_debochado_2'}],kicker='CHRISTMAS EVE, 2026',headline='The answer came with *“Merry Christmas!!”*',credit='Illustration · file photos',menu_bait=['Confidential','Super Bowl 2027'],say=first)
+doc('d_sign',"With two exclamation marks. Because this was a letter about Jeffrey Epstein's files, and about a man who had asked to see them.",'Dec. 24, 2026 · page 4','“Merry Christmas!!”',menu='The handwritten note')
+doc('d_twice',"The letter makes fun of him for looking at the evidence only twice.",'Page 1','“You came to view the documents twice”',menu='“You came twice”')
+doc('d_third',"It says the department would welcome, quote, your third visit.",'Page 3','“We welcome your third visit”')
+doc('d_enforce',"And it reminds him that he is in no position to enforce the Epstein subpoena. Only the chairman of his committee can do that.",'Page 2','“Not in a position to enforce the Chairman’s subpoena”')
+doc('d_chair',"Then, in the very next sentence, the letter says who the next chairman will be. Him.",'Page 2 · the next sentence','“You will Chair the Oversight Committee”',menu='The next sentence')
+txt('THE CLOCK','10 days after this letter',"The new Congress opens on January third. That is ten days after the date on this letter.",['Letter dated: December 24','New Congress: January 3'],file=B+'capitolio_3')
+txt('THE QUESTION','Can he force it open?',"So here is the question. When that man gets the gavel, can he actually force the Justice Department to open the one pile of papers it just held back?",file=B+'plenario_camara_1',menu='Can he force it open?')
+txt('IT HAPPENED BEFORE','1982: the House tried it',"Because the House tried this once before, against a top official who said no. The president backed her. The Justice Department went to court for her. And she still ended up resigning.",file=B+'salao_oval_1',menu='1982: she said no')
+# ---- Dec 17
+def f1(s): bank('capitolio_3',s,'Thursday, December 17','The Capitol, one week earlier','US Capitol')
+clip(1,'c1',"It starts on Thursday, December seventeenth, at the Capitol. President Trump had just vetoed a second law on the Epstein files.",'THE HOUSE · DEC. 17 · C-SPAN',f1,cs=27.5,menu='The veto')
+clip(1,'c1b',"The House voted to override him. Four hundred fifteen to five.",'OVERRIDE VOTE · 415 TO 5',None,cs=6.5,menu='415 to 5')
+bank('plenario_senado_1',"Then the Senate did the same thing, ninety-eight to one. The veto was dead, and the bill was law.",'Same day · the Senate','98 to 1. The bill is law','US Senate chamber')
+doc('t_access',"And that law gave every member of Congress a new tool. Ask in writing, and the attorney general has seven days to give you full, unredacted access.",'What the new law says','Seven days. “Full, unredacted access”',caption='Epstein Files Transparency Act II',menu='The 7-day rule')
+def f2(s): doc('g_top',s,'December 17, 2026','Robert Garcia writes to the attorney general',caption='Letter from Rep. Robert Garcia, Dec. 17, 2026')
+clip(0,'c0b',"One of those requests went out the same day. It came from Robert Garcia, a Democrat from California.",'ROBERT GARCIA, D-CALIFORNIA · C-SPAN',f2,cs=20.1,menu='Who is Garcia?')
+txt('WHO HE IS','From Lima to Long Beach',"Garcia was born in Lima, Peru. When they first came to America, his mother cleaned houses. He became a teacher, and then the mayor of Long Beach.",['Born in Lima, Peru','Teacher','Mayor of Long Beach'],file='media/img_01.jpg' if have('media/img_01.jpg') or not FINAL else B+'capitolio_1')
+bank('plenario_camara_1',"Last year, in only his second term, House Democrats put him in charge of their side of the Oversight Committee. His office says nobody that new had held a job like that in more than a hundred years.",'June 2025','Second term. Top Democrat on Oversight','House chamber (illustration)')
+C2='Letter from Rep. Robert Garcia, Dec. 17, 2026'
+doc('g_302',"His letter asked for three things. First, the reports of every interview investigators did.",'Request number one','The interview reports',caption=C2,menu='Three requests')
+doc('g_memo',"Second, the charging memos. Those are the papers where prosecutors argue about who to charge, and who to leave alone.",'Request number two','The charging memos',caption=C2)
+doc('g_trump',"And third, every document that mentions or involves Donald Trump.",'Request number three','Everything “involving Donald Trump”',caption=C2,menu='Request number three')
+bank('trump_serio_3',"Now, be careful with that one. A name in a file can mean almost anything. Trump has not been charged with anything in the Epstein case, and in his veto message he said he was fully exonerated.",'Trump, in his veto message','“Fully exonerated”','Donald Trump',[.5,.45])
+def f3(s): bank('casa_branca_2',s,'Attorney General Todd Blanche','He used to be Trump’s defense lawyer','The White House')
+img(2,'i2',"The letter went to the attorney general, Todd Blanche. Before he ran the department, he was Trump's own defense lawyer.",'The attorney general','Todd Blanche, once Trump’s defense lawyer','Attorney General Todd Blanche',f3,menu='Trump’s old lawyer')
+add(type='votes',chamber='Senate · August 8, 2026',title='Todd Blanche for attorney general',yes=50,no=49,labels=['Yes','No'],result='Confirmed',say="The Senate confirmed him in August by a single vote. Fifty to forty-nine.")
+def f4(s): doc('d_sign',s,'December 24, 2026','Signed: Stanley Woodward, number three at Justice')
+img(3,'i3',"The seven days ran out on Christmas Eve, and Blanche did not sign the answer. That job went to his number three, Stanley Woodward.",'The man who signed','Stanley Woodward, number three at Justice','Associate Attorney General Stanley Woodward',f4)
+txt('AN OLD CLIENT','Trump’s valet, Walt Nauta',"You may remember one of Woodward's old clients. Walt Nauta, Trump's valet, in the classified documents case.",['Woodward’s client: Walt Nauta','Blanche’s client: Donald Trump','Same case: the classified documents'],file=B+'trump_serio_1')
+doc('d_all',"This is Capitol Globe News. Subscribe, because one line on page three of that letter is where a Christmas joke turns into a real fight.",'Coming up · page 3','One line on page three')
+# ---- letter
+txt('CHAPTER ONE','The letter',"So let's open it.") if False else None
+doc('d_200',"Page one goes straight for him. The files, it says, have been open to Congress for eleven months. That is more than two hundred working days. And Garcia used less than one percent of them.",'The letter · page 1','“Fewer than one percent”',menu='The letter')
+doc('d_theatre',"His criticism, it says, looks more like, quote, performative political theatre than serious truth seeking.",'Page 1','“Performative political theatre”')
+add(type='bars',title='Who has gone to look at the files?',sub='Members of Congress who visited, per the Justice Department letter',items=[{'label':'House (of 435)','value':59},{'label':'Senate (of 100)','value':2,'highlight':True}],say="And honestly, that one lands on both parties. By the department's count, out of four hundred thirty-five House seats, fifty-nine members have gone to look. Out of a hundred senators, two.",menu='59 went. 2 senators')
+doc('d_all',"But now we get to page three. The department says Garcia can come in and see everything it collected. Even the pages it decided had nothing to do with the case.",'Page 3','“All materials collected for review”')
+doc('d_priv',"Everything, except, quote, those records subject to an applicable privilege.",'Page 3 · the exception','“Excluding those records…”',menu='The exception')
+txt('IN PLAIN ENGLISH','Everything. Except that pile',"In plain English? You can see everything, except the pile our own lawyers say you can't.",file=B+'capitolio_1')
+txt('WHAT THE LETTER LEAVES OUT','How big? It doesn’t say',"So how big is that pile? The letter doesn't say. Earlier this year, the department put it at about two hundred thousand pages, blacked out or held back. What is in them? The letter doesn't say that either.",['January: about 200,000 pages','What is in them? Not stated'])
+doc('g_memo',"And remember request number two, the charging memos? The letter never mentions them. Not once.",'Request number two','No answer in the letter',caption=C2)
+def f5(s): bank('capitolio_2',s,'Monday, December 21','Her fifth visit to the reading room','US Capitol')
+img(4,'i4',"Three days before that letter, somebody had gone in to look for that kind of paper. Madeleine Dean, a Democrat from Pennsylvania. By her count, it was her fifth visit.",'Monday, December 21','Rep. Madeleine Dean’s fifth visit','Rep. Madeleine Dean',f5,menu='The fifth visit')
+txt('THE 86-PAGE MEMO','“Potential Co-Conspirators”',"She wanted one memo. Eighty-six pages. The title is Investigation into Potential Co-Conspirators of Jeffrey Epstein. She says parts of it were still blacked out.",['86 pages','Still redacted, she says'],menu='The 86-page memo')
+doc('t_priv',"And here is the problem for the department. Congress saw this coming. The new law says the attorney general may not invoke any common law privilege.",'The new law','“May not invoke any common law privilege”',caption='Epstein Files Transparency Act II',menu='The banned excuse')
+doc('t_priv2',"Then it names them, one by one. Lawyers talking to clients. Lawyers' own notes. Internal debates. Law enforcement secrets. On paper, all of them, off the table.",'Four, by name','Four privileges, named in the law',caption='Epstein Files Transparency Act II')
+txt('TRUMP’S VETO MESSAGE','Congress “cannot” take it away',"So how can the letter still claim one? It doesn't explain. But Trump's veto message did. It said Congress can't take that power from a president just by passing a law.",file=B+'salao_oval_1',menu='Trump’s answer')
+def f6(s): bank('suprema_corte_2',s,'December 17','“…fight in court”','US Supreme Court')
+add(type='quote',speaker='Todd Blanche',role='Attorney General · December 17, 2026',avatar='media/b.jpg',avatar_focus=[.5,.3],text='…there’s parts of the statute that we’re going to have to fight in court',say="And the day the bill became law, Blanche said there are parts of it, quote, that we're going to have to fight in court.",menu='“Fight in court”')
+txt('GO BACK 44 YEARS','Who wins that fight?',"So the fight is coming. To see how it can end, you have to go back forty-four years, to a woman who was sure she would win.",file=B+'capitolio_1') if False else None
+txt('GO BACK 44 YEARS','Who wins that fight?',"So the fight is coming. And to see how one of these can end, you have to go back forty-four years.",file=B+'capitolio_1')
+# ---- 1982
+def f7(s): bank('salao_oval_1',s,'November 1982','Anne Gorsuch, Reagan’s EPA chief','The Oval Office')
+img(5,'i5',"November, nineteen eighty-two. Ronald Reagan is president. The head of his Environmental Protection Agency is a tough lawyer from Colorado. Her name is Anne Gorsuch.",'November 1982','Anne Gorsuch, head of the EPA','Anne Gorsuch, EPA administrator, early 1980s',f7,menu='Anne Gorsuch, 1982')
+bank('plenario_camara_1',"A House subcommittee wants her files on toxic waste dumps. It sends her a subpoena.",'November 22, 1982','A subpoena for the toxic waste files','House chamber (illustration)')
+doc('t_reagan',"Eight days later, Reagan sends her a memo. Hold back anything from open law enforcement files.",'November 30, 1982','Reagan’s order: withhold them',caption='Court opinion, Feb. 3, 1983')
+txt('DECEMBER 2, 1982','She goes in. She says no',"So she walks into that hearing, and she tells them no. The sensitive files are staying where they are.",file=B+'capitolio_2')
+add(type='votes',chamber='House of Representatives · December 16, 1982',title='Anne Gorsuch in contempt of Congress',yes=259,no=105,labels=['Yes','No'],result='Contempt',say="Two weeks later, the House votes. Two hundred fifty-nine to one hundred five. Anne Gorsuch is in contempt of Congress. And fifty-five of those votes came from Reagan's own Republicans.",menu='259 to 105')
+txt('A FIRST','No agency chief had faced it',"No head of a federal agency had ever been held in contempt before. Now, watch what the Justice Department does next.",file=B+'capitolio_3')
+txt('THE SAME DAY','Justice sued the House',"It does not take her case to a grand jury. That same day, it goes to court for her. It sues the House of Representatives.",['Prosecute her? No','Sue the House? Yes'],menu='Justice sued the House')
+txt('THE CATCH','To punish Justice, ask Justice',"That is the catch in this whole system. When Congress finds an official in contempt, it sends the case to the Justice Department. Now imagine the official is the attorney general himself.",file=B+'suprema_corte_1',menu='The catch')
+doc('t_judge',"On paper, the House was stuck. Then, in February, a judge threw the department's lawsuit out. He told both sides to stop fighting and make a deal.",'February 3, 1983','The judge: settle it',caption='Court opinion, Feb. 3, 1983')
+clip(3,'c3',"And that is when the wall cracked. The scandal at her agency kept growing, week after week. In February, the White House made a first deal to let the House see the documents. In March, it made a bigger one.",'PRESIDENT REAGAN · FILE VIDEO',None,cs=1,menu='The wall cracks')
+def f8(s): bank('casa_branca_1',s,'March 9, 1983','Anne Gorsuch resigns','The White House')
+f8("That same day, March ninth, nineteen eighty-three, Anne Gorsuch resigned.")
+txt('HER TEENAGE SON','“Why are you quitting?”',"Her teenage son was furious. You only did what the president ordered, he told her. Why are you quitting?",['“You only did what the president ordered.”'],menu='“Why are you quitting?”')
+def f9(s): bank('suprema_corte_2',s,'Today','Justice Neil Gorsuch','US Supreme Court')
+img(6,'i6',"That boy's name is Neil. Today he is Justice Neil Gorsuch, and he sits on the Supreme Court.",'Today','Justice Neil Gorsuch','Justice Neil Gorsuch',f9,menu='Her son, today')
+txt('REMEMBER THIS PART','No judge opened those files',"But remember how it ended. Nobody went to jail for refusing. No judge ordered those files open. Pressure did it. And it took almost four months.",['No jail for refusing','No court order','Almost four months'],file=B+'capitolio_1')
+# ---- Jan 3
+def f10(s): bank('plenario_camara_1',s,'January 3, 2027','The House changes hands','House chamber (illustration)')
+clip(4,'c4',"So, back to Robert Garcia. On January third, Democrats take over the House, two hundred sixty seats to one hundred seventy-five.",'OPENING DAY, JANUARY 2025 · C-SPAN',f10,cs=.5,menu='January 3')
+txt('THE DIFFERENCE','Today he asks. Soon he can order',"Today, Garcia can ask, but he can't send a subpoena. As chairman, he can. And his party already has a twenty-five page plan for this investigation.",['Now: a request','As chairman: a subpoena'],file='media/img_07.jpg')
+doc('d_staff',"To be fair to the department, it has a real case. The law promises a member of Congress access. It does not clearly promise copies for his staff.",'The department’s best argument','Access, not copies',menu='To be fair…')
+doc('d_false',"Garcia says two and a half million pages are still being held back. The department calls that categorically and unequivocally false. It says a wide search simply swept up a lot of unrelated paper.",'Page 2','“Categorically and unequivocally false”')
+bank('suprema_corte_1',"And the administration says Congress can't wipe out those privileges with a law. A judge could agree on some of that.",'The constitutional argument','Can Congress erase a privilege?','US Supreme Court')
+txt('WHAT WE DON’T KNOW','What is in that pile',"And here is what nobody outside that building can tell you: what is in the pile. It could be explosive. It could be lawyers arguing over commas.",['Explosive?','Or routine?'])
+txt('SO, CAN HE?','Not alone. And not fast',"So, can a new chairman force it open? Alone, probably not. And not fast. The gavel gives him a subpoena. It does not give him a key.",file=B+'plenario_camara_1',menu='The honest answer')
+doc('t_sue',"But he has one thing the House did not have in nineteen eighty-two. Under this new law, a member who asks and gets stonewalled can sue the attorney general, and a judge can order him to obey. That is, if the courts let the lawsuit in. They have turned members of Congress away before.",'What is new','Members can sue the attorney general',caption='Epstein Files Transparency Act II',menu='The new weapon')
+bank('capitolio_2',"As of today, we have found no report of a member using it. And he has the thing that worked last time. Public hearings, and a story that will not go away.",'What worked in 1983','Pressure','US Capitol')
+txt('WATCH THIS DATE','December 30',"So watch two dates. December thirtieth. That is when the department's answer to Madeleine Dean comes due, if it got her new request the day it was dated. The eighty-six page memo is what she asked for.",['Dean’s 7-day clock','The 86-page memo'],menu='December 30')
+txt('WATCH THIS DATE','January 3',"And January third, when the new House is sworn in. After that, the same request can come back with the word subpoena at the top.",file=B+'capitolio_3')
+add(type='us_map',title='First state to sue: Oklahoma',highlight=[{'name':'Oklahoma','color':'red','label':'OKLAHOMA','sub':'Sued December 18'}],focus=['Oklahoma','Texas','Kansas','Arkansas'],say="Or a judge could get there first. Oklahoma's attorney general, Gentner Drummond, has already sued for files about his state. And he is a Republican.",menu='A Republican sues')
+doc('d_xmas',"My take? If you are going to laugh at a man for having no power, maybe don't do it ten days before he gets some.",'Opinion','Ten days too soon')
+add(type='headline',kicker='PICK A SIDE',headline='Following the rules, or a cover-up?',choices=['The rules','A cover-up'],file=B+'capitolio_3',say="So pick a side in the comments. Is the Justice Department following the rules, or is this a cover-up?")
+doc('d_third',"The department wrote that it would welcome one more thing from Robert Garcia. Be careful what you write at Christmas. He may just make that third visit.",'Page 3','“We welcome your third visit”')
+S=[s for s in S if s]
+meta=dict(channel='Capitol Globe News',template='politics',brand='#C8102E',title='Trump’s DOJ mocked him. Next month he gets the gavel',category='Congress',published_at='2026-12-24T17:00-05:00',new_development='Dec 24 DOJ letter to Garcia; Dec 25-26 reaction',evergreen=True,date='Dec 26, 2026',music=False,captions=False,partisan=False,hook_type='contrast',target_seconds=600,ticker=['Congress overrides Epstein veto','DOJ answers Garcia on Christmas Eve'],thumb=dict(text='THEY MOCKED HIM|10 DAYS TOO SOON!',tag='CONGRESS'))
+json.dump(dict(meta=meta,scenes=S),open(os.path.join(PR,'story.json'),'w'),indent=1,ensure_ascii=False)
+w=sum(len(s['say'].split()) for s in S); print(len(S),'scenes',w,'words')
