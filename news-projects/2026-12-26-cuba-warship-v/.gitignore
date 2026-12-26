@@ -1,0 +1,9 @@
+clone_voice/
+clone_voice_orig/
+media/
+out/
+*.mp3
+*.wav
+*.jpg
+*.log
+__pycache__/

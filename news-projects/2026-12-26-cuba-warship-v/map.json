@@ -1,0 +1,787 @@
+{
+ "date": "DEC 26, 2026",
+ "tag": "WORLD",
+ "countries": {
+  "Cuba": "#C2203A",
+  "United States of America": "blue"
+ },
+ "flags": {
+  "Cuba": "cu",
+  "United States of America": "us"
+ },
+ "people": {
+  "trump": {
+   "photo": "bank:trump_serio_1",
+   "funny": "bank:trump_debochado_2",
+   "name": "TRUMP",
+   "flag": "us",
+   "color": "blue"
+  },
+  "canel": {
+   "photo": "media/img_02.jpg",
+   "funny": "media/img_02.jpg",
+   "name": "DÍAZ-CANEL",
+   "flag": "cu",
+   "color": "red"
+  }
+ },
+ "scenes": [
+  {
+   "p": 1,
+   "type": "map",
+   "l1": "US WARSHIP SEEN",
+   "l2": "OFF CUBA'S COAST",
+   "accent": "red",
+   "src": "Video filmed Dec 24, verified by Reuters · Approximate position · Map: Natural Earth",
+   "cam": [
+    {
+     "lon": -79,
+     "lat": 23.0,
+     "zoom": 6.6
+    },
+    {
+     "at": 0.8,
+     "lon": -78.6,
+     "lat": 22.9,
+     "zoom": 7.2,
+     "move": 5
+    }
+   ],
+   "highlight": [
+    {
+     "n": "Cuba",
+     "at": 0
+    },
+    {
+     "n": "United States of America",
+     "at": 0
+    }
+   ],
+   "avatars": [
+    {
+     "id": "trump",
+     "at": 0,
+     "xy": [
+      380,
+      985
+     ],
+     "d": 380
+    }
+   ],
+   "cities": [
+    {
+     "name": "US WARSHIP",
+     "ll": [
+      -76.75,
+      21.42
+     ],
+     "at": 0.1,
+     "color": "yellow",
+     "side": "right",
+     "dy": -30,
+     "size": 56
+    }
+   ],
+   "counter": {
+    "text": "7.5",
+    "at": "seven-0.2",
+    "l1": "MILES",
+    "l2": "OFF CUBA",
+    "y": 1860
+   }
+  },
+  {
+   "p": 1,
+   "from": "and#2",
+   "type": "globe",
+   "l1": "TRUMP: DECISION",
+   "l2": "WITHIN WEEKS",
+   "accent": "yellow",
+   "src": "Trump phone call with NBC News, Dec 24 · Map: NASA Blue Marble, Natural Earth",
+   "cam": [
+    {
+     "lon": -78,
+     "lat": 31,
+     "zoom": 1250,
+     "y": 1330
+    }
+   ],
+   "highlight": [
+    {
+     "n": "United States of America",
+     "at": 0
+    },
+    {
+     "n": "Cuba",
+     "at": 0
+    }
+   ],
+   "links": [
+    {
+     "from": [
+      -77,
+      38.9
+     ],
+     "to": [
+      -79.5,
+      22.0
+     ],
+     "at": "decide"
+    }
+   ],
+   "avatars": [
+    {
+     "id": "trump",
+     "at": 0.1,
+     "ll": [
+      -77,
+      38.9
+     ],
+     "off": [
+      -260,
+      -40
+     ],
+     "d": 300
+    }
+   ],
+   "bubbles": [
+    {
+     "text": "MILITARY FORCE?",
+     "at": "military",
+     "ll": [
+      -79.5,
+      22.0
+     ],
+     "off": [
+      60,
+      150
+     ],
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "type": "map",
+   "l1": "FILMED FROM",
+   "l2": "A CRUISE SHIP",
+   "src": "Passengers aboard the MS Volendam, Dec 24 (Reuters) · Approximate position",
+   "cam": [
+    {
+     "lon": -76.9,
+     "lat": 21.2,
+     "zoom": 13
+    },
+    {
+     "at": 0.3,
+     "lon": -76.85,
+     "lat": 21.2,
+     "zoom": 17,
+     "move": 3
+    }
+   ],
+   "highlight": [
+    {
+     "n": "Cuba",
+     "at": 0
+    }
+   ],
+   "cities": [
+    {
+     "name": "PLAYA COVARRUBIAS",
+     "ll": [
+      -76.8,
+      21.25
+     ],
+     "at": 0.5,
+     "side": "left",
+     "dy": 60
+    }
+   ],
+   "bubbles": [
+    {
+     "text": "CHRISTMAS EVE",
+     "at": 0.7,
+     "ll": [
+      -76.75,
+      21.42
+     ],
+     "off": [
+      -60,
+      -190
+     ],
+     "color": "yellow"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "VIDEO VERIFIED",
+     "at": "video",
+     "xy": [
+      720,
+      1830
+     ],
+     "color": "green",
+     "size": 96
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "from": "It's",
+   "type": "photo",
+   "l1": "A FLOATING BASE",
+   "l2": "FOR HELICOPTERS",
+   "media": "media/img_01.jpg",
+   "focus": [
+    0.68,
+    0.5
+   ],
+   "label": "USS Hershel \"Woody\" Williams (file photo)",
+   "highlight": [
+    "Cuba"
+   ],
+   "bgLon": -78,
+   "bgLat": 21.6,
+   "bgZoom": 7,
+   "src": "Photo: PO2 Eric Coffer / U.S. Navy, via DVIDS (public domain)",
+   "stamps": [
+    {
+     "text": "SPECIAL OPERATIONS",
+     "at": "special",
+     "color": "red",
+     "size": 92
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "type": "map",
+   "src": "FAA advisory, valid to 9 PM ET Dec 26 · Extension possible · Illustrative routes",
+   "heads": [
+    {
+     "l1": "FLIGHTS REROUTED",
+     "l2": "TO SOUTH FLORIDA"
+    },
+    {
+     "at": "advisory",
+     "l1": "THE ONLY REASON",
+     "l2": "GIVEN: TWO WORDS",
+     "accent": "red"
+    }
+   ],
+   "cam": [
+    {
+     "lon": -79.6,
+     "lat": 25.0,
+     "zoom": 8.5
+    }
+   ],
+   "highlight": [
+    {
+     "n": "United States of America",
+     "at": 0
+    },
+    {
+     "n": "Cuba",
+     "at": 0
+    }
+   ],
+   "cities": [
+    {
+     "name": "MIAMI",
+     "ll": [
+      -80.29,
+      25.79
+     ],
+     "at": 0.2,
+     "side": "left",
+     "color": "yellow"
+    }
+   ],
+   "routes": [
+    {
+     "from": [
+      -74.5,
+      23.2
+     ],
+     "to": [
+      -80.29,
+      25.79
+     ],
+     "at": 0.7,
+     "color": "yellow",
+     "lift": 0.3
+    },
+    {
+     "from": [
+      -74.2,
+      27.6
+     ],
+     "to": [
+      -80.29,
+      25.79
+     ],
+     "at": 1.1,
+     "color": "yellow",
+     "lift": 0.25
+    },
+    {
+     "from": [
+      -84.6,
+      23.6
+     ],
+     "to": [
+      -80.29,
+      25.79
+     ],
+     "at": 1.5,
+     "color": "yellow",
+     "lift": -0.25
+    }
+   ],
+   "bubbles": [
+    {
+     "text": "UNTIL AT LEAST\n9 PM ET TONIGHT",
+     "at": "nine",
+     "xy": [
+      980,
+      960
+     ],
+     "color": "white"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "SPECIAL OPERATIONS",
+     "at": "special",
+     "xy": [
+      720,
+      1850
+     ],
+     "color": "red",
+     "size": 104
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "type": "map",
+   "l1": "BUT NO PROVEN",
+   "l2": "LINK TO CUBA",
+   "accent": "green",
+   "src": "Similar reroutes since about Dec 20 (CiberCuba); no US official has tied them to Cuba",
+   "cam": [
+    {
+     "lon": -79.0,
+     "lat": 23.9,
+     "zoom": 8.0
+    }
+   ],
+   "highlight": [
+    {
+     "n": "United States of America",
+     "at": 0
+    },
+    {
+     "n": "Cuba",
+     "at": 0
+    }
+   ],
+   "cities": [
+    {
+     "name": "MIAMI",
+     "ll": [
+      -80.29,
+      25.79
+     ],
+     "at": 0.1,
+     "side": "left",
+     "color": "yellow"
+    },
+    {
+     "name": "WARSHIP",
+     "ll": [
+      -76.75,
+      21.42
+     ],
+     "at": 0.1,
+     "color": "yellow",
+     "dy": -20
+    }
+   ],
+   "links": [
+    {
+     "from": [
+      -80.29,
+      25.79
+     ],
+     "to": [
+      -76.75,
+      21.42
+     ],
+     "at": "Similar",
+     "cross": "tied"
+    }
+   ],
+   "bubbles": [
+    {
+     "text": "IN PLACE FOR DAYS",
+     "at": "days",
+     "xy": [
+      990,
+      960
+     ],
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "type": "globe",
+   "src": "ABC News, The Hill; US Southern Command: \"maritime and amphibious training\" · Illustrative route",
+   "heads": [
+    {
+     "l1": "MARINES HEADED",
+     "l2": "TO GUANTANAMO"
+    },
+    {
+     "at": "military-0.2",
+     "l1": "THE MILITARY",
+     "l2": "SAYS: TRAINING",
+     "accent": "green"
+    }
+   ],
+   "cam": [
+    {
+     "lon": -76,
+     "lat": 29,
+     "zoom": 1350,
+     "y": 1330
+    },
+    {
+     "at": "Marines",
+     "lon": -75.6,
+     "lat": 24.5,
+     "zoom": 1900,
+     "y": 1330,
+     "move": 2.5
+    }
+   ],
+   "highlight": [
+    {
+     "n": "United States of America",
+     "at": 0
+    },
+    {
+     "n": "Cuba",
+     "at": 0
+    }
+   ],
+   "routes": [
+    {
+     "from": [
+      -77.3,
+      34.6
+     ],
+     "to": [
+      -75.15,
+      19.9
+     ],
+     "at": "Marines",
+     "dur": 1.6,
+     "color": "yellow"
+    }
+   ],
+   "cities": [
+    {
+     "name": "GUANTANAMO BAY",
+     "ll": [
+      -75.15,
+      19.9
+     ],
+     "at": "Guantanamo",
+     "side": "left",
+     "dy": 60,
+     "color": "yellow"
+    }
+   ],
+   "bubbles": [
+    {
+     "text": "SEVERAL HUNDRED\nTROOPS",
+     "at": "hundred",
+     "xy": [
+      360,
+      1010
+     ],
+     "color": "white"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "\"TRAINING\"",
+     "at": "training",
+     "xy": [
+      720,
+      1870
+     ],
+     "color": "green",
+     "size": 120
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "type": "doc",
+   "bgLon": -79,
+   "bgLat": 22,
+   "bgZoom": 6,
+   "highlight": [
+    "Cuba"
+   ],
+   "l1": "PENTAGON PLANS",
+   "l2": "WERE UPDATED",
+   "accent": "red",
+   "title": "ABC NEWS REPORT",
+   "sub": "CITING US OFFICIALS",
+   "src": "ABC News, citing US officials",
+   "rows": [
+    {
+     "text": "TOP OFFICIALS MET",
+     "sub": "WEEK BEFORE CHRISTMAS",
+     "at": "top"
+    },
+    {
+     "text": "CUBA PLANS",
+     "sub": "FOR A POSSIBLE OPERATION",
+     "badge": "UPDATED",
+     "color": "red",
+     "at": "update"
+    },
+    {
+     "text": "IMMINENT?",
+     "sub": "SAYS ONE US OFFICIAL",
+     "badge": "NOT A SIGN",
+     "color": "green",
+     "at": "One"
+    }
+   ]
+  },
+  {
+   "p": 7,
+   "type": "quote",
+   "id": "trump",
+   "l1": "SO WHAT'S",
+   "l2": "THE REASON?",
+   "highlight": [
+    "Cuba",
+    "United States of America"
+   ],
+   "bgLon": -79,
+   "bgLat": 24,
+   "bgZoom": 5,
+   "where": "TO NBC NEWS, BY PHONE · DEC 24",
+   "quote": "*We* *don't* *know* if they are making weapons or anything, but we'll figure it out.",
+   "src": "Trump phone call with NBC News, Dec 24, 2026 · File photo"
+  },
+  {
+   "p": 8,
+   "type": "map",
+   "src": "Wall Street Journal, Dec 25 · Illustrative radar · Map: Natural Earth",
+   "heads": [
+    {
+     "l1": "CUBA IS",
+     "l2": "GETTING READY",
+     "accent": "red"
+    },
+    {
+     "at": "schoolchildren",
+     "l1": "KIDS PRACTICE",
+     "l2": "TAKING COVER"
+    }
+   ],
+   "cam": [
+    {
+     "lon": -76,
+     "lat": 20.6,
+     "zoom": 13
+    },
+    {
+     "at": "In",
+     "lon": -75.35,
+     "lat": 20.35,
+     "zoom": 19,
+     "move": 1.6
+    }
+   ],
+   "highlight": [
+    {
+     "n": "Cuba",
+     "at": 0
+    }
+   ],
+   "radar": {
+    "color": "red"
+   },
+   "cities": [
+    {
+     "name": "GUANTANAMO",
+     "ll": [
+      -75.21,
+      20.14
+     ],
+     "at": "Guantanamo",
+     "side": "left",
+     "color": "yellow",
+     "size": 56
+    },
+    {
+     "name": "US BASE",
+     "ll": [
+      -75.15,
+      19.9
+     ],
+     "at": "Guantanamo+0.5",
+     "dy": 40,
+     "color": "white"
+    }
+   ],
+   "bubbles": [
+    {
+     "text": "SIRENS IN\nTHE MORNING",
+     "at": "sirens",
+     "xy": [
+      380,
+      1010
+     ],
+     "color": "red"
+    },
+    {
+     "text": "UNDER\nTHEIR DESKS",
+     "at": "under",
+     "xy": [
+      1060,
+      1010
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "p": 9,
+   "type": "quote",
+   "id": "canel",
+   "l1": "CUBA'S PRESIDENT",
+   "l2": "ANSWERS BACK",
+   "accent": "red",
+   "highlight": [
+    "Cuba"
+   ],
+   "bgLon": -79,
+   "bgLat": 21.6,
+   "bgZoom": 7,
+   "where": "ON X · DEC 24 (TRANSLATED)",
+   "quote": "We have achieved high levels of *combat* *readiness,* but we must continue to step up our preparedness.",
+   "src": "Miguel Díaz-Canel on X, Dec 24, 2026 · Photo: Kremlin.ru, CC BY 4.0 (file photo)"
+  },
+  {
+   "p": 10,
+   "type": "globe",
+   "l1": "WHERE IT STANDS",
+   "l2": "THIS MORNING",
+   "accent": "green",
+   "src": "As of Dec 26, 6 AM ET · Defense official to ABC News: \"routine\"",
+   "cam": [
+    {
+     "lon": -78,
+     "lat": 27,
+     "zoom": 1150,
+     "y": 1330
+    }
+   ],
+   "highlight": [
+    {
+     "n": "United States of America",
+     "at": 0
+    },
+    {
+     "n": "Cuba",
+     "at": 0
+    }
+   ],
+   "cities": [
+    {
+     "name": "HAVANA",
+     "ll": [
+      -82.38,
+      23.13
+     ],
+     "side": "left",
+     "at": 0.2
+    },
+    {
+     "name": "WASHINGTON",
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "at": 0.3,
+     "color": "yellow"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "NO ATTACK ANNOUNCED",
+     "at": "no",
+     "xy": [
+      720,
+      1640
+     ],
+     "color": "green",
+     "size": 96
+    },
+    {
+     "text": "\"ROUTINE\"",
+     "at": "routine",
+     "xy": [
+      720,
+      1860
+     ],
+     "color": "yellow",
+     "size": 120
+    }
+   ]
+  },
+  {
+   "p": 11,
+   "type": "question",
+   "l1": "WARSHIP FIRST,",
+   "l2": "REASON LATER?",
+   "photo": "bank:trump_sorrindo_4",
+   "highlight": [
+    "Cuba",
+    "United States of America"
+   ],
+   "bgLon": -79,
+   "bgLat": 24,
+   "bgZoom": 5,
+   "src": "Closing take: opinion · Photos: channel bank; Kremlin.ru (CC BY 4.0)",
+   "buttons": [
+    {
+     "text": "ACT",
+     "at": "act",
+     "color": "red"
+    },
+    {
+     "text": "STAY OUT",
+     "at": "stay",
+     "color": "blue"
+    }
+   ],
+   "sides": [
+    "trump",
+    "canel"
+   ]
+  }
+ ]
+}
