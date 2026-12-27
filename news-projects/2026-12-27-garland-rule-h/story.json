@@ -1,0 +1,708 @@
+{
+ "meta": {
+  "channel": "Capitol Globe News",
+  "template": "politics",
+  "brand": "#C8102E",
+  "title": "The rule that stopped Obama now faces Trump",
+  "category": "Congress",
+  "published_at": "2026-12-27T06:10-05:00",
+  "new_development": "Dec 27 Washington Post: Trump’s reshaping of the judiciary winding down; Dec 23 Politico: Schumer on Supreme Court picks",
+  "evergreen": true,
+  "date": "Dec 27, 2026",
+  "music": false,
+  "captions": false,
+  "partisan": false,
+  "hook_type": "contrast",
+  "target_seconds": 600,
+  "ticker": [
+   "Senate flips January 3",
+   "Trump reaches 313 judges"
+  ],
+  "thumb": {
+   "text": "293 DAYS FOR OBAMA|748 FOR TRUMP?",
+   "tag": "CONGRESS"
+  }
+ },
+ "scenes": [
+  {
+   "type": "video",
+   "file": "media/clip_00.mp4",
+   "sound": true,
+   "say": "",
+   "clip_start": 0.0,
+   "hold": 5.3,
+   "kicker": "SEN. MITCH McCONNELL · SENATE FLOOR · MARCH 16, 2016",
+   "headline": "“Give the people a voice in the filling of this vacancy.”",
+   "request": "COLD OPEN, WITH SOUND, 5-10 s: McConnell on the Senate floor, March 16 2016: \"Give the people a voice in the filling of this vacancy.\""
+  },
+  {
+   "type": "collage",
+   "file": "bank:suprema_corte_2",
+   "people": [
+    {
+     "file": "bank:schumer_sorrindo_1"
+    },
+    {
+     "file": "bank:trump_serio_4"
+    }
+   ],
+   "kicker": "JANUARY 3, 2027",
+   "headline": "The rule that stopped Obama now *faces Trump*",
+   "credit": "Illustration · file photos",
+   "menu_bait": [
+    "Sealed envelope",
+    "Halftime show"
+   ],
+   "say": "That was Mitch McConnell in March of twenty sixteen. President Obama had just picked a judge for the Supreme Court. McConnell made sure that judge never got a hearing."
+  },
+  {
+   "type": "stat",
+   "value": 293,
+   "label": "days without a hearing",
+   "sub": "Merrick Garland’s nomination, 2016–17",
+   "menu": "293 days",
+   "say": "The nomination sat there for two hundred ninety-three days. Then it died."
+  },
+  {
+   "type": "photo",
+   "file": "bank:capitolio_3",
+   "kicker": "Sunday, January 3, 2027",
+   "headline": "His last day. Their first",
+   "caption": "US Capitol (file photo)",
+   "focus_point": [
+    0.5,
+    0.4
+   ],
+   "say": "Now McConnell is retiring. His last day is January third. And that same day, Democrats take over the Senate."
+  },
+  {
+   "type": "photo",
+   "file": "bank:schumer_sorrindo_1",
+   "kicker": "The next majority leader",
+   "headline": "Now it belongs to Schumer",
+   "caption": "Chuck Schumer (file photo)",
+   "focus_point": [
+    0.5,
+    0.3
+   ],
+   "say": "So the power he used against Obama goes to Chuck Schumer."
+  },
+  {
+   "type": "bars",
+   "title": "How long could he wait?",
+   "sub": "Days · Trump: Jan. 3, 2027 to Jan. 20, 2029",
+   "items": [
+    {
+     "label": "Garland waited",
+     "value": 293
+    },
+    {
+     "label": "Trump has left",
+     "value": 748,
+     "highlight": true
+    }
+   ],
+   "menu": "748 days",
+   "say": "And the president on the other end is Donald Trump. After that day, he still has seven hundred forty-eight days in office."
+  },
+  {
+   "type": "headline",
+   "kicker": "THE COURT",
+   "headline": "Ages 78 and 76",
+   "say": "The two oldest justices on the court are Clarence Thomas, seventy-eight, and Samuel Alito, seventy-six. Both are conservatives.",
+   "items": [
+    "Clarence Thomas: 78",
+    "Samuel Alito: 76"
+   ],
+   "file": "bank:suprema_corte_1",
+   "menu": "78 and 76"
+  },
+  {
+   "type": "headline",
+   "kicker": "THE QUESTION",
+   "headline": "Can Schumer do it to Trump?",
+   "say": "So here is the question. If one of those chairs goes empty, can Schumer do to Trump what McConnell did to Obama? And could he do it for two whole years?",
+   "file": "bank:plenario_senado_1",
+   "menu": "Can he do it?"
+  },
+  {
+   "type": "document",
+   "layout_h": "below",
+   "file": "media/q_voice.png",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "March 16, 2016",
+   "headline": "Remember this word: “voice”",
+   "caption": "Original wording, set for the screen",
+   "say": "Keep one word from that clip in your head. Voice. We will come back to it."
+  },
+  {
+   "type": "us_map",
+   "title": "February 13, 2016: a ranch in West Texas",
+   "highlight": [
+    {
+     "name": "Texas",
+     "color": "red",
+     "label": "TEXAS",
+     "sub": "Cibolo Creek Ranch"
+    }
+   ],
+   "focus": [
+    "Texas",
+    "New Mexico",
+    "Oklahoma",
+    "Louisiana"
+   ],
+   "menu": "A ranch in Texas",
+   "say": "It starts on a Saturday, February thirteenth, twenty sixteen, at a hunting ranch in West Texas. Justice Antonin Scalia is found dead."
+  },
+  {
+   "type": "photo",
+   "file": "media/img_01.jpg",
+   "request": "Photo of Justice Antonin Scalia, official Supreme Court portrait",
+   "kicker": "Justice Antonin Scalia",
+   "headline": "A Reagan justice. An Obama vacancy",
+   "caption": "Justice Antonin Scalia (file photo)",
+   "credit": "Supreme Court of the United States",
+   "focus_point": [
+    0.5,
+    0.3
+   ],
+   "say": "Scalia was the most famous conservative on the court. Ronald Reagan put him there thirty years earlier. And Obama had eleven months left to replace him.",
+   "menu": "Scalia’s empty chair"
+  },
+  {
+   "type": "document",
+   "layout_h": "side",
+   "file": "media/q_new.png",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "The same day",
+   "headline": "“Not until we have a new president”",
+   "caption": "Statement, Feb. 13, 2016",
+   "say": "But within hours, before Obama had named anyone, McConnell put out a statement. This vacancy, he wrote, should not be filled until we have a new president.",
+   "menu": "The statement"
+  },
+  {
+   "type": "photo",
+   "file": "media/img_02.jpg",
+   "request": "Photo of Sen. Mitch McConnell, official portrait or official event",
+   "kicker": "Mitch McConnell, R-Kentucky",
+   "headline": "He won his first race by about 5,000 votes",
+   "caption": "Sen. Mitch McConnell (file photo)",
+   "credit": "Office of Sen. McConnell",
+   "focus_point": [
+    0.5,
+    0.3
+   ],
+   "say": "Who could say that to a president? A man who had polio as a small child in Alabama. A man who won his first Senate race, in Kentucky, by about five thousand votes.",
+   "menu": "Who is McConnell?"
+  },
+  {
+   "type": "votes",
+   "chamber": "US Senate · 2016",
+   "title": "McConnell’s majority",
+   "yes": 46,
+   "no": 54,
+   "labels": [
+    "Democrats and allies",
+    "Republicans"
+   ],
+   "result": "Republican majority",
+   "say": "And by twenty sixteen, he was majority leader. Fifty-four Republicans, forty-six on the other side. He decided what came up for a vote. And what did not."
+  },
+  {
+   "type": "video",
+   "file": "media/clip_01.mp4",
+   "request": "10-15 s, muted: President Obama and Merrick Garland in the Rose Garden, March 16 2016 (White House archive video)",
+   "kicker": "THE ROSE GARDEN · MARCH 16, 2016",
+   "headline": "Obama picks Merrick Garland",
+   "clip_start": 15.5,
+   "say": "A month later, Obama walked into the Rose Garden with his pick. Merrick Garland, sixty-three, the chief judge of a powerful appeals court in Washington.",
+   "menu": "Obama’s pick"
+  },
+  {
+   "type": "video",
+   "file": "media/clip_01.mp4",
+   "request": "Obama speaking, same clip",
+   "kicker": "March 16, 2016",
+   "headline": "“Neither should a senator”",
+   "clip_start": 0.3,
+   "say": "Obama said presidents do not stop working in the final year of their term, and neither should a senator."
+  },
+  {
+   "type": "document",
+   "layout_h": "side",
+   "file": "media/q_consent.png",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "McConnell’s answer",
+   "headline": "“Withhold its consent”",
+   "caption": "Senate floor, March 16, 2016",
+   "say": "That same day, McConnell gave his answer on the Senate floor. The president has the right to nominate. And the Senate, he said, has the right to withhold its consent.",
+   "menu": "The answer"
+  },
+  {
+   "type": "headline",
+   "kicker": "NOT A “NO” VOTE",
+   "headline": "No hearing. No vote. Nothing",
+   "say": "Notice what he did not do. He did not hold a vote and beat Garland. There was no hearing. There was no vote. There was nothing.",
+   "items": [
+    "No hearing",
+    "No committee vote",
+    "No floor vote"
+   ],
+   "file": "media/wide_garland.jpg",
+   "menu": "The trick"
+  },
+  {
+   "type": "photo",
+   "file": "bank:capitolio_2",
+   "kicker": "Coming up · 2021",
+   "headline": "When would he do it again?",
+   "caption": "US Capitol (file photo)",
+   "focus_point": [
+    0.5,
+    0.4
+   ],
+   "say": "This is Capitol Globe News. Subscribe, because five years later McConnell was asked when he would do it again, and his answer could be a problem for Trump.",
+   "menu": "He said it again"
+  },
+  {
+   "type": "document",
+   "layout_h": "side",
+   "file": "media/q_proud.png",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "August 6, 2016",
+   "headline": "“One of my proudest moments”",
+   "caption": "As quoted by CBS News",
+   "say": "That August, back home in Kentucky, he bragged about it. One of my proudest moments, he said, was looking Barack Obama in the eye and telling him, you will not fill the Supreme Court vacancy.",
+   "menu": "His proudest moment"
+  },
+  {
+   "type": "photo",
+   "file": "bank:trump_discursando_1",
+   "kicker": "November 2016",
+   "headline": "The bet pays off",
+   "caption": "Donald Trump (file photo)",
+   "focus_point": [
+    0.5,
+    0.4
+   ],
+   "say": "Then, in November, Donald Trump won the White House. McConnell's bet had paid off."
+  },
+  {
+   "type": "headline",
+   "kicker": "LOOK AT THE DATE",
+   "headline": "January 3, 2017",
+   "say": "And Garland's nomination ran out with that Congress. The date was January third, twenty seventeen. So when Schumer's Democrats take over, it will be ten years to the day.",
+   "items": [
+    "January 3, 2017: Garland’s nomination expires",
+    "January 3, 2027: Democrats take over"
+   ],
+   "menu": "Ten years to the day"
+  },
+  {
+   "type": "photo",
+   "file": "media/img_04.jpg",
+   "request": "Photo of Justice Neil Gorsuch, official Supreme Court portrait",
+   "kicker": "April 2017",
+   "headline": "Trump fills the seat",
+   "caption": "Justice Neil Gorsuch (file photo)",
+   "credit": "Franz Jantzen, Supreme Court",
+   "focus_point": [
+    0.5,
+    0.3
+   ],
+   "say": "Trump gave the seat to Neil Gorsuch. Democrats tried to block him with a filibuster. So Republicans changed the rule.",
+   "menu": "The seat goes to…"
+  },
+  {
+   "type": "votes",
+   "chamber": "US Senate · April 7, 2017",
+   "title": "Neil Gorsuch, Supreme Court",
+   "yes": 54,
+   "no": 45,
+   "labels": [
+    "Yes",
+    "No"
+   ],
+   "result": "Confirmed",
+   "say": "From then on, a simple majority was enough to put someone on the Supreme Court. Gorsuch got fifty-four votes."
+  },
+  {
+   "type": "headline",
+   "kicker": "THE OTHER SIDE OF IT",
+   "headline": "A majority can also say no",
+   "say": "But think about that for a second. If a simple majority is enough to say yes, then a simple majority is enough to say no.",
+   "items": [
+    "Enough to say yes",
+    "Enough to say no"
+   ],
+   "file": "bank:capitolio_1"
+  },
+  {
+   "type": "photo",
+   "file": "media/img_05.jpg",
+   "request": "Photo of Justice Amy Coney Barrett, official Supreme Court portrait",
+   "kicker": "September 2020",
+   "headline": "This time, he didn’t wait",
+   "caption": "Justice Amy Coney Barrett (file photo)",
+   "credit": "Supreme Court of the United States",
+   "focus_point": [
+    0.5,
+    0.3
+   ],
+   "say": "Now jump to twenty twenty. Justice Ruth Bader Ginsburg dies in September, weeks before an election. And this time, McConnell does not wait for the voters.",
+   "menu": "2020: no waiting"
+  },
+  {
+   "type": "votes",
+   "chamber": "US Senate · October 26, 2020",
+   "title": "Amy Coney Barrett, Supreme Court",
+   "yes": 52,
+   "no": 48,
+   "labels": [
+    "Yes",
+    "No"
+   ],
+   "result": "Confirmed",
+   "say": "Amy Coney Barrett is confirmed fifty-two to forty-eight. Eight days before the election."
+  },
+  {
+   "type": "headline",
+   "kicker": "HIS EXPLANATION",
+   "headline": "“The same party”",
+   "say": "Democrats called it hypocrisy. McConnell said no, there was one big difference. In twenty twenty, the Senate and the president were from the same party.",
+   "items": [
+    "2016: different parties",
+    "2020: same party"
+   ],
+   "file": "bank:capitolio_3"
+  },
+  {
+   "type": "document",
+   "layout_h": "side",
+   "file": "media/q_unlikely.png",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "June 14, 2021",
+   "headline": "“I don’t think either party…”",
+   "caption": "The Hugh Hewitt Show",
+   "say": "Then came June of twenty twenty-one, and that interview. What if a seat opened in twenty twenty-four, with a Republican Senate and a Democratic president? Highly unlikely, he said. In an election year, he didn't think either party would.",
+   "menu": "“Either party”"
+  },
+  {
+   "type": "headline",
+   "kicker": "READ IT AGAIN",
+   "headline": "Either party",
+   "say": "Either party. That line could be a problem for Trump. He meant election years. But on January third, the Senate and the president are from different parties again.",
+   "items": [
+    "President: Republican",
+    "Senate: Democratic"
+   ],
+   "file": "bank:casa_branca_1"
+  },
+  {
+   "type": "votes",
+   "chamber": "US Senate · January 3, 2027",
+   "title": "The new Senate",
+   "yes": 56,
+   "no": 44,
+   "labels": [
+    "Democrats and allies",
+    "Republicans"
+   ],
+   "result": "Majority",
+   "menu": "56 to 44",
+   "say": "This November, Democrats won the Senate. Fifty-six to forty-four. Bigger than the majority McConnell used against Garland."
+  },
+  {
+   "type": "quote",
+   "speaker": "Chuck Schumer",
+   "role": "Senate Democratic leader · November 5, 2026",
+   "avatar": "bank:schumer_sorrindo_1",
+   "avatar_focus": [
+    0.5,
+    0.28
+   ],
+   "text": "The bottom line is we’re not going to allow a right-winger on the court.",
+   "say": "Two days after the election, Schumer told the Associated Press, quote, the bottom line is we're not going to allow a right-winger on the court.",
+   "menu": "“The bottom line”"
+  },
+  {
+   "type": "photo",
+   "file": "bank:plenario_senado_1",
+   "kicker": "The question he skipped",
+   "headline": "“Schumer would not say”",
+   "caption": "US Senate chamber (file photo)",
+   "focus_point": [
+    0.5,
+    0.4
+   ],
+   "say": "And then there is the big question. Would he hold a seat open until after the twenty twenty-eight election? Schumer would not say.",
+   "menu": "He would not say"
+  },
+  {
+   "type": "document",
+   "layout_h": "side",
+   "file": "media/q_trump.png",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "December 8, 2026",
+   "headline": "“IMMEDIATELY”",
+   "caption": "Trump on Truth Social",
+   "say": "Trump knew the clock was running. On December eighth he posted that the Senate must get all of his judges approved. Immediately.",
+   "menu": "“IMMEDIATELY”"
+  },
+  {
+   "type": "photo",
+   "file": "bank:capitolio_1",
+   "kicker": "December 16, 2026",
+   "headline": "The farewell",
+   "caption": "US Capitol (file photo)",
+   "focus_point": [
+    0.5,
+    0.4
+   ],
+   "say": "Eight days later, McConnell came to the Capitol to see his official portrait unveiled. He is eighty-four now, and he was in a wheelchair. Brett Kavanaugh came. Trump did not.",
+   "menu": "The farewell"
+  },
+  {
+   "type": "photo",
+   "file": "bank:plenario_senado_1",
+   "kicker": "SENATE FLOOR · DECEMBER 20 · 2:50 A.M.",
+   "headline": "One last judge",
+   "caption": "US Senate chamber (file photo)",
+   "focus_point": [
+    0.5,
+    0.4
+   ],
+   "say": "And that weekend, Republicans kept the Senate open through the night. At two fifty in the morning, they confirmed one last judge. Todd Butler, for an appeals court. Fifty-one to forty-seven.",
+   "menu": "2:50 in the morning"
+  },
+  {
+   "type": "bars",
+   "title": "Trump’s confirmed judges, two terms",
+   "sub": "About one in three federal judges",
+   "items": [
+    {
+     "label": "Lower courts",
+     "value": 310
+    },
+    {
+     "label": "Supreme Court",
+     "value": 3,
+     "highlight": true
+    }
+   ],
+   "say": "That made three hundred thirteen judges for Trump over two terms. About one of every three federal judges in the country. Three of them are on the Supreme Court.",
+   "menu": "313 judges"
+  },
+  {
+   "type": "headline",
+   "kicker": "AFTER JANUARY 3",
+   "headline": "Every new judge needs Democrats",
+   "say": "After January third, he needs Democrats for every new one. So has a Senate like this ever said yes to a president like that? Yes. And you know the name.",
+   "file": "bank:capitolio_1",
+   "menu": "You know the name"
+  },
+  {
+   "type": "photo",
+   "file": "media/img_07.jpg",
+   "request": "Photo of Justice Clarence Thomas, official Supreme Court portrait",
+   "kicker": "October 1991",
+   "headline": "The nominee: Clarence Thomas",
+   "caption": "Justice Clarence Thomas (file photo)",
+   "credit": "U.S. government",
+   "focus_point": [
+    0.5,
+    0.3
+   ],
+   "say": "October, nineteen ninety-one. A Republican president, George H. W. Bush. A Democratic Senate. And a nominee who divided the whole country. Clarence Thomas.",
+   "menu": "October 1991"
+  },
+  {
+   "type": "votes",
+   "chamber": "US Senate · October 15, 1991",
+   "title": "Clarence Thomas, Supreme Court",
+   "yes": 52,
+   "no": 48,
+   "labels": [
+    "Yes",
+    "No"
+   ],
+   "result": "Confirmed",
+   "say": "Democrats could have stopped him. Instead they gave him a vote, and eleven of them voted yes. He got in, fifty-two to forty-eight."
+  },
+  {
+   "type": "headline",
+   "kicker": "35 YEARS AGO",
+   "headline": "It has not happened since",
+   "say": "No president since then has put a justice on the court with the other party running the Senate. The last one to get that yes is one of the two men everybody is watching now.",
+   "file": "bank:suprema_corte_1",
+   "menu": "The last yes"
+  },
+  {
+   "type": "document",
+   "layout_h": "side",
+   "file": "media/q_wait.png",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "The Republican argument",
+   "headline": "2027 is not an election year",
+   "caption": "The Hugh Hewitt Show, June 14, 2021",
+   "say": "To be fair to Trump's side, their best argument comes from McConnell too. His rule was about election years. When he was asked about twenty twenty-three, the year before an election, he only said, we'd have to wait and see.",
+   "menu": "To be fair…"
+  },
+  {
+   "type": "headline",
+   "kicker": "THE DIFFERENCE",
+   "headline": "Ten months, or two years",
+   "say": "And twenty twenty-seven is not an election year either. Garland waited less than ten months. Holding a seat for two years would go much further than McConnell ever did.",
+   "items": [
+    "Garland: 293 days",
+    "Trump’s time left: 748 days"
+   ],
+   "file": "bank:salao_oval_2"
+  },
+  {
+   "type": "document",
+   "layout_h": "side",
+   "file": "media/q_kaine.png",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "Inside the party",
+   "headline": "“Not a ‘no’ on everybody”",
+   "caption": "As quoted by Politico",
+   "say": "Democrats are not all in the same place, either. Tim Kaine of Virginia says he will go case by case. I'm not a no on everybody, he said.",
+   "menu": "Not a “no”"
+  },
+  {
+   "type": "headline",
+   "kicker": "WHAT WE DON’T KNOW",
+   "headline": "There is no empty chair",
+   "say": "And here is the big one. There is no empty chair. Alito has said he is staying for this term. Thomas has not announced anything. This whole fight may never happen.",
+   "items": [
+    "Alito: staying this term",
+    "Thomas: no announcement"
+   ],
+   "file": "bank:suprema_corte_2",
+   "menu": "No empty chair"
+  },
+  {
+   "type": "headline",
+   "kicker": "SO, CAN HE?",
+   "headline": "Yes. He can just wait",
+   "say": "So, can Schumer do it? Yes. The Constitution says the Senate must consent. It does not give the Senate a deadline. He would not even need a vote. He could just wait, like McConnell did.",
+   "file": "media/wide_schumer.jpg",
+   "menu": "The honest answer"
+  },
+  {
+   "type": "headline",
+   "kicker": "FOR TWO YEARS?",
+   "headline": "Nobody has tried that",
+   "say": "For two years? Legally, nothing stops him. Politically, nobody in modern times has tried it. Scalia's chair was empty for four hundred twenty-two days, and that was the longest since the Civil War era.",
+   "items": [
+    "Scalia’s seat: 422 days",
+    "The longest since the Civil War era"
+   ],
+   "file": "bank:plenario_senado_1",
+   "menu": "422 days"
+  },
+  {
+   "type": "photo",
+   "file": "bank:trump_discutindo_1",
+   "kicker": "Trump’s way out",
+   "headline": "A compromise, or a shortcut",
+   "caption": "Donald Trump (file photo)",
+   "focus_point": [
+    0.5,
+    0.4
+   ],
+   "say": "Trump would have two ways out. He could pick somebody Democrats can live with. Or he could wait for the Senate to leave town, and appoint a temporary justice without it.",
+   "menu": "Trump’s shortcut"
+  },
+  {
+   "type": "document",
+   "layout_h": "side",
+   "file": "media/q_session.png",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "The 2014 ruling",
+   "headline": "The shortcut has a lock",
+   "caption": "NLRB v. Noel Canning, 2014",
+   "say": "But the Supreme Court made that shortcut very narrow in twenty fourteen. The Senate, it said, is in session when it says it is. And in January, Democrats will be the ones saying it."
+  },
+  {
+   "type": "headline",
+   "kicker": "WATCH THIS DATE",
+   "headline": "January 3, noon",
+   "say": "So watch two dates. The first is January third, at noon. That is when the old Senate ends and the new one begins.",
+   "items": [
+    "The old Senate ends",
+    "56 to 44"
+   ],
+   "file": "bank:capitolio_3",
+   "menu": "January 3, noon"
+  },
+  {
+   "type": "headline",
+   "kicker": "WATCH THIS DATE",
+   "headline": "Late June",
+   "say": "The second is late June, when the court usually finishes its work for the year. That is when justices often say they are leaving. If one of them does, this story stops being a what-if.",
+   "file": "bank:suprema_corte_1",
+   "menu": "Late June"
+  },
+  {
+   "type": "headline",
+   "kicker": "OPINION",
+   "headline": "He was a very good teacher",
+   "say": "My take? McConnell taught Washington that the only rule is who has the votes. He was a very good teacher. And the other side was in the room, taking notes.",
+   "file": "media/wide_mcconnell.jpg"
+  },
+  {
+   "type": "headline",
+   "kicker": "PICK A SIDE",
+   "headline": "A vote for Trump’s pick, or the Garland treatment?",
+   "choices": [
+    "Give him a vote",
+    "Make him wait"
+   ],
+   "file": "bank:suprema_corte_2",
+   "say": "So pick a side in the comments. If a seat opens next year, should Schumer give Trump's pick a vote? Or should Trump get the Garland treatment?"
+  },
+  {
+   "type": "document",
+   "layout_h": "below",
+   "file": "media/q_voice.png",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "March 16, 2016",
+   "headline": "“Give the people a voice”",
+   "caption": "Original wording, set for the screen",
+   "say": "Ten years ago, Mitch McConnell told the Senate to give the people a voice. This November, they used it."
+  }
+ ]
+}
