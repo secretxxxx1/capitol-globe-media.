@@ -1,0 +1,728 @@
+{
+ "date": "DEC 27, 2026",
+ "tag": "IMMIGRATION",
+ "states": true,
+ "countries": {
+  "United States of America": "blue",
+  "Somalia": "#35A7E8",
+  "Somaliland": "#35A7E8",
+  "Minnesota": "yellow"
+ },
+ "flags": {
+  "Somalia": "so",
+  "United States of America": "us"
+ },
+ "people": {
+  "trump": {
+   "photo": "bank:trump_serio_3",
+   "funny": "bank:trump_debochado_1",
+   "name": "TRUMP",
+   "flag": "us",
+   "color": "blue"
+  }
+ },
+ "scenes": [
+  {
+   "p": 1,
+   "type": "globe",
+   "l1": "TRUMP TO BAN",
+   "l2": "CASH TO SOMALIA",
+   "accent": "red",
+   "src": "Trump on Truth Social, Dec 27 · Illustrative route · Globe: NASA Blue Marble",
+   "cam": [
+    {
+     "lon": -12,
+     "lat": 24,
+     "zoom": 640,
+     "y": 1340
+    }
+   ],
+   "highlight": [
+    {
+     "n": "United States of America",
+     "at": 0
+    },
+    {
+     "n": "Somalia",
+     "at": 0
+    },
+    {
+     "n": "Somaliland",
+     "at": 0
+    }
+   ],
+   "avatars": [
+    {
+     "id": "trump",
+     "at": 0,
+     "xy": [
+      430,
+      1690
+     ],
+     "d": 440
+    }
+   ],
+   "routes": [
+    {
+     "from": [
+      -77,
+      38.9
+     ],
+     "to": [
+      45.3,
+      2.05
+     ],
+     "at": "money",
+     "dur": 1.0,
+     "color": "yellow"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "BANNED?",
+     "at": "Somalia",
+     "xy": [
+      1010,
+      1790
+     ]
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "from": "Sunday's",
+   "type": "map",
+   "l1": "FAMILIES THERE",
+   "l2": "LIVE ON THIS MONEY",
+   "accent": "yellow",
+   "src": "Sources: AP, Reuters, Dec 27 · Illustrative graphic, not to scale · Map: Natural Earth",
+   "cam": [
+    {
+     "lon": 46.5,
+     "lat": 5.5,
+     "zoom": 4.6
+    },
+    {
+     "at": 0.4,
+     "lon": 46.3,
+     "lat": 5,
+     "zoom": 5.2,
+     "move": 4
+    }
+   ],
+   "highlight": [
+    {
+     "n": "Somalia",
+     "at": 0
+    },
+    {
+     "n": "Somaliland",
+     "at": 0
+    }
+   ],
+   "cities": [
+    {
+     "name": "MOGADISHU",
+     "ll": [
+      45.34,
+      2.04
+     ],
+     "at": 0.2
+    }
+   ],
+   "units": [
+    {
+     "u": "cash",
+     "xy": [
+      430,
+      1560
+     ],
+     "at": 0.4,
+     "size": 440,
+     "label": "MONEY SENT HOME"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "CUT OFF?",
+     "at": "cut",
+     "xy": [
+      960,
+      960
+     ],
+     "size": 130
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "type": "quote",
+   "id": "trump",
+   "l1": "WHAT TRUMP",
+   "l2": "CLAIMED",
+   "accent": "red",
+   "quote": "…it *routinely* winds up in the hands of *criminals,* *terrorists,* and radical jihadists.",
+   "where": "TRUTH SOCIAL · DEC 27, 2026",
+   "highlight": [
+    "Somalia",
+    "Somaliland"
+   ],
+   "bgLon": 46,
+   "bgLat": 5,
+   "src": "Donald J. Trump on Truth Social, Dec 27 · No evidence offered (Reuters)"
+  },
+  {
+   "p": 3,
+   "type": "map",
+   "src": "Trump on Truth Social, Dec 27 · Illustrative graphic, not to scale · Map: Natural Earth",
+   "heads": [
+    {
+     "l1": "NOTHING IS",
+     "l2": "BANNED YET",
+     "accent": "green"
+    },
+    {
+     "at": "Trump",
+     "l1": "EXECUTIVE ORDER",
+     "l2": "COMING SOON"
+    }
+   ],
+   "cam": [
+    {
+     "lon": -77,
+     "lat": 38.4,
+     "zoom": 6.5
+    },
+    {
+     "at": 0.3,
+     "lon": -77,
+     "lat": 38.4,
+     "zoom": 7.1,
+     "move": 6
+    }
+   ],
+   "highlight": [
+    {
+     "n": "Virginia",
+     "at": 0,
+     "color": "blue"
+    },
+    {
+     "n": "Maryland",
+     "at": 0,
+     "color": "blue"
+    },
+    {
+     "n": "District of Columbia",
+     "at": 0,
+     "color": "red"
+    }
+   ],
+   "units": [
+    {
+     "u": "whitehouse",
+     "ll": [
+      -77.04,
+      38.4
+     ],
+     "at": 0.1,
+     "label": "WASHINGTON, D.C."
+    }
+   ],
+   "stamps": [
+    {
+     "text": "NOT SIGNED YET",
+     "at": "order",
+     "xy": [
+      720,
+      1760
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "type": "map",
+   "l1": "IT STARTS",
+   "l2": "IN MINNESOTA",
+   "src": "U.S. Attorney's Office, District of Minnesota · Map: Natural Earth",
+   "cam": [
+    {
+     "lon": -95,
+     "lat": 40,
+     "zoom": 1.6
+    },
+    {
+     "at": "Minnesota-0.4",
+     "lon": -94.3,
+     "lat": 44.6,
+     "zoom": 3.6,
+     "move": 1.4
+    }
+   ],
+   "highlight": [
+    {
+     "n": "Minnesota",
+     "at": "Minnesota-0.3"
+    }
+   ],
+   "cities": [
+    {
+     "name": "MINNEAPOLIS",
+     "ll": [
+      -93.27,
+      44.98
+     ],
+     "at": "prosecutors"
+    }
+   ],
+   "counter": {
+    "value": 250,
+    "pre": "$",
+    "post": "M",
+    "at": "two-0.2",
+    "l1": "FRAUD SCHEME",
+    "l2": "CHILD MEALS",
+    "y": 1880
+   }
+  },
+  {
+   "p": 4,
+   "from": "Thirty-four",
+   "type": "doc",
+   "l1": "THE FEEDING OUR",
+   "l2": "FUTURE CASE",
+   "title": "THE FRAUD CASE",
+   "sub": "MINNESOTA · FEDERAL COURT",
+   "highlight": [
+    "Minnesota"
+   ],
+   "bgLon": -94,
+   "bgLat": 44,
+   "src": "U.S. Attorney's Office, Dec 9, 2026; Reuters",
+   "rows": [
+    {
+     "text": "34 SENTENCED",
+     "sub": "SO FAR, AS OF DEC 9",
+     "color": "red",
+     "at": 0.15
+    },
+    {
+     "text": "DEFENDANTS",
+     "sub": "MANY WERE SOMALI AMERICAN",
+     "at": "Many"
+    },
+    {
+     "text": "A TINY FRACTION",
+     "sub": "OF THE WHOLE COMMUNITY",
+     "color": "green",
+     "at": "tiny-0.2"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "type": "map",
+   "src": "First Assistant U.S. Attorney Joseph Thompson, Dec 18, 2025 (FOX 9) · Illustrative graphic",
+   "heads": [
+    {
+     "l1": "DID IT",
+     "l2": "FUND TERROR?",
+     "accent": "red"
+    },
+    {
+     "at": "no-0.2",
+     "l1": "PROSECUTOR:",
+     "l2": "\"NO INDICATION\"",
+     "accent": "green"
+    }
+   ],
+   "cam": [
+    {
+     "lon": -94.3,
+     "lat": 45.3,
+     "zoom": 3.8
+    }
+   ],
+   "highlight": [
+    {
+     "n": "Minnesota",
+     "at": 0
+    }
+   ],
+   "units": [
+    {
+     "u": "gavel",
+     "xy": [
+      720,
+      1330
+     ],
+     "at": "no-0.9",
+     "hits": 1,
+     "size": 520
+    }
+   ],
+   "stamps": [
+    {
+     "text": "NO INDICATION",
+     "at": "no+0.3",
+     "xy": [
+      720,
+      1780
+     ],
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "type": "map",
+   "l1": "BUT SOME CASH",
+   "l2": "MAY HAVE LEAKED",
+   "accent": "yellow",
+   "src": "Joseph Thompson, Dec 18, 2025 (FOX 9) · Whole country shown, not areas of control · Map: Natural Earth",
+   "cam": [
+    {
+     "lon": 46,
+     "lat": 4.8,
+     "zoom": 4.6
+    },
+    {
+     "at": "group",
+     "lon": 45.6,
+     "lat": 4,
+     "zoom": 5.4,
+     "move": 3
+    }
+   ],
+   "highlight": [
+    {
+     "n": "Somalia",
+     "at": 0
+    },
+    {
+     "n": "Somaliland",
+     "at": 0
+    }
+   ],
+   "cities": [
+    {
+     "name": "MOGADISHU",
+     "ll": [
+      45.34,
+      2.04
+     ],
+     "at": 0.1
+    }
+   ],
+   "bubbles": [
+    {
+     "text": "AL-SHABAAB CONTROLS\nPARTS OF SOMALIA",
+     "at": "controls",
+     "xy": [
+      720,
+      930
+     ],
+     "color": "red"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "IT TAXES PEOPLE",
+     "at": "taxes",
+     "xy": [
+      720,
+      1800
+     ],
+     "color": "yellow",
+     "size": 120
+    }
+   ]
+  },
+  {
+   "p": 7,
+   "type": "globe",
+   "l1": "WHAT SOMALIA",
+   "l2": "GETS FROM ABROAD",
+   "src": "IMF projection for 2026, all countries combined (Reuters) · Illustrative routes",
+   "cam": [
+    {
+     "lon": 30,
+     "lat": 18,
+     "zoom": 690,
+     "y": 1300
+    },
+    {
+     "at": 0.6,
+     "lon": 36,
+     "lat": 15,
+     "zoom": 760,
+     "y": 1300,
+     "move": 5
+    }
+   ],
+   "highlight": [
+    {
+     "n": "Somalia",
+     "at": 0
+    },
+    {
+     "n": "Somaliland",
+     "at": 0
+    }
+   ],
+   "routes": [
+    {
+     "from": [
+      -0.1,
+      51.5
+     ],
+     "to": [
+      45.3,
+      2.05
+     ],
+     "at": "receive",
+     "color": "yellow"
+    },
+    {
+     "from": [
+      55.3,
+      25.2
+     ],
+     "to": [
+      45.3,
+      2.05
+     ],
+     "at": "receive+0.3",
+     "color": "yellow"
+    },
+    {
+     "from": [
+      18,
+      59.3
+     ],
+     "to": [
+      45.3,
+      2.05
+     ],
+     "at": "receive+0.6",
+     "color": "yellow"
+    },
+    {
+     "from": [
+      36.8,
+      -1.3
+     ],
+     "to": [
+      45.3,
+      2.05
+     ],
+     "at": "receive+0.9",
+     "color": "yellow"
+    }
+   ],
+   "counter": {
+    "text": "$2.8B",
+    "at": "two-0.1",
+    "l1": "FROM AROUND",
+    "l2": "THE WORLD",
+    "y": 1880
+   }
+  },
+  {
+   "p": 7,
+   "from": "That's",
+   "type": "map",
+   "l1": "A FIFTH OF",
+   "l2": "THE ECONOMY",
+   "accent": "yellow",
+   "src": "IMF projection for 2026 (Reuters) · Illustrative graphic, not to scale",
+   "cam": [
+    {
+     "lon": 46.2,
+     "lat": 5.3,
+     "zoom": 5
+    }
+   ],
+   "highlight": [
+    {
+     "n": "Somalia",
+     "at": 0
+    },
+    {
+     "n": "Somaliland",
+     "at": 0
+    }
+   ],
+   "units": [
+    {
+     "u": "cash",
+     "xy": [
+      980,
+      1350
+     ],
+     "at": 0.05,
+     "size": 460
+    }
+   ],
+   "counter": {
+    "value": 20,
+    "post": "%",
+    "at": "twenty-0.2",
+    "l1": "OF SOMALIA'S",
+    "l2": "ECONOMY",
+    "y": 1840
+   }
+  },
+  {
+   "p": 8,
+   "type": "doc",
+   "bg": "globe",
+   "bgLon": 40,
+   "l1": "WHAT TRUMP",
+   "l2": "HASN'T SAID",
+   "accent": "red",
+   "title": "WHO IS EXEMPT?",
+   "sub": "THE UNANSWERED QUESTIONS",
+   "src": "Axios, Dec 27: exemptions not specified",
+   "rows": [
+    {
+     "text": "FAMILY SUPPORT",
+     "sub": "MONEY FOR RELATIVES",
+     "badge": "UNKNOWN",
+     "at": "family"
+    },
+    {
+     "text": "HUMANITARIAN AID",
+     "sub": "FOOD AND RELIEF",
+     "badge": "UNKNOWN",
+     "at": "humanitarian"
+    }
+   ]
+  },
+  {
+   "p": 9,
+   "type": "map",
+   "l1": "CRITICS:",
+   "l2": "IT'S THEIR MONEY",
+   "src": "Jaylani Hussein, CAIR-Minnesota, statement, Dec 27 (AP) · Map: Natural Earth",
+   "cam": [
+    {
+     "lon": -94.4,
+     "lat": 45.2,
+     "zoom": 3.4
+    },
+    {
+     "at": 0.5,
+     "lon": -94.4,
+     "lat": 45.2,
+     "zoom": 3.9,
+     "move": 7
+    }
+   ],
+   "highlight": [
+    {
+     "n": "Minnesota",
+     "at": 0
+    }
+   ],
+   "cities": [
+    {
+     "name": "MINNEAPOLIS",
+     "ll": [
+      -93.27,
+      44.98
+     ],
+     "at": 0.1
+    }
+   ],
+   "bubbles": [
+    {
+     "text": "CAIR-MINNESOTA:",
+     "at": "CAIR",
+     "xy": [
+      720,
+      815
+     ],
+     "color": "white"
+    },
+    {
+     "text": "\"THEIR OWN HARD-EARNED\nMONEY\"",
+     "at": "own",
+     "xy": [
+      720,
+      1680
+     ],
+     "color": "yellow"
+    },
+    {
+     "text": "\"TO KEEP THEIR\nLOVED ONES ALIVE\"",
+     "at": "keep",
+     "xy": [
+      720,
+      1870
+     ],
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "p": 10,
+   "type": "photo",
+   "l1": "STOP SOME CASH?",
+   "l2": "STOP ALL OF IT",
+   "accent": "yellow",
+   "media": "bank:notas_dolar_1",
+   "label": "U.S. DOLLARS (file photo)",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "highlight": [
+    "Somalia",
+    "Somaliland"
+   ],
+   "bgLon": 46,
+   "bgLat": 5,
+   "src": "Photo: channel bank · Opinion",
+   "stamps": [
+    {
+     "text": "ALL OF IT",
+     "at": "all",
+     "xy": [
+      720,
+      1790
+     ],
+     "size": 150
+    }
+   ]
+  },
+  {
+   "p": 10,
+   "from": "Now",
+   "type": "question",
+   "l1": "SMART SECURITY",
+   "l2": "OR UNFAIR?",
+   "photo": "bank:trump_discursando_2",
+   "highlight": [
+    "Somalia",
+    "Somaliland"
+   ],
+   "bgLon": 46,
+   "bgLat": 5,
+   "bgZoom": 3.9,
+   "src": "Photo: channel bank",
+   "buttons": [
+    {
+     "text": "SECURITY",
+     "at": "security"
+    },
+    {
+     "text": "UNFAIR",
+     "at": "punishing"
+    }
+   ]
+  }
+ ]
+}
