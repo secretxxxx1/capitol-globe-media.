@@ -1,0 +1,7 @@
+- Truce 48h, ended 2101 GMT / 11:01 pm Kyiv Fri Dec 25; strike about an hour later (Reuters via CNBC/JPost; AFP via Daily Star; NV)
+- Trump Truth Social Dec 23: "agreed to upon my request"; "a wonderful Christmas gift for millions of families in Russia and Ukraine" (Business Standard/ANI, Hindustan Times)
+- Zelenskyy Dec 26: 11 ballistic missiles + dozens of jet-powered drones; 3,000 apartment blocks without heat from this attack AND the pre-truce one combined (Interfax-Ukraine, UPI). 1 killed 13 wounded Kyiv (Reuters)
+- NK missiles at Kyiv power plant: Zelenskyy evening address Dec 26 (Reuters via Arab News); not independently confirmed
+- Russian MoD: struck "temporary deployment sites"; violations 5,924 by Ukraine; Ukraine General Staff 7,383 by Russia (Reuters)
+- "There could be a massive attack a few days before New Year's. And this calls for a response." Zelenskyy on X Dec 26 (Fox News)
+- Next truces Dec 31-Jan 2, Jan 6-8. Kremlin/Putin: no concrete proposal to extend (Reuters, AFP)
