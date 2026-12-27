@@ -1,0 +1,246 @@
+{
+ "meta": {
+  "channel": "Capitol Globe News",
+  "brand": "#C8102E",
+  "template": "politics",
+  "category": "White House",
+  "title": "Trump Jr. BREAKS With His Father on Iran War",
+  "published_at": "2026-12-27T01:23-05:00",
+  "date": "Dec 27, 2026",
+  "short": true,
+  "target_seconds": 95,
+  "hook_type": "contrast",
+  "captions": false,
+  "ticker": [
+   "Trump Jr. says he is not a fan of the Iran war",
+   "Democrats take control of Congress January 3",
+   "Iran war enters its tenth month"
+  ],
+  "thumb": {
+   "text": "BREAKS WITH TRUMP",
+   "highlight": "BREAKS",
+   "tag": "WHITE HOUSE"
+  }
+ },
+ "scenes": [
+  {
+   "type": "video",
+   "file": "media/clip_00.mp4",
+   "sound": true,
+   "say": "",
+   "clip_start": 0.0,
+   "hold": 5.6,
+   "kicker": "TRUMP ON IRAN \u00b7 DEC. 24",
+   "headline": "\"If they don't behave, they're not going to be around too long\"",
+   "credit": "The White House"
+  },
+  {
+   "type": "collage",
+   "file": "bank:casa_branca_1",
+   "tint": "red",
+   "people": [
+    {
+     "file": "media/cut_01.webp",
+     "z": 3
+    },
+    {
+     "file": "bank:trump_serio_1"
+    }
+   ],
+   "kicker": "WHITE HOUSE",
+   "headline": "His own son *breaks* with him on Iran",
+   "credit": "Illustration \u00b7 file photos (Trump Jr.: Gage Skidmore, CC BY-SA 2.0)",
+   "say": "The president's oldest son just broke with him in public, over a war that is now in its tenth month."
+  },
+  {
+   "type": "photo",
+   "file": "media/img_02.jpg",
+   "layout": "framed",
+   "kicker": "DONALD TRUMP JR.",
+   "headline": "\"Not a fan\" of his father's war",
+   "caption": "Donald Trump Jr. (file photo)",
+   "credit": "Gage Skidmore, CC BY-SA 3.0",
+   "focus_point": [
+    0.5,
+    0.3
+   ],
+   "request": "Photo of Donald Trump Jr., vertical, serious or speaking",
+   "say": "Donald Trump Junior was on The Charlie Kirk Show, in an episode released Saturday."
+  },
+  {
+   "type": "quote",
+   "speaker": "Donald Trump Jr.",
+   "role": "The Charlie Kirk Show \u00b7 released Dec. 26, 2026",
+   "text": "I'm not a fan of it. It's hard to campaign for it.",
+   "avatar": "media/img_02.jpg",
+   "source": "The Charlie Kirk Show \u00b7 Photo: Gage Skidmore, CC BY-SA 3.0",
+   "say": "His words on the war: I'm not a fan of it. It's hard to campaign for it."
+  },
+  {
+   "type": "map",
+   "title": "War with Iran: month 10",
+   "highlight": [
+    {
+     "name": "Iran",
+     "flag": "iran"
+    }
+   ],
+   "focus": [
+    36,
+    18,
+    68,
+    42
+   ],
+   "markers": [
+    {
+     "name": "Strait of Hormuz",
+     "cue": "ceasefire"
+    }
+   ],
+   "source": "Newsweek; LA Times",
+   "say": "That war with Iran began February twenty-eighth. There is still no ceasefire."
+  },
+  {
+   "type": "quote",
+   "speaker": "Donald Trump Jr.",
+   "role": "Post on X \u00b7 April 13, 2024",
+   "text": "Remember when they said Trump would get us into a full-blown war with Iran? Times like these should make us all realize how lucky we were to have Trump...",
+   "avatar": "media/img_02.jpg",
+   "source": "X post, via Mediaite \u00b7 Photo: Gage Skidmore, CC BY-SA 3.0",
+   "say": "Now look at what Junior posted in April twenty twenty-four. Remember when they said Trump would get us into a full-blown war with Iran?"
+  },
+  {
+   "type": "photo",
+   "file": "bank:trump_serio_2",
+   "layout": "full",
+   "kicker": "FEB. 28, 2026",
+   "headline": "Then came the strikes",
+   "caption": "President Donald Trump (file photo)",
+   "focus_point": [
+    0.55,
+    0.3
+   ],
+   "say": "Less than two years later, his father ordered the strikes."
+  },
+  {
+   "type": "photo",
+   "file": "bank:posto_gasolina_1",
+   "layout": "framed",
+   "kicker": "THE PRICE",
+   "headline": "People feel it \"at the pump\"",
+   "caption": "Gas station (file photo)",
+   "credit": "Pexels",
+   "say": "Now he says he won't pretend the war wasn't a factor in November's Republican defeat. People feel it, he said, at the pump."
+  },
+  {
+   "type": "photo",
+   "file": "bank:capitolio_2",
+   "layout": "full",
+   "kicker": "CONGRESS",
+   "headline": "Democrats won the House AND the Senate",
+   "caption": "US Capitol (file photo)",
+   "focus_point": [
+    0.4,
+    0.35
+   ],
+   "say": "Democrats won the House and the Senate. They take over in one week."
+  },
+  {
+   "type": "photo",
+   "file": "bank:casa_branca_2",
+   "layout": "framed",
+   "kicker": "WHO HE BLAMES",
+   "headline": "\"The war machine in DC definitely wanted that\"",
+   "caption": "White House (file photo)",
+   "say": "So who does Junior blame? Washington. He said the war machine in D.C. definitely wanted that."
+  },
+  {
+   "type": "headline",
+   "kicker": "THE ATLANTIC \u00b7 OCTOBER 2026",
+   "headline": "He opposed it from the start, sources said",
+   "dek": "And reportedly told his father in private",
+   "icon": "newspaper",
+   "say": "In October, The Atlantic reported he had opposed the war from the start, and told his father in private."
+  },
+  {
+   "type": "document",
+   "kicker": "OCTOBER 2026",
+   "headline": "What a source close to him said",
+   "doc_title": "The Atlantic",
+   "doc_source": "Report of Oct. 20, 2026, via Mediaite",
+   "lines": [
+    "Trump Jr. opposed the war from the start",
+    "He told his father in private",
+    "A person close to him:",
+    "\"He would never publicly break",
+    "with his dad on an issue like this\""
+   ],
+   "highlight": [
+    3,
+    4
+   ],
+   "say": "But a person close to him said he would never publicly break with his dad on an issue like this."
+  },
+  {
+   "type": "headline",
+   "kicker": "TWO MONTHS LATER",
+   "headline": "He did it on a podcast",
+   "dek": "Episode released Dec. 26, 2026",
+   "icon": "mic",
+   "say": "Two months later, he did it on a podcast."
+  },
+  {
+   "type": "bullets",
+   "title": "The other side, in his words",
+   "items": [
+    {
+     "text": "Many see \"47 year old deferred maintenance\"",
+     "cue": "deferred"
+    },
+    {
+     "text": "He doubts it becomes a \"forever war\"",
+     "cue": "doubts"
+    }
+   ],
+   "say": "To be fair, he said many see the war as forty-seven years of deferred maintenance, and he gets that. And he doubts it becomes a forever war."
+  },
+  {
+   "type": "quote",
+   "speaker": "Donald Trump",
+   "role": "After the midterms \u00b7 November 2026",
+   "text": "If I had it to do again, I'd have to do it again because long term, it's the only answer.",
+   "avatar": "bank:trump_engracado_1",
+   "source": "ABC News, via Vision Times",
+   "say": "And his father? After the midterms, he said he'd have to do it again. Long term, it's the only answer."
+  },
+  {
+   "type": "collage",
+   "file": "bank:capitolio_1",
+   "tint": "blue",
+   "people": [
+    {
+     "file": "media/cut_02.webp"
+    }
+   ],
+   "kicker": "OUR TAKE",
+   "headline": "Even the *family salesman* can't sell this war",
+   "credit": "Illustration \u00b7 file photo: Gage Skidmore, CC BY-SA 3.0",
+   "say": "When even the family salesman says the product is hard to sell, maybe the problem isn't the sales pitch."
+  },
+  {
+   "type": "headline",
+   "file": "media/img_01.jpg",
+   "focus_point": [
+    0.5,
+    0.22
+   ],
+   "kicker": "YOUR TURN",
+   "headline": "Don Jr.: honest, or too late?",
+   "choices": [
+    "HONEST",
+    "TOO LATE"
+   ],
+   "say": "Is Don Junior being honest, or is he just too late? Pick a side below. Follow for updates."
+  }
+ ]
+}
