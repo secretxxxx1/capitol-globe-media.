@@ -1,0 +1,5 @@
+clone_voice/
+media/*.jpg
+out/
+*.log
+*.mp3

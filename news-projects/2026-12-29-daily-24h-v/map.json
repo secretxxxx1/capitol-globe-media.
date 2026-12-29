@@ -1,0 +1,820 @@
+{
+ "date": "DEC 29, 2026",
+ "tag": "CAPITOL GLOBE NEWS",
+ "look": "night",
+ "countries": {},
+ "flags": {},
+ "people": {},
+ "scenes": [
+  {
+   "p": 1,
+   "type": "intro",
+   "hook": 1,
+   "lon": -79.5,
+   "lat": 24.5,
+   "zoom": 4.4,
+   "highlight": [
+    "Cuba",
+    "United States of America"
+   ],
+   "src": "NASA city lights · Illustrative map"
+  },
+  {
+   "p": 2,
+   "type": "globe",
+   "heads": [
+    {
+     "l1": "U.N. CHIEF: STRIKES",
+     "l2": "BROKE THE LAW",
+     "accent": "red"
+    },
+    {
+     "at": "Britain-0.2",
+     "l1": "EVEN BRITAIN",
+     "l2": "WON’T BACK IT"
+    }
+   ],
+   "cam": [
+    {
+     "lon": -74,
+     "lat": 35,
+     "zoom": 1300
+    },
+    {
+     "at": "even-0.3",
+     "lon": -30,
+     "lat": 46,
+     "zoom": 1100,
+     "move": 2.0
+    }
+   ],
+   "highlight": [
+    "Cuba",
+    {
+     "n": "United Kingdom",
+     "at": "Britain"
+    }
+   ],
+   "units": [
+    {
+     "u": "un",
+     "ll": [
+      -73.97,
+      40.75
+     ],
+     "at": 0.1,
+     "size": 600
+    }
+   ],
+   "rings": [
+    {
+     "ll": [
+      -73.97,
+      40.75
+     ],
+     "at": "chief",
+     "color": "blue",
+     "r": 430
+    }
+   ],
+   "names": [
+    {
+     "text": "U.K.",
+     "sub": "NO SUPPORT",
+     "ll": [
+      -2,
+      54
+     ],
+     "at": "Britain"
+    }
+   ],
+   "danger": {
+    "at": "broke",
+    "dur": 2.2
+   },
+   "src": "CBS News, Al Jazeera, Channels TV, Dec 29, 2026 · Night lights: NASA"
+  },
+  {
+   "p": 3,
+   "type": "map",
+   "l1": "U.S. ENVOY:",
+   "l2": "TRUMP DID HIS DUTY",
+   "cam": [
+    {
+     "lon": -73.97,
+     "lat": 40.75,
+     "zoom": 6,
+     "y": 1350
+    },
+    {
+     "at": "duty-0.4",
+     "lon": -77,
+     "lat": 35,
+     "zoom": 3.6,
+     "move": 2.0,
+     "tilt": 30
+    }
+   ],
+   "tilt": 48,
+   "highlight": [
+    {
+     "n": "United States of America",
+     "at": "Trump"
+    }
+   ],
+   "units": [
+    {
+     "u": "un",
+     "ll": [
+      -73.97,
+      40.75
+     ],
+     "at": 0.1,
+     "size": 560
+    }
+   ],
+   "tags": [
+    {
+     "at": "ambassador",
+     "text": "MIKE WALTZ",
+     "sub": "U.S. AMBASSADOR TO THE U.N.",
+     "flag": "us",
+     "y": 1720
+    }
+   ],
+   "src": "PBS, Dec 29, 2026 · Illustrative graphic, not to scale"
+  },
+  {
+   "p": 3,
+   "from": "Cuba",
+   "type": "map",
+   "heads": [
+    {
+     "l1": "90 MILES",
+     "l2": "FROM FLORIDA"
+    },
+    {
+     "at": "denies-0.2",
+     "l1": "HAVANA",
+     "l2": "DENIES IT"
+    }
+   ],
+   "cam": [
+    {
+     "lon": -81.3,
+     "lat": 23.6,
+     "zoom": 9,
+     "y": 900
+    }
+   ],
+   "tilt": 46,
+   "highlight": [
+    "Cuba"
+   ],
+   "duo": [
+    {
+     "at": 0.05,
+     "flag": "us",
+     "color": "blue",
+     "head": [
+      "WASHINGTON",
+      "SAYS"
+     ],
+     "lines": [
+      "WEAPONS NEAR",
+      "OUR COAST"
+     ]
+    },
+    {
+     "at": "denies-0.2",
+     "flag": "cu",
+     "color": "yellow",
+     "head": [
+      "HAVANA",
+      "SAYS"
+     ],
+     "lines": [
+      "NO WEAPONS",
+      "AIMED AT U.S."
+     ]
+    }
+   ],
+   "duoY": 1340,
+   "src": "PBS, Al Jazeera, Dec 29, 2026 · Illustrative map"
+  },
+  {
+   "p": 4,
+   "type": "map",
+   "heads": [
+    {
+     "l1": "HOUSE VOTE",
+     "l2": "NEXT WEEK"
+    },
+    {
+     "at": "poll-0.3",
+     "l1": "MOST AMERICANS",
+     "l2": "OPPOSE STRIKES",
+     "accent": "red"
+    }
+   ],
+   "cam": [
+    {
+     "lon": -77.0,
+     "lat": 38.9,
+     "zoom": 8,
+     "y": 1300
+    },
+    {
+     "at": "poll-0.3",
+     "lon": -92,
+     "lat": 39,
+     "zoom": 3.0,
+     "move": 1.6,
+     "tilt": 30
+    }
+   ],
+   "tilt": 50,
+   "highlight": [
+    {
+     "n": "United States of America",
+     "at": "poll"
+    }
+   ],
+   "units": [
+    {
+     "u": "capitol",
+     "ll": [
+      -77.0,
+      38.89
+     ],
+     "at": 0.1,
+     "size": 640,
+     "until": "poll-0.3"
+    },
+    {
+     "u": "ballotbox",
+     "ll": [
+      -77.0,
+      38.2
+     ],
+     "at": "vote",
+     "size": 260,
+     "until": "poll-0.3"
+    }
+   ],
+   "tags": [
+    {
+     "at": "Jeffries",
+     "text": "HAKEEM JEFFRIES",
+     "sub": "HOUSE DEMOCRATIC LEADER",
+     "flag": "us",
+     "y": 1720,
+     "until": "poll-0.3"
+    }
+   ],
+   "numbers": [
+    {
+     "value": 58,
+     "unit": "% OPPOSE",
+     "at": "Americans",
+     "x": 430,
+     "y": 1150,
+     "size": 250
+    },
+    {
+     "value": 27,
+     "unit": "% SUPPORT",
+     "at": "two",
+     "x": 1000,
+     "y": 1640,
+     "size": 190
+    }
+   ],
+   "src": "The Hill, Washington Times · Washington Post poll, Dec 28, 1,019 adults"
+  },
+  {
+   "p": 5,
+   "type": "map",
+   "heads": [
+    {
+     "l1": "NOR’EASTER",
+     "l2": "HITS EAST COAST"
+    },
+    {
+     "at": "killed-0.2",
+     "l1": "AT LEAST",
+     "l2": "5 DEAD",
+     "accent": "red"
+    }
+   ],
+   "cam": [
+    {
+     "lon": -74,
+     "lat": 39.5,
+     "zoom": 5,
+     "y": 1250
+    },
+    {
+     "at": "hundreds-0.4",
+     "lon": -73,
+     "lat": 41.6,
+     "zoom": 7,
+     "move": 1.8,
+     "tilt": 50
+    }
+   ],
+   "tilt": 38,
+   "highlight": [],
+   "units": [
+    {
+     "u": "hurricane",
+     "path": [
+      [
+       -75.5,
+       35.5
+      ],
+      [
+       -71.5,
+       39.5
+      ],
+      [
+       -68.5,
+       42.5
+      ]
+     ],
+     "at": 0.1,
+     "dur": 7,
+     "size": 520
+    }
+   ],
+   "cities": [
+    {
+     "name": "BOSTON",
+     "ll": [
+      -71.06,
+      42.36
+     ],
+     "at": "hundreds",
+     "side": "left"
+    },
+    {
+     "name": "NEW YORK",
+     "ll": [
+      -73.97,
+      40.75
+     ],
+     "at": "powerful",
+     "side": "left"
+    },
+    {
+     "name": "VIRGINIA",
+     "ll": [
+      -79.4,
+      37.8
+     ],
+     "at": "killed",
+     "side": "left"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "POWER OUT",
+     "at": "without"
+    }
+   ],
+   "danger": {
+    "at": "killed",
+    "dur": 2.0
+   },
+   "src": "6abc, PBS, Dec 29, 2026 · Illustrative storm graphic, not to scale"
+  },
+  {
+   "p": 6,
+   "type": "map",
+   "heads": [
+    {
+     "l1": "IRAN CLAIMS:",
+     "l2": "3 TANKERS HIT MINES"
+    },
+    {
+     "at": "President-0.2",
+     "l1": "TRUMP: WE HAVE",
+     "l2": "TOTAL CONTROL"
+    }
+   ],
+   "cam": [
+    {
+     "lon": 56.3,
+     "lat": 26.6,
+     "zoom": 6.5,
+     "y": 1200
+    },
+    {
+     "at": "mines-0.5",
+     "lon": 56.45,
+     "lat": 26.55,
+     "zoom": 11,
+     "move": 2.0,
+     "tilt": 52
+    },
+    {
+     "at": "President-0.2",
+     "lon": 55,
+     "lat": 27,
+     "zoom": 4.6,
+     "move": 1.6,
+     "tilt": 30
+    }
+   ],
+   "tilt": 40,
+   "highlight": [
+    {
+     "n": "Iran",
+     "at": 0.3
+    }
+   ],
+   "units": [
+    {
+     "u": "tanker",
+     "ll": [
+      56.25,
+      26.5
+     ],
+     "at": "three",
+     "size": 250
+    },
+    {
+     "u": "tanker",
+     "ll": [
+      56.75,
+      26.62
+     ],
+     "at": "three+0.3",
+     "size": 250
+    },
+    {
+     "u": "tanker",
+     "ll": [
+      56.5,
+      26.25
+     ],
+     "at": "three+0.6",
+     "size": 250
+    }
+   ],
+   "rings": [
+    {
+     "ll": [
+      56.45,
+      26.5
+     ],
+     "at": "mines",
+     "r": 500,
+     "color": "yellow"
+    }
+   ],
+   "names": [
+    {
+     "text": "STRAIT OF HORMUZ",
+     "sub": "IRAN’S CLAIM, NOT CONFIRMED",
+     "ll": [
+      56.45,
+      26.55
+     ],
+     "dy": 330,
+     "at": "Strait",
+     "size": 84,
+     "until": "President-0.2"
+    }
+   ],
+   "cutouts": [
+    {
+     "cut": "trump_serio_3",
+     "w": 1150,
+     "y": 840,
+     "at": "President",
+     "fade": 60,
+     "fadeEnd": 90
+    }
+   ],
+   "src": "Al Jazeera, CNBC, Dec 29, 2026 · Illustrative graphic, not to scale"
+  },
+  {
+   "p": 7,
+   "type": "map",
+   "heads": [
+    {
+     "l1": "POLAND: THAT DRONE",
+     "l2": "WAS RUSSIAN",
+     "accent": "red"
+    },
+    {
+     "at": "Putin-0.2",
+     "l1": "PUTIN",
+     "l2": "DENIES IT"
+    }
+   ],
+   "cam": [
+    {
+     "lon": 23.9,
+     "lat": 50.8,
+     "zoom": 7,
+     "y": 1250
+    },
+    {
+     "at": "Putin-0.2",
+     "lon": 30,
+     "lat": 54,
+     "zoom": 3.4,
+     "move": 1.6,
+     "tilt": 30
+    },
+    {
+     "at": "admits-0.2",
+     "lon": 25,
+     "lat": 60,
+     "zoom": 4.6,
+     "move": 1.6,
+     "tilt": 44
+    }
+   ],
+   "tilt": 48,
+   "highlight": [
+    {
+     "n": "Poland",
+     "at": 0.2
+    },
+    {
+     "n": "Russia",
+     "at": "Russian"
+    },
+    {
+     "n": "Finland",
+     "at": "Finland"
+    }
+   ],
+   "units": [
+    {
+     "u": "drone",
+     "from": [
+      25.2,
+      50.9
+     ],
+     "to": [
+      23.9,
+      50.75
+     ],
+     "at": 0.1,
+     "dur": 3,
+     "size": 300,
+     "until": "Putin"
+    },
+    {
+     "u": "kremlin",
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "at": "Putin",
+     "size": 400
+    }
+   ],
+   "cutouts": [
+    {
+     "cut": "putin_serio_1",
+     "w": 1150,
+     "y": 840,
+     "at": "Putin",
+     "fade": 60,
+     "fadeEnd": 90,
+     "until": "Finland-0.3"
+    }
+   ],
+   "cities": [
+    {
+     "name": "HRUBIESZÓW",
+     "ll": [
+      23.89,
+      50.8
+     ],
+     "at": "exploded",
+     "side": "left",
+     "until": "Putin"
+    }
+   ],
+   "names": [
+    {
+     "text": "FINLAND",
+     "sub": "MISSILE: PUTIN SAYS HIS",
+     "ll": [
+      26,
+      63.5
+     ],
+     "at": "Finland",
+     "size": 76
+    }
+   ],
+   "src": "Euromaidan Press, DW, Dec 29, 2026 · Illustrative graphic, not to scale"
+  },
+  {
+   "p": 8,
+   "type": "sat",
+   "ll": [
+    35.14,
+    47.84
+   ],
+   "km": 14,
+   "focus": [
+    35.14,
+    47.84
+   ],
+   "push": 1.8,
+   "l1": "DEADLY STRIKES",
+   "l2": "ON ZAPORIZHZHIA",
+   "accent": "red",
+   "units": [
+    {
+     "u": "explosion",
+     "ll": [
+      35.16,
+      47.85
+     ],
+     "at": "deadly",
+     "smoke": true,
+     "size": 480
+    }
+   ],
+   "names": [
+    {
+     "text": "ZAPORIZHZHIA",
+     "sub": "UKRAINE",
+     "ll": [
+      35.14,
+      47.84
+     ],
+     "dy": 300,
+     "at": "city",
+     "size": 84
+    }
+   ],
+   "danger": {
+    "at": "deadly",
+    "dur": 2.0
+   },
+   "src": "Straits Times, France 24, Dec 29, 2026 · Archive satellite photo · Blast illustrated"
+  },
+  {
+   "p": 8,
+   "from": "Trump",
+   "type": "map",
+   "l1": "1,400 PRISONERS",
+   "l2": "TO BE SWAPPED",
+   "cam": [
+    {
+     "lon": 31,
+     "lat": 52,
+     "zoom": 4.0,
+     "y": 1200
+    }
+   ],
+   "tilt": 36,
+   "highlight": [
+    "Russia",
+    "Ukraine",
+    {
+     "n": "Belarus",
+     "at": 0.2
+    }
+   ],
+   "snap": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      30.52,
+      50.45
+     ],
+     "at": "between",
+     "color": "green"
+    }
+   ],
+   "numbers": [
+    {
+     "value": 700,
+     "unit": "EACH SIDE",
+     "at": "prisoners",
+     "x": 720,
+     "y": 1650,
+     "size": 230
+    }
+   ],
+   "names": [
+    {
+     "text": "BELARUS",
+     "sub": "SWAP SITE",
+     "ll": [
+      28,
+      53.5
+     ],
+     "at": 0.5,
+     "size": 80
+    }
+   ],
+   "src": "Kyiv Independent, Dec 29, 2026 · Illustrative map"
+  },
+  {
+   "p": 9,
+   "type": "map",
+   "l1": "MY TAKE:",
+   "l2": "STRENGTH, ALONE?",
+   "cam": [
+    {
+     "lon": -60,
+     "lat": 32,
+     "zoom": 2.6
+    },
+    {
+     "at": "friends",
+     "lon": -20,
+     "lat": 44,
+     "zoom": 2.4,
+     "move": 2.0
+    }
+   ],
+   "tilt": 26,
+   "highlight": [
+    "Cuba"
+   ],
+   "glow": [
+    {
+     "n": "Cuba",
+     "at": 0.2,
+     "color": "red",
+     "up": 1,
+     "fill": 0.28
+    }
+   ],
+   "cutouts": [
+    {
+     "cut": "trump_serio_1",
+     "w": 1200,
+     "y": 840,
+     "at": 0.1,
+     "fade": 60,
+     "fadeEnd": 90
+    }
+   ],
+   "src": "Opinion · File photo"
+  },
+  {
+   "p": 10,
+   "type": "question",
+   "l1": "WHO DECIDES",
+   "l2": "THE NEXT STRIKE?",
+   "photo": "bank:trump_serio_2",
+   "buttons": [
+    {
+     "text": "CONGRESS",
+     "at": "Congress"
+    },
+    {
+     "text": "THE PRESIDENT",
+     "at": "president"
+    }
+   ],
+   "highlight": [
+    "United States of America"
+   ],
+   "bgLon": -90,
+   "bgLat": 38,
+   "bgZoom": 3,
+   "src": "File photo"
+  },
+  {
+   "p": 11,
+   "type": "globe",
+   "l1": "FOLLOW FOR",
+   "l2": "DAILY UPDATES",
+   "cam": [
+    {
+     "lon": -95,
+     "lat": 36,
+     "zoom": 900
+    },
+    {
+     "at": "Globe",
+     "lon": -60,
+     "lat": 38,
+     "zoom": 900,
+     "move": 3
+    }
+   ],
+   "highlight": [
+    "United States of America"
+   ],
+   "src": "Capitol Globe News"
+  }
+ ]
+}
