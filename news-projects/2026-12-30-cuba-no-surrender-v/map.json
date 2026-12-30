@@ -1,0 +1,826 @@
+{
+ "date": "DEC 30, 2026",
+ "tag": "WORLD",
+ "look": "day",
+ "people": {
+  "trump": {
+   "photo": "bank:trump_serio_2",
+   "funny": "bank:trump_serio_2",
+   "name": "Trump",
+   "flag": "us",
+   "gem": "red"
+  },
+  "diaz": {
+   "photo": "media/diaz_canel.jpg",
+   "funny": "media/diaz_canel.jpg",
+   "name": "Díaz-Canel",
+   "flag": "cu"
+  },
+  "putin": {
+   "photo": "bank:putin_serio_1",
+   "funny": "bank:putin_serio_1",
+   "name": "Putin",
+   "flag": "ru"
+  }
+ },
+ "scenes": [
+  {
+   "p": 1,
+   "type": "intro",
+   "hook": 2,
+   "lon": -80.2,
+   "lat": 23.6,
+   "zoom": 4.6,
+   "highlight": [
+    "Cuba"
+   ],
+   "src": "NASA city lights · Illustrative map"
+  },
+  {
+   "p": 2,
+   "type": "map",
+   "heads": [
+    {
+     "l1": "CUBA WILL NOT",
+     "l2": "SURRENDER",
+     "accent": "red"
+    }
+   ],
+   "cam": [
+    {
+     "lon": -79.6,
+     "lat": 27.2,
+     "zoom": 3.9
+    },
+    {
+     "at": "Cuba's-0.3",
+     "lon": -80.2,
+     "lat": 23.4,
+     "zoom": 5.6,
+     "move": 1.6
+    }
+   ],
+   "tilt": 30,
+   "highlight": [
+    "Cuba"
+   ],
+   "units": [
+    {
+     "u": "fighter",
+     "from": [
+      -81.6,
+      26.4
+     ],
+     "to": [
+      -82.4,
+      23.3
+     ],
+     "dur": 2.4,
+     "at": "President",
+     "n": 2,
+     "size": 300,
+     "until": "Cuba's"
+    },
+    {
+     "u": "explosion",
+     "ll": [
+      -82.3365,
+      23.142
+     ],
+     "at": "shipyard-0.4",
+     "smoke": true,
+     "size": 470
+    }
+   ],
+   "avatars": [
+    {
+     "id": "trump",
+     "at": 0.2,
+     "xy": [
+      1050,
+      1120
+     ],
+     "d": 320,
+     "until": "Cuba's-0.2"
+    },
+    {
+     "id": "diaz",
+     "at": "Cuba's",
+     "xy": [
+      720,
+      1180
+     ],
+     "d": 460
+    }
+   ],
+   "stamps": [
+    {
+     "text": "NO SURRENDER",
+     "at": "surrender",
+     "xy": [
+      720,
+      1640
+     ],
+     "color": "red",
+     "size": 110
+    }
+   ],
+   "src": "AFP, ABC News, Dec 28–30, 2026 · File photos · Illustrative graphic, not to scale"
+  },
+  {
+   "p": 3,
+   "type": "map",
+   "heads": [
+    {
+     "l1": "TRUMP SENT",
+     "l2": "“OUR TERMS”"
+    },
+    {
+     "at": "Miguel-0.2",
+     "l1": "HAVANA ANSWERS",
+     "l2": "ON STATE RADIO"
+    }
+   ],
+   "cam": [
+    {
+     "lon": -80.0,
+     "lat": 26.5,
+     "zoom": 5.2
+    },
+    {
+     "at": "Miguel-0.3",
+     "lon": -81.6,
+     "lat": 23.0,
+     "zoom": 8.2,
+     "move": 1.6,
+     "tilt": 48
+    }
+   ],
+   "tilt": 24,
+   "highlight": [
+    "Cuba"
+   ],
+   "routes": [
+    {
+     "from": [
+      -80.04,
+      26.68
+     ],
+     "to": [
+      -82.36,
+      23.13
+     ],
+     "at": "terms-0.4",
+     "dur": 1.4
+    }
+   ],
+   "cities": [
+    {
+     "name": "MAR-A-LAGO",
+     "ll": [
+      -80.04,
+      26.68
+     ],
+     "at": 0.2,
+     "side": "left",
+     "until": "Miguel"
+    },
+    {
+     "name": "HAVANA",
+     "ll": [
+      -82.36,
+      23.13
+     ],
+     "at": 0.3
+    }
+   ],
+   "avatars": [
+    {
+     "id": "diaz",
+     "at": "Miguel",
+     "xy": [
+      720,
+      1150
+     ],
+     "d": 450
+    }
+   ],
+   "tags": [
+    {
+     "at": "Miguel+0.2",
+     "text": "MIGUEL DÍAZ-CANEL",
+     "sub": "PRESIDENT OF CUBA",
+     "flag": "cu",
+     "y": 1700
+    }
+   ],
+   "src": "Trump remarks, Dec 29; Radio Rebelde via AFP, Dec 30 · Photo: Kremlin.ru, CC BY 4.0 (file)"
+  },
+  {
+   "p": 4,
+   "type": "quote",
+   "l1": "CUBA’S",
+   "l2": "ANSWER",
+   "id": "diaz",
+   "quote": "We are not prepared to be branded cowards, much less to *surrender* and *kneel* before the empire.",
+   "where": "RADIO REBELDE · DEC 30",
+   "highlight": [
+    "Cuba"
+   ],
+   "bgLon": -80,
+   "bgLat": 22.5,
+   "bgZoom": 5,
+   "src": "Translation: AFP · Photo: Kremlin.ru, CC BY 4.0 (file)"
+  },
+  {
+   "p": 5,
+   "type": "cine",
+   "u": "fighter",
+   "n": 2,
+   "shots": [
+    "behind",
+    "below"
+   ],
+   "l1": "MONDAY:",
+   "l2": "THE STRIKES",
+   "accent": "red",
+   "src": "3D illustration · F-35s per the Pentagon, Dec 28"
+  },
+  {
+   "p": 5,
+   "from": "Cuba",
+   "type": "map",
+   "heads": [
+    {
+     "l1": "CUBA SAYS",
+     "l2": "1 PERSON HURT"
+    },
+    {
+     "at": "cut-0.3",
+     "l1": "CUBA CUTS",
+     "l2": "TIES",
+     "accent": "red"
+    }
+   ],
+   "cam": [
+    {
+     "lon": -80.0,
+     "lat": 32.0,
+     "zoom": 3.9,
+     "y": 1190
+    }
+   ],
+   "tilt": 12,
+   "highlight": [
+    "Cuba",
+    "United States of America"
+   ],
+   "snap": [
+    {
+     "from": [
+      -82.36,
+      23.13
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ],
+     "at": 0.1,
+     "cut": "cut",
+     "color": "red"
+    }
+   ],
+   "cities": [
+    {
+     "name": "HAVANA",
+     "ll": [
+      -82.36,
+      23.13
+     ],
+     "at": 0.1,
+     "side": "left",
+     "dy": -30
+    },
+    {
+     "name": "WASHINGTON",
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "at": 0.3,
+     "side": "left"
+    }
+   ],
+   "src": "Díaz-Canel, AFP, Dec 28, 2026 · Illustrative map, not to scale"
+  },
+  {
+   "p": 6,
+   "type": "photo",
+   "media": "media/clip_trump.mp4",
+   "clip_start": 2.3,
+   "label": "WHITE HOUSE VIDEO · DEC 29",
+   "heads": [
+    {
+     "l1": "TRUMP IS NOT",
+     "l2": "BACKING OFF"
+    },
+    {
+     "at": "reserves-0.2",
+     "l1": "“WE RESERVE",
+     "l2": "ALL OPTIONS”",
+     "accent": "red"
+    }
+   ],
+   "highlight": [
+    "Cuba"
+   ],
+   "bgLon": -80,
+   "bgLat": 24,
+   "bgZoom": 5,
+   "src": "Video: The White House, Dec 29, 2026"
+  },
+  {
+   "p": 7,
+   "type": "quote",
+   "l1": "TRUMP’S",
+   "l2": "WARNING",
+   "accent": "red",
+   "id": "trump",
+   "quote": "If they don’t come up with the right answers, *we’re* *not* *finished.*",
+   "where": "MAR-A-LAGO · DEC 28",
+   "highlight": [
+    "Cuba"
+   ],
+   "bgLon": -81,
+   "bgLat": 23,
+   "bgZoom": 6,
+   "danger": {
+    "at": "finished",
+    "dur": 2.2
+   },
+   "src": "Trump press conference, Dec 28, 2026 · File photo"
+  },
+  {
+   "p": 8,
+   "type": "globe",
+   "heads": [
+    {
+     "l1": "NOW PUTIN",
+     "l2": "STEPS IN",
+     "accent": "red"
+    }
+   ],
+   "cam": [
+    {
+     "lon": -20,
+     "lat": 50,
+     "zoom": 760
+    }
+   ],
+   "highlight": [
+    {
+     "n": "Russia",
+     "at": 0.3
+    },
+    {
+     "n": "United States of America",
+     "at": "Trump-0.3"
+    },
+    {
+     "n": "Cuba",
+     "at": "Cuba's"
+    }
+   ],
+   "routes": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ],
+     "at": "spoke-0.3",
+     "dur": 1.2
+    }
+   ],
+   "units": [
+    {
+     "u": "kremlin",
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "at": 0.3,
+     "size": 330,
+     "until": "Kremlin"
+    }
+   ],
+   "avatars": [
+    {
+     "id": "putin",
+     "at": "Putin",
+     "xy": [
+      1090,
+      1170
+     ],
+     "d": 330
+    },
+    {
+     "id": "trump",
+     "at": "Trump",
+     "xy": [
+      350,
+      1170
+     ],
+     "d": 330
+    }
+   ],
+   "src": "Kremlin aide Yuri Ushakov, Dec 30, 2026 · File photos · Night lights: NASA"
+  },
+  {
+   "p": 8,
+   "from": "Kremlin",
+   "type": "claims",
+   "l1": "THE KREMLIN",
+   "l2": "SAYS",
+   "highlight": [
+    "Russia",
+    "Cuba"
+   ],
+   "bgLon": -20,
+   "bgLat": 45,
+   "bgZoom": 1.1,
+   "cards": [
+    {
+     "id": "putin",
+     "at": 0.1,
+     "head": "MOSCOW SAYS",
+     "rows": [
+      {
+       "text": "40-MINUTE CALL",
+       "at": 0.3,
+       "ok": true
+      },
+      {
+       "text": "CUBA’S IDEAS PASSED ON",
+       "at": "ideas-0.2",
+       "ok": true
+      },
+      {
+       "text": "GOAL: NO ESCALATION",
+       "at": "avoiding",
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "src": "Kremlin (Ushakov) via Moscow Times, Anadolu, Dec 30 · No U.S. reply on Cuba yet"
+  },
+  {
+   "p": 9,
+   "type": "map",
+   "l1": "WHY IT",
+   "l2": "MATTERS TO YOU",
+   "cam": [
+    {
+     "lon": -81.6,
+     "lat": 26.6,
+     "zoom": 6.0
+    },
+    {
+     "at": 1.0,
+     "lon": -81.9,
+     "lat": 24.2,
+     "zoom": 9.5,
+     "move": 1.6
+    }
+   ],
+   "tilt": 30,
+   "highlight": [
+    "Cuba"
+   ],
+   "rings": [
+    {
+     "ll": [
+      -81.78,
+      24.555
+     ],
+     "at": 0.8,
+     "color": "blue",
+     "r": 300
+    }
+   ],
+   "cities": [
+    {
+     "name": "KEY WEST",
+     "ll": [
+      -81.78,
+      24.555
+     ],
+     "at": 0.8,
+     "color": "blue",
+     "side": "left"
+    }
+   ],
+   "src": "Illustrative map, not to scale"
+  },
+  {
+   "p": 10,
+   "type": "map",
+   "l1": "HAVANA TO",
+   "l2": "KEY WEST",
+   "cam": [
+    {
+     "lon": -82.0,
+     "lat": 23.9,
+     "zoom": 13,
+     "y": 1290
+    },
+    {
+     "at": "miles",
+     "lon": -81.95,
+     "lat": 23.87,
+     "zoom": 14.5,
+     "move": 1.8,
+     "y": 1290
+    }
+   ],
+   "tilt": 24,
+   "highlight": [],
+   "measure": {
+    "from": [
+     -82.36,
+     23.13
+    ],
+    "to": [
+     -81.78,
+     24.555
+    ],
+    "at": "Havana"
+   },
+   "cities": [
+    {
+     "name": "KEY WEST",
+     "ll": [
+      -81.78,
+      24.555
+     ],
+     "at": "Key-0.3",
+     "color": "blue",
+     "side": "left"
+    },
+    {
+     "name": "HAVANA",
+     "ll": [
+      -82.36,
+      23.13
+     ],
+     "at": 0.1,
+     "dy": 80
+    }
+   ],
+   "numbers": [
+    {
+     "value": 100,
+     "pre": "~",
+     "unit": "MILES",
+     "at": "hundred",
+     "x": 1090,
+     "y": 1340
+    }
+   ],
+   "src": "Map distance, about 105 statute miles in a straight line"
+  },
+  {
+   "p": 11,
+   "type": "map",
+   "heads": [
+    {
+     "l1": "GUANTANAMO",
+     "l2": "ON GUARD",
+     "accent": "red"
+    }
+   ],
+   "cam": [
+    {
+     "lon": -77.6,
+     "lat": 21.6,
+     "zoom": 6.0
+    },
+    {
+     "at": "ready-0.3",
+     "lon": -75.4,
+     "lat": 20.1,
+     "zoom": 13,
+     "move": 1.8,
+     "tilt": 50
+    }
+   ],
+   "tilt": 28,
+   "highlight": [
+    "Cuba"
+   ],
+   "names": [
+    {
+     "text": "GUANTÁNAMO BAY",
+     "sub": "U.S. NAVAL BASE",
+     "ll": [
+      -75.13,
+      19.91
+     ],
+     "dy": 250,
+     "at": "Guantanamo",
+     "size": 84
+    }
+   ],
+   "rings": [
+    {
+     "ll": [
+      -75.13,
+      19.91
+     ],
+     "at": "Guantanamo",
+     "color": "blue",
+     "r": 330
+    }
+   ],
+   "units": [
+    {
+     "u": "soldiers",
+     "ll": [
+      -75.32,
+      19.98
+     ],
+     "at": "forces",
+     "size": 330
+    },
+    {
+     "u": "watchtower",
+     "ll": [
+      -74.93,
+      19.99
+     ],
+     "at": "defend",
+     "size": 210
+    }
+   ],
+   "danger": {
+    "at": "escalates-0.2",
+    "dur": 2.2
+   },
+   "src": "White House war powers letter (ABC News, Dec 30) · Illustrative graphic, not to scale"
+  },
+  {
+   "p": 12,
+   "type": "map",
+   "heads": [
+    {
+     "l1": "AMERICANS ARE",
+     "l2": "NOT SOLD"
+    }
+   ],
+   "cam": [
+    {
+     "lon": -96,
+     "lat": 38,
+     "zoom": 1.35
+    }
+   ],
+   "tilt": 0,
+   "highlight": [
+    "United States of America"
+   ],
+   "counter": {
+    "value": 26,
+    "post": "%",
+    "at": "twenty",
+    "l1": "APPROVE STRIKES",
+    "l2": "",
+    "y": 1350,
+    "box": "tall"
+   },
+   "src": "YouGov, Dec 28, 2026 · 3,891 U.S. adults · 52% disapprove"
+  },
+  {
+   "p": 12,
+   "from": "Democrats",
+   "type": "map",
+   "heads": [
+    {
+     "l1": "DEMOCRATS TAKE",
+     "l2": "CONGRESS JAN. 3"
+    }
+   ],
+   "cam": [
+    {
+     "lon": -77.01,
+     "lat": 38.89,
+     "zoom": 7.5,
+     "y": 1350
+    }
+   ],
+   "tilt": 46,
+   "highlight": [
+    "United States of America"
+   ],
+   "units": [
+    {
+     "u": "capitol",
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "at": 0.1,
+     "size": 720
+    }
+   ],
+   "src": "AP via PBS, Dec 2026 · Illustrative graphic, not to scale"
+  },
+  {
+   "p": 13,
+   "type": "globe",
+   "heads": [
+    {
+     "l1": "CUBA HAS NOT",
+     "l2": "FIRED BACK"
+    },
+    {
+     "at": "next-0.2",
+     "l1": "ONE NIGHT",
+     "l2": "OR A WAR?",
+     "accent": "red"
+    }
+   ],
+   "cam": [
+    {
+     "lon": -78,
+     "lat": 25,
+     "zoom": 1300
+    },
+    {
+     "at": "next",
+     "lon": -80,
+     "lat": 23,
+     "zoom": 2300,
+     "move": 2.0
+    }
+   ],
+   "highlight": [
+    "Cuba",
+    "United States of America"
+   ],
+   "rings": [
+    {
+     "ll": [
+      -82.36,
+      23.13
+     ],
+     "at": "war",
+     "r": 300
+    }
+   ],
+   "names": [
+    {
+     "text": "CUBA",
+     "ll": [
+      -79,
+      21.6
+     ],
+     "dy": 150,
+     "at": 0.4,
+     "size": 110
+    }
+   ],
+   "src": "As of Dec 30, 2026, 5 PM ET · Possible scenarios, not a forecast · NASA"
+  },
+  {
+   "p": 14,
+   "type": "question",
+   "l1": "WILL CUBA",
+   "l2": "GIVE IN?",
+   "photo": "bank:trump_serio_2",
+   "sides": [
+    "diaz"
+   ],
+   "buttons": [
+    {
+     "text": "CUBA GIVES IN",
+     "at": "give"
+    },
+    {
+     "text": "TRUMP STRIKES",
+     "at": "strike"
+    }
+   ],
+   "highlight": [
+    "Cuba"
+   ],
+   "bgLon": -80,
+   "bgLat": 23,
+   "bgZoom": 5,
+   "src": "File photos · Díaz-Canel: Kremlin.ru, CC BY 4.0"
+  }
+ ]
+}
