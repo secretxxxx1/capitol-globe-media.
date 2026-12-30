@@ -1,0 +1,1010 @@
+{
+ "meta": {
+  "channel": "Capitol Globe News",
+  "template": "politics",
+  "brand": "#C8102E",
+  "title": "The price of hearing Trump first",
+  "category": "Courts",
+  "published_at": "2026-12-29T17:00-05:00",
+  "new_development": "Dec 29 ruling: Judge Oetken finds paid early access to Trump posts likely unconstitutional",
+  "evergreen": true,
+  "date": "Dec 30, 2026",
+  "music": false,
+  "captions": false,
+  "partisan": false,
+  "hook_type": "contrast",
+  "target_seconds": 600,
+  "ticker": [
+   "Judge: paid first look likely unconstitutional",
+   "Next deadline January 15"
+  ],
+  "thumb": {
+   "text": "FREE IN 1933|$100,000 A MONTH NOW",
+   "tag": "COURTS"
+  }
+ },
+ "scenes": [
+  {
+   "type": "video",
+   "file": "media/clip_00.mp4",
+   "sound": true,
+   "say": "",
+   "clip_start": 0.85,
+   "hold": 4.85,
+   "kicker": "KAROLINE LEAVITT · WHITE HOUSE · FEB. 18, 2026",
+   "headline": "“It’s coming straight from the horse’s mouth.”",
+   "request": "COLD OPEN, WITH SOUND, 7-10 s: Karoline Leavitt at the White House podium, Feb 18 2026: \"It's coming straight from the horse's mouth. When you see it on Truth Social, you know it's directly from President Trump.\""
+  },
+  {
+   "type": "collage",
+   "file": "bank:bolsa_nova_york_1",
+   "people": [
+    {
+     "file": "bank:trump_debochado_2"
+    },
+    {
+     "file": "bank:oetken_local"
+    }
+   ],
+   "kicker": "THE PRESIDENT AND THE JUDGE",
+   "headline": "The price of hearing Trump *first*",
+   "credit": "Illustration · file photos",
+   "menu_bait": [
+    "Deleted posts",
+    "Secret handshake"
+   ],
+   "say": "That was the White House in February, explaining how to read the president's posts. Five months later, his company put a price on seeing them first."
+  },
+  {
+   "type": "stat",
+   "value": 100,
+   "prefix": "$",
+   "suffix": "K",
+   "label": "Per month",
+   "sub": "Top price for the paid feed",
+   "menu": "$100,000 a month",
+   "say": "One hundred thousand dollars a month. That is what a trading firm can pay to get the president's posts before you do."
+  },
+  {
+   "type": "photo",
+   "file": "bank:notas_dolar_1",
+   "kicker": "The customers",
+   "headline": "“At least a dozen companies”",
+   "caption": "US dollars (file photo)",
+   "focus_point": [
+    0.5,
+    0.4
+   ],
+   "say": "At least a dozen companies are apparently paying sixty to a hundred thousand each, a federal judge says."
+  },
+  {
+   "type": "video",
+   "file": "media/clip_03.mp4",
+   "request": "8-12 s, muted: President Trump speaking about the Cuba strikes, Dec 28 or 29 2026 (White House video)",
+   "kicker": "December 28, 2026",
+   "headline": "He posted it first. Then he spoke",
+   "clip_start": 0,
+   "say": "And this week it got serious. On Monday, he used that site to announce strikes on Cuba."
+  },
+  {
+   "type": "document",
+   "layout_h": "side",
+   "file": "media/q_title.png",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "TUESDAY, DECEMBER 29",
+   "headline": "“Likely” unconstitutional. Still running",
+   "caption": "Opinion, title page",
+   "say": "On Tuesday, that judge ruled the paid feed likely violates the Constitution. But he has not ordered it to stop.",
+   "menu": "Tuesday’s ruling"
+  },
+  {
+   "type": "headline",
+   "kicker": "THE QUESTION",
+   "headline": "Can anybody make it stop?",
+   "say": "So here is the question. If selling the first look is probably unconstitutional, can anybody actually make it stop?",
+   "file": "bank:salao_oval_1",
+   "menu": "Can anyone stop it?"
+  },
+  {
+   "type": "document",
+   "layout_h": "below",
+   "file": "media/q_horse.png",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "February 18, 2026",
+   "headline": "Remember the horse’s mouth",
+   "caption": "Original wording, set for the screen",
+   "say": "Keep one phrase from that clip in your head. The horse's mouth. We will need it at the end."
+  },
+  {
+   "type": "us_map",
+   "title": "July 16, 2026: a new product in Florida",
+   "highlight": [
+    {
+     "name": "Florida",
+     "color": "red",
+     "label": "FLORIDA",
+     "sub": "Sarasota"
+    }
+   ],
+   "focus": [
+    "Florida",
+    "Georgia",
+    "Alabama",
+    "South Carolina"
+   ],
+   "menu": "A new product",
+   "say": "It starts on a Thursday, July sixteenth, in Florida. Trump Media, the company behind Truth Social, announces a new product. It is called Truth API."
+  },
+  {
+   "type": "headline",
+   "kicker": "TRUTH API",
+   "headline": "A private wire",
+   "say": "Think of it as a private wire. It takes posts from ten of the biggest accounts on the site, and feeds them straight into a customer's computers.",
+   "items": [
+    "Ten top accounts",
+    "Straight into the customer’s computers"
+   ],
+   "menu": "The private wire"
+  },
+  {
+   "type": "headline",
+   "kicker": "WHOSE POSTS?",
+   "headline": "The president. The vice president. The White House",
+   "say": "The president is on that list. So is the vice president, JD Vance. And so is the White House itself.",
+   "file": "bank:vance_trump_discursando_1",
+   "menu": "Whose posts?"
+  },
+  {
+   "type": "document",
+   "layout_h": "side",
+   "file": "media/q_markets.png",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "The sales pitch",
+   "headline": "“Markets already move”",
+   "caption": "Statement, July 16, 2026",
+   "say": "And the company was not shy about why. Markets already move on Truth Social posts, said its interim chief, Kevin McGurn.",
+   "menu": "The sales pitch"
+  },
+  {
+   "type": "bars",
+   "title": "One year, in dollars",
+   "sub": "One subscription at full price vs. the president’s salary",
+   "prefix": "$",
+   "suffix": "M",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "President’s salary",
+     "value": 0.4
+    },
+    {
+     "label": "One subscription",
+     "value": 1.2,
+     "highlight": true
+    }
+   ],
+   "menu": "$1.2 million",
+   "say": "Now do the math. One customer at full price pays one point two million dollars a year. The president's salary is four hundred thousand."
+  },
+  {
+   "type": "document",
+   "layout_h": "side",
+   "file": "media/q_stake.png",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "Where the money goes",
+   "headline": "To his company, not the government",
+   "caption": "From the 69-page opinion",
+   "say": "But this money does not go to the government. It goes to the company. And its biggest shareholder, with about forty-one percent, is Donald Trump.",
+   "menu": "41.4 percent"
+  },
+  {
+   "type": "photo",
+   "file": "bank:trump_discutindo_1",
+   "kicker": "The trust",
+   "headline": "One beneficiary. One trustee",
+   "caption": "Donald Trump (file photo)",
+   "focus_point": [
+    0.5,
+    0.4
+   ],
+   "say": "His shares sit in a trust. He is the only beneficiary. And the only trustee is his son, Donald Trump Junior.",
+   "menu": "The trust"
+  },
+  {
+   "type": "headline",
+   "kicker": "WHY PAY FOR SECONDS?",
+   "headline": "April 9, 2025",
+   "say": "So why would anybody pay that much for a head start? Go back to April ninth, twenty twenty-five.",
+   "file": "bank:trump_discursando_1",
+   "menu": "Why pay for seconds?"
+  },
+  {
+   "type": "quote",
+   "speaker": "Donald Trump",
+   "role": "Truth Social · April 9, 2025 · 9:37 a.m.",
+   "avatar": "bank:trump_gritando_2",
+   "avatar_focus": [
+    0.5,
+    0.35
+   ],
+   "text": "THIS IS A GREAT TIME TO BUY!!! DJT",
+   "menu": "“Great time to buy”",
+   "say": "At nine thirty-seven in the morning, Trump posts this. This is a great time to buy."
+  },
+  {
+   "type": "stat",
+   "value": 9.5,
+   "decimals": 1,
+   "prefix": "+",
+   "suffix": "%",
+   "label": "S&P 500",
+   "sub": "April 9, 2025, after he paused most tariffs",
+   "menu": "Up 9.5 percent",
+   "say": "Less than four hours later, he announces a pause on most of his new tariffs. And the S and P five hundred closes up nine and a half percent."
+  },
+  {
+   "type": "photo",
+   "file": "bank:trump_serio_2",
+   "kicker": "The White House answer",
+   "headline": "“Reassure the markets”",
+   "caption": "Donald Trump (file photo)",
+   "focus_point": [
+    0.5,
+    0.3
+   ],
+   "say": "The White House said he was reassuring the public."
+  },
+  {
+   "type": "photo",
+   "file": "bank:bolsa_nova_york_1",
+   "kicker": "The lesson",
+   "headline": "Seconds are worth money",
+   "caption": "New York Stock Exchange (file photo)",
+   "focus_point": [
+    0.5,
+    0.4
+   ],
+   "say": "There was no paid feed that day. But the lesson was hard to miss. When that account posts, seconds can be worth a lot of money."
+  },
+  {
+   "type": "headline",
+   "kicker": "COMING UP",
+   "headline": "One name on the customer list",
+   "say": "This is Capitol Globe News. Subscribe, because the judge in this case started out skeptical that anyone was really harmed. And then came news of who was paying.",
+   "menu": "Who was paying?"
+  },
+  {
+   "type": "video",
+   "file": "media/clip_04.mp4",
+   "request": "8-12 s, muted: Sen. Elizabeth Warren at the Senate Banking Committee, Aug 6 2026 (Senate Banking Committee webcast)",
+   "kicker": "SEN. ELIZABETH WARREN · SENATE HEARING, AUGUST",
+   "headline": "Two senators write to the SEC",
+   "clip_start": 0,
+   "say": "On July twenty-eighth, two Democratic senators, Elizabeth Warren and Adam Schiff, ask the government's market police, the SEC, to investigate.",
+   "menu": "The senators’ letter"
+  },
+  {
+   "type": "headline",
+   "kicker": "AUGUST 2026",
+   "headline": "Live on the 1st. Sued on the 12th",
+   "say": "On August first, the feed goes live anyway. Eleven days later, somebody sues.",
+   "items": [
+    "August 1: the feed goes live",
+    "August 12: the lawsuit"
+   ],
+   "menu": "Somebody sues"
+  },
+  {
+   "type": "headline",
+   "kicker": "WHO SUED",
+   "headline": "Not a bank. Not a trader",
+   "say": "Not a bank. Not a trading firm. Two nonprofits from the news business: The Intercept, and the Freedom of the Press Foundation.",
+   "items": [
+    "The Intercept",
+    "Freedom of the Press Foundation"
+   ],
+   "file": "bank:sala_imprensa_casa_branca_ia_1",
+   "menu": "The two who sued"
+  },
+  {
+   "type": "headline",
+   "kicker": "THEIR PROBLEM",
+   "headline": "They can’t pay. They won’t pay",
+   "say": "Their problem was simple. Covering this president means covering his posts. And they told the court they can't afford the feed, and wouldn't buy it if they could.",
+   "file": "media/fr_leavitt.jpg"
+  },
+  {
+   "type": "headline",
+   "kicker": "ALSO IN THE PACKAGE",
+   "headline": "The posts he deleted",
+   "say": "And there was something else in the package. An archive of posts that were deleted or changed, going back to twenty twenty-two.",
+   "items": [
+    "Deleted posts",
+    "Edited posts",
+    "Back to 2022"
+   ],
+   "file": "bank:trump_careta_1",
+   "menu": "The deleted posts"
+  },
+  {
+   "type": "document",
+   "layout_h": "side",
+   "file": "media/q_foot.png",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "Footnote 3",
+   "headline": "Deleted for you. Not for them",
+   "caption": "From the 69-page opinion",
+   "say": "If a post disappears for you, a customer can still pull it up."
+  },
+  {
+   "type": "photo",
+   "file": "bank:trump_sorrindo_2",
+   "kicker": "February 2024",
+   "headline": "A deal with his own company",
+   "caption": "Donald Trump (file photo)",
+   "focus_point": [
+    0.5,
+    0.35
+   ],
+   "menu": "The six-hour contract",
+   "say": "Then a contract came into the case. In February of twenty twenty-four, Trump made a deal with his own company."
+  },
+  {
+   "type": "document",
+   "layout_h": "side",
+   "file": "media/q_first.png",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "The contract",
+   "headline": "First. Then wait six hours",
+   "caption": "Agreement quoted in the court’s opinion",
+   "say": "New posts go to Truth Social first. Then he waits six hours before putting them anywhere else."
+  },
+  {
+   "type": "document",
+   "layout_h": "side",
+   "file": "media/q_carve.png",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "The exception",
+   "headline": "He could post anywhere",
+   "caption": "From the 69-page opinion",
+   "menu": "The exception",
+   "say": "The deal has an exception for government and politics. But he has not regularly used it."
+  },
+  {
+   "type": "bars",
+   "title": "Where the president posts",
+   "sub": "Jan. 1 to Aug. 8, 2026 · more than 4,000 on Truth Social",
+   "items": [
+    {
+     "label": "Truth Social",
+     "value": 4000,
+     "highlight": true
+    },
+    {
+     "label": "Meta",
+     "value": 160
+    },
+    {
+     "label": "X",
+     "value": 18
+    }
+   ],
+   "say": "By early August, he had more than four thousand posts this year on Truth Social. On X, he had eighteen."
+  },
+  {
+   "type": "us_map",
+   "title": "October 7, 2026: a courtroom in Manhattan",
+   "highlight": [
+    {
+     "name": "New York",
+     "color": "blue",
+     "label": "NEW YORK",
+     "sub": "Manhattan"
+    }
+   ],
+   "focus": [
+    "New York",
+    "Pennsylvania",
+    "New Jersey",
+    "Connecticut"
+   ],
+   "menu": "The courtroom",
+   "say": "So on October seventh, everybody meets in a federal courtroom in Manhattan. And one man has to decide what a head start is worth."
+  },
+  {
+   "type": "photo",
+   "file": "media/img_01.jpg",
+   "request": "Photo of U.S. District Judge J. Paul Oetken (official or public event photo)",
+   "kicker": "Judge J. Paul Oetken",
+   "headline": "He once clerked at the Supreme Court",
+   "caption": "Judge J. Paul Oetken (file photo)",
+   "credit": "US Courts",
+   "focus_point": [
+    0.5,
+    0.3
+   ],
+   "say": "Judge Paul Oetken. He went to high school in Iowa. He clerked at the Supreme Court.",
+   "menu": "The judge"
+  },
+  {
+   "type": "votes",
+   "chamber": "US Senate · July 18, 2011",
+   "title": "J. Paul Oetken, U.S. District Judge",
+   "yes": 80,
+   "no": 13,
+   "labels": [
+    "Yes",
+    "No"
+   ],
+   "result": "Confirmed",
+   "say": "President Obama picked him, and the Senate confirmed him eighty to thirteen."
+  },
+  {
+   "type": "document",
+   "layout_h": "side",
+   "file": "media/q_neg.png",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "October 7, 2026",
+   "headline": "“A negligible delay”",
+   "caption": "Hearing, via Courthouse News",
+   "say": "And at first, he sounds skeptical that a few seconds hurt anybody. It's a negligible delay to a human being, he says.",
+   "menu": "“Negligible”"
+  },
+  {
+   "type": "photo",
+   "file": "bank:salao_oval_2",
+   "kicker": "The government’s lawyer",
+   "headline": "He reaches for history",
+   "caption": "Oval Office (file photo)",
+   "focus_point": [
+    0.6,
+    0.55
+   ],
+   "menu": "Roosevelt’s radio",
+   "say": "Trump's lawyer from the Justice Department, Brantley Mayers, reaches for history."
+  },
+  {
+   "type": "headline",
+   "kicker": "THE GOVERNMENT’S ARGUMENT",
+   "headline": "Every president has his way",
+   "items": [
+    "Roosevelt: radio",
+    "Kennedy: television",
+    "Trump: Truth Social"
+   ],
+   "say": "Presidents are often known by the way they communicate, he says. Roosevelt had his radio talks. President Trump uses Truth Social."
+  },
+  {
+   "type": "document",
+   "layout_h": "side",
+   "file": "media/q_fdrq.png",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "The judge’s question",
+   "headline": "“Did he?”",
+   "caption": "Hearing, via Courthouse News",
+   "say": "So the judge takes him up on Roosevelt. Well, he says, President Roosevelt didn't charge money for his fireside chats, did he?",
+   "menu": "The question"
+  },
+  {
+   "type": "photo",
+   "file": "media/mic.jpg",
+   "kicker": "March 12, 1933 · 10 p.m.",
+   "headline": "The banks are closed",
+   "caption": "Microphone (illustration)",
+   "focus_point": [
+    0.5,
+    0.4
+   ],
+   "say": "March twelfth, nineteen thirty-three. The country's banks are closed. Roosevelt has been president for eight days. And at ten at night, he goes on the radio.",
+   "menu": "March 12, 1933"
+  },
+  {
+   "type": "document",
+   "layout_h": "side",
+   "file": "media/q_fdr.png",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "The first fireside chat",
+   "headline": "“With the people”",
+   "caption": "The American Presidency Project",
+   "say": "I want to talk for a few minutes, he says, with the people of the United States. All of them. At the same time."
+  },
+  {
+   "type": "headline",
+   "kicker": "THE COMEBACK",
+   "headline": "You had to buy a radio",
+   "say": "Mayers did have a comeback. A radio cost money too. But Roosevelt himself, he agreed, did not charge for the speech. And the judge went home without deciding."
+  },
+  {
+   "type": "headline",
+   "kicker": "REUTERS · OCTOBER 29, 2026",
+   "headline": "A name comes out: Bloomberg",
+   "say": "Then, three weeks later, Reuters names one of the companies signed up for the feed, citing people with direct knowledge. It is Bloomberg.",
+   "items": [
+    "Bloomberg",
+    "Susquehanna International Group",
+    "Jump Trading"
+   ],
+   "menu": "The name"
+  },
+  {
+   "type": "headline",
+   "kicker": "WHY IT MATTERS",
+   "headline": "Bloomberg is in the news business",
+   "say": "Bloomberg sells news. The Intercept publishes news. So now it was not only traders buying a head start. It was another newsroom.",
+   "items": [
+    "Bloomberg: signed up, Reuters reports",
+    "The Intercept: says it can’t"
+   ]
+  },
+  {
+   "type": "document",
+   "layout_h": "below",
+   "file": "media/q_neg.png",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "Remember?",
+   "headline": "“Negligible”",
+   "caption": "Hearing, via Courthouse News",
+   "say": "And remember that word, negligible?"
+  },
+  {
+   "type": "headline",
+   "kicker": "THE GOVERNMENT’S NUMBER",
+   "headline": "50 milliseconds, at most",
+   "items": [
+    "That is one-twentieth of a second"
+   ],
+   "menu": "50 ms or 17 seconds?",
+   "say": "Because the two sides could not even agree on the size of the head start. The government says fifty milliseconds at most."
+  },
+  {
+   "type": "document",
+   "layout_h": "side",
+   "file": "media/q_17.png",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "The other number",
+   "headline": "About 17 seconds",
+   "caption": "Quoted in the opinion",
+   "say": "An article cited by the other side says about seventeen seconds. Sometimes more than thirty."
+  },
+  {
+   "type": "photo",
+   "file": "media/judge_close.jpg",
+   "kicker": "Judge J. Paul Oetken",
+   "headline": "He didn’t credit the 50 milliseconds",
+   "caption": "Judge J. Paul Oetken (file photo)",
+   "credit": "US Courts",
+   "focus_point": [
+    0.5,
+    0.3
+   ],
+   "layout_h": "side",
+   "menu": "He looked at the bill",
+   "say": "The judge did not settle on an exact number. But he refused to credit the company's fifty milliseconds."
+  },
+  {
+   "type": "document",
+   "layout_h": "side",
+   "file": "media/q_fork.png",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "December 29, 2026",
+   "headline": "He looked at the bill",
+   "caption": "From the 69-page opinion",
+   "say": "And then he looked at the bill. It seems doubtful, he wrote, that such a sophisticated news organization would fork over one hundred thousand dollars a month if the benefits were entirely negligible."
+  },
+  {
+   "type": "photo",
+   "file": "media/fr_cuba.jpg",
+   "kicker": "Monday, December 28",
+   "headline": "The post came first",
+   "caption": "President Trump, Dec. 28, 2026",
+   "credit": "The White House",
+   "focus_point": [
+    0.5,
+    0.4
+   ],
+   "menu": "The Cuba post",
+   "say": "And look at when that ruling landed. On Monday, December twenty-eighth, Trump announces the attack on Cuba in a post."
+  },
+  {
+   "type": "photo",
+   "file": "bank:trump_serio_3",
+   "kicker": "Monday, December 28",
+   "headline": "Who knew first?",
+   "caption": "President Trump (file photo)",
+   "focus_point": [
+    0.5,
+    0.3
+   ],
+   "say": "One of the groups suing him says paying customers learned about it first. We have not found independent confirmation of that."
+  },
+  {
+   "type": "document",
+   "layout_h": "side",
+   "file": "media/q_title.png",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "Tuesday, December 29",
+   "headline": "Sixty-nine pages",
+   "caption": "Opinion, title page",
+   "menu": "Sixty-nine pages",
+   "say": "The very next day, the ruling comes out. Sixty-nine pages."
+  },
+  {
+   "type": "document",
+   "layout_h": "side",
+   "file": "media/q_interest.png",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "The next day",
+   "headline": "“No possible government interest”",
+   "caption": "From the 69-page opinion",
+   "say": "The court, he writes, discerns no possible government interest in a scheme that provides personal profit for the president, and no financial benefit for the government."
+  },
+  {
+   "type": "headline",
+   "kicker": "PAGE ONE",
+   "headline": "A fight about a computer",
+   "say": "But the strangest thing is on page one. He builds this ruling on a forgotten fight from Albany, New York. A fight about a computer.",
+   "photo": false,
+   "menu": "A forgotten fight"
+  },
+  {
+   "type": "us_map",
+   "title": "1984: Albany puts its bills in a computer",
+   "highlight": [
+    {
+     "name": "New York",
+     "color": "blue",
+     "label": "ALBANY",
+     "sub": "State Legislature"
+    }
+   ],
+   "focus": [
+    "New York",
+    "Vermont",
+    "Massachusetts",
+    "Pennsylvania"
+   ],
+   "menu": "Albany, 1984",
+   "say": "Nineteen eighty-four. New York's legislature has put the text of its pending bills into a computer. And it is selling subscriptions."
+  },
+  {
+   "type": "headline",
+   "kicker": "LEGI-TECH",
+   "headline": "“No”",
+   "say": "A California company called Legi-Tech wants to sign up. It is ready to pay. And New York says no. The trial program is not taking anybody new.",
+   "items": [
+    "Ready to pay",
+    "“Not accepting any new applicants”"
+   ],
+   "menu": "New York says no"
+  },
+  {
+   "type": "headline",
+   "kicker": "JUNE 1984",
+   "headline": "Legi-Tech sues. The state answers",
+   "menu": "They change the law",
+   "say": "So Legi-Tech sues. And the state passes a new law."
+  },
+  {
+   "type": "document",
+   "layout_h": "side",
+   "file": "media/q_law.png",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "June 1984",
+   "headline": "They change the law",
+   "caption": "Chapter 257, Laws of 1984",
+   "say": "It can sell to anybody it likes, except companies offering the same kind of service. That December, Legi-Tech loses."
+  },
+  {
+   "type": "headline",
+   "kicker": "JULY 5, 1985",
+   "headline": "Three judges send it back",
+   "items": [
+    "Legi-Tech loses in December 1984",
+    "It appeals",
+    "The case goes back, with a warning"
+   ],
+   "menu": "The warning",
+   "say": "But it appeals. And in July of nineteen eighty-five, three judges send the case back with a warning."
+  },
+  {
+   "type": "document",
+   "layout_h": "side",
+   "file": "media/q_evils.png",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "July 5, 1985",
+   "headline": "“Too obvious”",
+   "caption": "Legi-Tech v. Keiper",
+   "say": "The evils of a government monopoly on public information, they write, seem too obvious to require extended discussion."
+  },
+  {
+   "type": "headline",
+   "kicker": "THE MAN WHO WROTE THAT",
+   "headline": "Ralph Winter, a Reagan appointee",
+   "items": [
+    "1985: Winter’s line",
+    "2026: Oetken opens with it"
+   ],
+   "menu": "41 years later",
+   "say": "The judge who wrote that was Ralph Winter, a Reagan appointee. Forty-one years later, Oetken opens with his line."
+  },
+  {
+   "type": "document",
+   "layout_h": "side",
+   "file": "media/q_precise.png",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "Forty-one years later",
+   "headline": "“That precise scheme”",
+   "caption": "Opinion, page one",
+   "say": "And then he adds: today, the court is confronted with that precise scheme."
+  },
+  {
+   "type": "headline",
+   "kicker": "TO BE FAIR",
+   "headline": "“A private commercial decision”",
+   "say": "To be fair, the other side has a real argument. The government says this was a private commercial decision by a company, not by the president.",
+   "items": [
+    "A business decision, the government says"
+   ],
+   "file": "bank:trump_sorrindo_4",
+   "menu": "To be fair…"
+  },
+  {
+   "type": "headline",
+   "kicker": "TO BE FAIR",
+   "headline": "The company’s side",
+   "items": [
+    "Common in the business, it says",
+    "The posts are still free to read"
+   ],
+   "file": "bank:notas_dolar_1",
+   "say": "The company says selling fast data to traders is common. And the posts are still free to read."
+  },
+  {
+   "type": "photo",
+   "file": "bank:casa_branca_1",
+   "kicker": "The White House",
+   "headline": "“An outrageous intrusion”",
+   "caption": "The White House (file photo)",
+   "focus_point": [
+    0.5,
+    0.4
+   ],
+   "say": "The White House calls the ruling an outrageous intrusion by an activist judge. It says it will appeal, and is confident it will prevail.",
+   "menu": "The White House answers"
+  },
+  {
+   "type": "document",
+   "layout_h": "side",
+   "file": "media/q_weap.png",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "Trump Media",
+   "headline": "“Weaponize the courts”",
+   "caption": "Statement to Reuters",
+   "say": "Trump Media says left-wing activists are weaponizing the courts to censor him."
+  },
+  {
+   "type": "headline",
+   "kicker": "WHAT WE DON’T KNOW",
+   "headline": "Three blanks",
+   "say": "And there is a lot nobody outside knows yet. The full list of customers. The real size of the head start. And whether anyone made money from it.",
+   "items": [
+    "Who all the customers are",
+    "How big the head start is",
+    "Whether anyone cashed in"
+   ],
+   "menu": "Three blanks"
+  },
+  {
+   "type": "document",
+   "layout_h": "side",
+   "file": "media/q_reach.png",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "So, can anyone stop it?",
+   "headline": "Not him. The people around him",
+   "caption": "From the 69-page opinion",
+   "say": "So, can anybody make it stop? Maybe. But not the way you might think. The judge says his order will not reach the president at all.",
+   "menu": "The honest answer"
+  },
+  {
+   "type": "headline",
+   "kicker": "WHO IT WOULD REACH",
+   "headline": "The people who post for him",
+   "items": [
+    "Aides Dan Scavino and Natalie Harp",
+    "Two White House offices"
+   ],
+   "menu": "The draft order",
+   "say": "It would go after the aides and offices that post for him."
+  },
+  {
+   "type": "document",
+   "layout_h": "side",
+   "file": "media/q_order.png",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "The draft order",
+   "headline": "Free, at the same moment",
+   "caption": "Draft terms in the opinion",
+   "say": "If the paid feed stays on, they could not put government news on Truth Social unless the two groups that sued can see it free, at the same moment."
+  },
+  {
+   "type": "headline",
+   "kicker": "THE SMALLER VERSION",
+   "headline": "Two free subscriptions",
+   "say": "And there is a much smaller version. He could just order the company to give those two groups the feed for free.",
+   "items": [
+    "Free access for the two who sued"
+   ],
+   "menu": "Two free passes"
+  },
+  {
+   "type": "headline",
+   "kicker": "AND EVERYBODY ELSE?",
+   "headline": "You would still be waiting",
+   "items": [
+    "The two who sued: free access",
+    "Everybody else: no change"
+   ],
+   "say": "They would be even with Wall Street. You would still be waiting."
+  },
+  {
+   "type": "headline",
+   "kicker": "A WARNING FROM 2017",
+   "headline": "Blocked on Twitter",
+   "items": [
+    "Seven people sue",
+    "2018: they win",
+    "2019: they win again"
+   ],
+   "menu": "The Twitter case",
+   "say": "History has a warning, too. In twenty seventeen, seven people sued Trump for blocking them on Twitter. They won. They won again on appeal."
+  },
+  {
+   "type": "headline",
+   "kicker": "APRIL 2021",
+   "headline": "They won. Then it vanished",
+   "items": [
+    "He had left office",
+    "The ruling: erased"
+   ],
+   "file": "bank:suprema_corte_2",
+   "say": "Then he left office, and the Supreme Court wiped that ruling off the books."
+  },
+  {
+   "type": "headline",
+   "kicker": "WATCH THIS DATE",
+   "headline": "January 3",
+   "say": "So watch three dates. January third. Democrats take over the House.",
+   "items": [
+    "Democrats take over the House"
+   ],
+   "file": "bank:plenario_camara_1",
+   "menu": "January 3"
+  },
+  {
+   "type": "headline",
+   "kicker": "OPENED IN JULY",
+   "headline": "Raskin’s investigation",
+   "items": [
+    "Now with subpoena power"
+   ],
+   "file": "bank:plenario_camara_2",
+   "say": "One of them, Jamie Raskin, opened his own investigation in July. Now his side gets the power to subpoena."
+  },
+  {
+   "type": "headline",
+   "kicker": "WATCH THIS DATE",
+   "headline": "January 15",
+   "say": "January fifteenth. Both sides have to tell the judge how far his order can go.",
+   "items": [
+    "Final briefs on the order"
+   ],
+   "file": "bank:suprema_corte_1",
+   "menu": "January 15"
+  },
+  {
+   "type": "headline",
+   "kicker": "WATCH THIS DATE",
+   "headline": "January 29",
+   "say": "And January twenty-ninth. That is the deadline for Trump Media to turn over evidence to the people who sued. How fast is the feed? Which other news companies pay? Some of that could end up in public.",
+   "items": [
+    "How fast is the feed?",
+    "Which news companies pay?"
+   ],
+   "menu": "January 29"
+  },
+  {
+   "type": "headline",
+   "kicker": "OPINION",
+   "headline": "Nobody sent the front row a bill",
+   "say": "My take? Roosevelt had a frightened country leaning in to its radios. And nobody thought of sending the front row a bill.",
+   "file": "media/mic.jpg"
+  },
+  {
+   "type": "headline",
+   "kicker": "PICK A SIDE",
+   "headline": "Should his company sell the first look?",
+   "choices": [
+    "Fair business",
+    "Not his to sell"
+   ],
+   "file": "bank:casa_branca_2",
+   "say": "So pick a side in the comments. Should a president's company be allowed to sell the first look at his posts? Fair business, or not his to sell?"
+  },
+  {
+   "type": "document",
+   "layout_h": "below",
+   "file": "media/q_horse.png",
+   "focus_point": [
+    0.5,
+    0.5
+   ],
+   "kicker": "February 18, 2026",
+   "headline": "“Straight from the horse’s mouth”",
+   "caption": "Original wording, set for the screen",
+   "say": "The White House was right about one thing. It comes straight from the horse's mouth. For a hundred thousand a month, you just get to stand closer."
+  }
+ ]
+}

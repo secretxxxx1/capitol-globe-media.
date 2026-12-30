@@ -1,0 +1,157 @@
+That was the White House in February, explaining how to read the president's posts. Five months later, his company put a price on seeing them first.
+
+One hundred thousand dollars a month. That is what a trading firm can pay to get the president's posts before you do.
+
+At least a dozen companies are apparently paying sixty to a hundred thousand each, a federal judge says.
+
+And this week it got serious. On Monday, he used that site to announce strikes on Cuba.
+
+On Tuesday, that judge ruled the paid feed likely violates the Constitution. But he has not ordered it to stop.
+
+So here is the question. If selling the first look is probably unconstitutional, can anybody actually make it stop?
+
+Keep one phrase from that clip in your head. The horse's mouth. We will need it at the end.
+
+It starts on a Thursday, July sixteenth, in Florida. Trump Media, the company behind Truth Social, announces a new product. It is called Truth API.
+
+Think of it as a private wire. It takes posts from ten of the biggest accounts on the site, and feeds them straight into a customer's computers.
+
+The president is on that list. So is the vice president, JD Vance. And so is the White House itself.
+
+And the company was not shy about why. Markets already move on Truth Social posts, said its interim chief, Kevin McGurn.
+
+Now do the math. One customer at full price pays one point two million dollars a year. The president's salary is four hundred thousand.
+
+But this money does not go to the government. It goes to the company. And its biggest shareholder, with about forty-one percent, is Donald Trump.
+
+His shares sit in a trust. He is the only beneficiary. And the only trustee is his son, Donald Trump Junior.
+
+So why would anybody pay that much for a head start? Go back to April ninth, twenty twenty-five.
+
+At nine thirty-seven in the morning, Trump posts this. This is a great time to buy.
+
+Less than four hours later, he announces a pause on most of his new tariffs. And the S and P five hundred closes up nine and a half percent.
+
+The White House said he was reassuring the public.
+
+There was no paid feed that day. But the lesson was hard to miss. When that account posts, seconds can be worth a lot of money.
+
+This is Capitol Globe News. Subscribe, because the judge in this case started out skeptical that anyone was really harmed. And then came news of who was paying.
+
+On July twenty-eighth, two Democratic senators, Elizabeth Warren and Adam Schiff, ask the government's market police, the SEC, to investigate.
+
+On August first, the feed goes live anyway. Eleven days later, somebody sues.
+
+Not a bank. Not a trading firm. Two nonprofits from the news business: The Intercept, and the Freedom of the Press Foundation.
+
+Their problem was simple. Covering this president means covering his posts. And they told the court they can't afford the feed, and wouldn't buy it if they could.
+
+And there was something else in the package. An archive of posts that were deleted or changed, going back to twenty twenty-two.
+
+If a post disappears for you, a customer can still pull it up.
+
+Then a contract came into the case. In February of twenty twenty-four, Trump made a deal with his own company.
+
+New posts go to Truth Social first. Then he waits six hours before putting them anywhere else.
+
+The deal has an exception for government and politics. But he has not regularly used it.
+
+By early August, he had more than four thousand posts this year on Truth Social. On X, he had eighteen.
+
+So on October seventh, everybody meets in a federal courtroom in Manhattan. And one man has to decide what a head start is worth.
+
+Judge Paul Oetken. He went to high school in Iowa. He clerked at the Supreme Court.
+
+President Obama picked him, and the Senate confirmed him eighty to thirteen.
+
+And at first, he sounds skeptical that a few seconds hurt anybody. It's a negligible delay to a human being, he says.
+
+Trump's lawyer from the Justice Department, Brantley Mayers, reaches for history.
+
+Presidents are often known by the way they communicate, he says. Roosevelt had his radio talks. President Trump uses Truth Social.
+
+So the judge takes him up on Roosevelt. Well, he says, President Roosevelt didn't charge money for his fireside chats, did he?
+
+March twelfth, nineteen thirty-three. The country's banks are closed. Roosevelt has been president for eight days. And at ten at night, he goes on the radio.
+
+I want to talk for a few minutes, he says, with the people of the United States. All of them. At the same time.
+
+Mayers did have a comeback. A radio cost money too. But Roosevelt himself, he agreed, did not charge for the speech. And the judge went home without deciding.
+
+Then, three weeks later, Reuters names one of the companies signed up for the feed, citing people with direct knowledge. It is Bloomberg.
+
+Bloomberg sells news. The Intercept publishes news. So now it was not only traders buying a head start. It was another newsroom.
+
+And remember that word, negligible?
+
+Because the two sides could not even agree on the size of the head start. The government says fifty milliseconds at most.
+
+An article cited by the other side says about seventeen seconds. Sometimes more than thirty.
+
+The judge did not settle on an exact number. But he refused to credit the company's fifty milliseconds.
+
+And then he looked at the bill. It seems doubtful, he wrote, that such a sophisticated news organization would fork over one hundred thousand dollars a month if the benefits were entirely negligible.
+
+And look at when that ruling landed. On Monday, December twenty-eighth, Trump announces the attack on Cuba in a post.
+
+One of the groups suing him says paying customers learned about it first. We have not found independent confirmation of that.
+
+The very next day, the ruling comes out. Sixty-nine pages.
+
+The court, he writes, discerns no possible government interest in a scheme that provides personal profit for the president, and no financial benefit for the government.
+
+But the strangest thing is on page one. He builds this ruling on a forgotten fight from Albany, New York. A fight about a computer.
+
+Nineteen eighty-four. New York's legislature has put the text of its pending bills into a computer. And it is selling subscriptions.
+
+A California company called Legi-Tech wants to sign up. It is ready to pay. And New York says no. The trial program is not taking anybody new.
+
+So Legi-Tech sues. And the state passes a new law.
+
+It can sell to anybody it likes, except companies offering the same kind of service. That December, Legi-Tech loses.
+
+But it appeals. And in July of nineteen eighty-five, three judges send the case back with a warning.
+
+The evils of a government monopoly on public information, they write, seem too obvious to require extended discussion.
+
+The judge who wrote that was Ralph Winter, a Reagan appointee. Forty-one years later, Oetken opens with his line.
+
+And then he adds: today, the court is confronted with that precise scheme.
+
+To be fair, the other side has a real argument. The government says this was a private commercial decision by a company, not by the president.
+
+The company says selling fast data to traders is common. And the posts are still free to read.
+
+The White House calls the ruling an outrageous intrusion by an activist judge. It says it will appeal, and is confident it will prevail.
+
+Trump Media says left-wing activists are weaponizing the courts to censor him.
+
+And there is a lot nobody outside knows yet. The full list of customers. The real size of the head start. And whether anyone made money from it.
+
+So, can anybody make it stop? Maybe. But not the way you might think. The judge says his order will not reach the president at all.
+
+It would go after the aides and offices that post for him.
+
+If the paid feed stays on, they could not put government news on Truth Social unless the two groups that sued can see it free, at the same moment.
+
+And there is a much smaller version. He could just order the company to give those two groups the feed for free.
+
+They would be even with Wall Street. You would still be waiting.
+
+History has a warning, too. In twenty seventeen, seven people sued Trump for blocking them on Twitter. They won. They won again on appeal.
+
+Then he left office, and the Supreme Court wiped that ruling off the books.
+
+So watch three dates. January third. Democrats take over the House.
+
+One of them, Jamie Raskin, opened his own investigation in July. Now his side gets the power to subpoena.
+
+January fifteenth. Both sides have to tell the judge how far his order can go.
+
+And January twenty-ninth. That is the deadline for Trump Media to turn over evidence to the people who sued. How fast is the feed? Which other news companies pay? Some of that could end up in public.
+
+My take? Roosevelt had a frightened country leaning in to its radios. And nobody thought of sending the front row a bill.
+
+So pick a side in the comments. Should a president's company be allowed to sell the first look at his posts? Fair business, or not his to sell?
+
+The White House was right about one thing. It comes straight from the horse's mouth. For a hundred thousand a month, you just get to stand closer.
